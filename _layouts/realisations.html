@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- comment -%} Index de la collection _cas : une section par type de projet, chaque cas en grande ligne de lien. {%- endcomment -%}
+{%- capture info -%}
+<p class="about-info__label">Types de projets</p>
+{%- for t in site.data.project_types -%}
+<div class="about-info__item"><a href="{{ t.url }}">{{ t.label }}</a></div>
+{%- endfor -%}
+{%- endcapture -%}
+{%- comment -%} Libellé "Portfolio" (comme la section des projets de l'accueil) : "Réalisations" répétait le titre (2026-12-02). {%- endcomment -%}
+{% include page-hero.html label="Portfolio" title=page.h1 intro=content info=info info_side="right" cta=true %}
+{%- capture cas_html -%}
+{%- for t in site.data.project_types -%}
+  {%- assign cas_du_type = site.cas | where: "project_type", t.key -%}
+  {%- if cas_du_type.size > 0 -%}
+<h2 id="{{ t.key }}">{{ t.label }}</h2>
+<ul class="socials-lines d-flex flex-column related-lines">
+    {%- for c in cas_du_type %}
+  <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="{{ c.url }}"><span><span class="h4">{{ c.client }}</span><br><span class="related-lines__sub">{{ c.h1 | split: ":" | last | strip | capitalize }} ({{ c.annee_court | default: c.annee }})</span></span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+    {%- endfor %}
+</ul>
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{% include sections.html html=cas_html %}
+{% include related-links.html %}

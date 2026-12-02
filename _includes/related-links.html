@@ -1,0 +1,27 @@
+{%- comment -%}
+Pages liées, présentées comme la liste "Social media" de l'accueil (grandes lignes avec flèche).
+- Pages de service : les 2 pages sœurs (page.sisters), puis /methode/ et /budget-et-delais/.
+- Autres pages : page.related (liste de { label, url }).
+{%- endcomment -%}
+{%- capture links -%}
+  {%- for key in page.sisters -%}
+    {%- assign sister = site.data.project_types | where: "key", key | first -%}
+    <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="{{ sister.url }}"><span class="h4">Chef de projet {{ sister.label | downcase }}</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+  {%- endfor -%}
+  {%- for link in page.related -%}
+    <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="{{ link.url }}"><span class="h4">{{ link.label }}</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+  {%- endfor -%}
+  {%- if page.collection == "services" -%}
+    <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="/methode/"><span class="h4">Ma méthode de pilotage</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+    <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="/budget-et-delais/"><span class="h4">Budget et délais</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+  {%- endif -%}
+{%- endcapture -%}
+{%- comment -%} Pas de section sans lien (page 404 notamment). {%- endcomment -%}
+{%- assign links = links | strip -%}
+{%- if links != "" -%}
+{%- capture related_html -%}
+<h2 id="pages-liees">À lire aussi</h2>
+<ul class="socials-lines d-flex flex-column related-lines">{{ links }}</ul>
+{%- endcapture -%}
+{% include sections.html html=related_html %}
+{%- endif -%}

@@ -1,0 +1,64 @@
+{%- comment -%}
+Habille le contenu Markdown d'une page interne avec les sections du thème (comme l'accueil) :
+chaque titre H2 ouvre une section "inner" avec un numéro à gauche (01, 02…) et le titre en grand.
+Paramètre : include.html = contenu HTML de la page (sans le texte placé avant le premier H2, géré par le hero).
+{%- endcomment -%}
+{%- assign chunks = include.html | split: '<h2' -%}
+{%- for c in chunks offset: 1 -%}
+  {%- assign head = c | split: '</h2>' | first -%}
+  {%- assign body = c | remove_first: head | remove_first: '</h2>' -%}
+  {%- assign title = head | split: '>' | last | strip -%}
+  {%- assign sid = head | split: 'id="' | last | split: '"' | first -%}
+  {%- comment -%}
+  Libellé de gauche : numéro de la section (01, 02…), décision de Guillaume du 2026-12-02 (les libellés répétaient les titres).
+  Le compteur section_num est commun à tous les appels de cet include dans un même layout (études de cas : 5 appels).
+  {%- endcomment -%}
+  {%- assign section_num = section_num | plus: 1 -%}
+  {%- if section_num < 10 -%}{%- assign label = section_num | prepend: "0" -%}{%- else -%}{%- assign label = section_num -%}{%- endif -%}
+<section class="inner page-section" id="{{ sid }}">
+  <div class="inner__wrapper">
+    <div class="container-fluid p-0">
+      <div class="row g-0">
+        <div class="col-12 col-xl-2">
+          <div class="inner__name">
+            <div class="content__block name-block">
+              <span class="section-name icon-right">
+                <span class="section-name-caption">{{ label }}</span>
+                <i class="ph ph-arrow-down-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-xl-8">
+          <div class="inner__content">
+            <div class="content__block section-text-title">
+              <div class="block__descr">
+                <h2 id="{{ sid }}-titre">{{ title }}</h2>
+              </div>
+            </div>
+            <div class="content__block page-section__body">
+              {{ body }}
+              {%- if sid == "pilotage" and page.collection == "services" %}
+              {%- comment -%} Témoignage et bouton au milieu des pages de service (audit CONV-02, CONV-04, 2026-12-02). Témoignage choisi par Guillaume pour chaque type (page.temoignage = nom dans _data/testimonials.yml). {%- endcomment -%}
+              {%- if page.temoignage %}
+              {%- assign t = site.data.testimonials | where: "name", page.temoignage | first %}
+              <figure class="service-temoignage">
+                <blockquote><p>{{ t.text }}</p></blockquote>
+                <figcaption>{{ t.name }}, {{ t.role | downcase }} {{ t.organization }}{% if page.temoignage_contexte %}<br><small>{{ page.temoignage_contexte }}</small>{% endif %}</figcaption>
+              </figure>
+              {%- endif %}
+              {% include cta-button.html class="service-cta" %}
+              {%- endif %}
+              {%- if sid == "faq" and page.collection == "services" %}
+              {%- comment -%} Lien vers la FAQ complète (audit SEO-08, 2026-12-02). {%- endcomment -%}
+              <p class="faq-more"><a href="/faq/">Toutes les questions fréquentes</a></p>
+              {%- endif %}
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-xl-2"></div>
+      </div>
+    </div>
+  </div>
+</section>
+{%- endfor -%}

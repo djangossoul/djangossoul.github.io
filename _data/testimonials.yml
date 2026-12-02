@@ -1,0 +1,75 @@
+# Témoignages visibles dans le slider de index.html (extraits automatiquement le 2026-12-01).
+# Le JSON-LD Review est généré depuis ce fichier ; _scripts/check_jsonld.rb vérifie que chaque texte reste identique au HTML.
+- name: Judith Fauconnier
+  role: Co-fondatrice de
+  organization: Trade Medical
+  source: "Recommandation LinkedIn du 13 juillet 2026"
+  url: https://www.linkedin.com/in/guillaumepelletier1/details/recommendations/
+  rating: 0 # pas de note sur LinkedIn : aucun reviewRating
+  text: J'ai eu le plaisir de travailler avec Guillaume sur l'amélioration de notre site internet. Son travail se distingue par une très bonne qualité de développement, ainsi qu'une autonomie, une communication et une organisation remarquables, qui rendent la collaboration agréable et constructive. Guillaume a su identifier des problématiques que nous n'avions pas encore repérées et être force de proposition pour trouver des solutions adaptées à nos enjeux. Je le recommande sans hésiter!
+- name: Sophie Baudin
+  role: Fondatrice de
+  organization: sophiebaudin.com
+  url: https://www.sophiebaudin.com/
+  rating: 5
+  text: Guillaume m'a dépanné a deux reprises, quand je rencontrais des problématiques techniques qui dépassait largement mes compétences. Il est à l'écoute, comprend tout de suite le besoin, il es très réactif, efficace. Il a su se mettre à mon niveau pour rendre ce qui ne l'était pas compréhensible. Et super sympa aussi! Bref je recommande à 200% Merci Guillaume!!
+- name: Romain Plagnard
+  role: Co-gérant de
+  organization: menuiserie-fenetre.fr
+  url: https://menuiserie-fenetre.fr/
+  rating: 5
+  text: Guillaume est quelqu'un de sympa, dispo, réactif et sérieux. Rare dans le monde des développeurs. Je le recommande vivement pour son travail et son professionnalisme.
+- name: Antoine Spaccesi
+  role: Fondateur de
+  organization: bioandfood.com
+  # url retirée le 2026-12-02 : le domaine ne répond plus (audit SEO-05).
+  rating: 5
+  text: Merci à Guillaume pour son audit très efficace et détaillé. Nous allons continuer notre collaboration pour m'accompagner dans mon projet.
+- name: Aurore Guillot
+  role: Fondatrice de
+  organization: fullpranayoga.com
+  # url retirée le 2026-12-02 : le site ne répond plus ; le domaine reste affiché comme trace du projet.
+  rating: 5
+  text: Super fiabilité du service ! La maintenance est faite régulièrement et le support est là dès que j'en ai besoin
+- name: Oscar De Poncins
+  role: Co-fondateur de
+  organization: frenchr.com
+  url: https://frenchr.com/
+  rating: 5
+  text: "[...]Guillaume était l'homme de la situation pour atteindre notre MVP et challenger les points techniques pré-lancement. Guillaume a fait preuve d'une adaptation rapide et une flexibilité appréciée, ses connaissances transversales lui permettent d'aborder tous les sujets techniques et apporter des réponses rapidement. [...]"
+- name: Julie Kera
+  role: Fondatrice de
+  organization: juliekeraphotography.com
+  url: https://juliekeraphotography.com/
+  rating: 5
+  text: Guillaume a été de très bon conseils, à l'écoute de mes attentes et surtout très disponible. Mon site a été optimisé de façon très efficace. Une expérience intéressante pour mes projets futurs et enrichissante pour continuer de développer mon site. Merci encore Guillaume !
+- name: Carole Lymer
+  role: Fondatrice de
+  organization: mescoursesenvrac.com
+  url: https://mescoursesenvrac.com/
+  rating: 5
+  text: Guillaume est pointilleux et efficace, son approche pragmatique et sérieuse m'ont permis d'identifier les failles présentes sur mon e-commerce et d'y remédier rapidement ! Je re-travaillerai avec lui avec plaisir
+- name: Leopold Rolin
+  role: Fondateur de
+  organization: lesphilogynes.com
+  url: https://lesphilogynes.com/
+  rating: 5
+  text: Guillaume nous a fait un dépannage d'urgence pour notre site après avoir analysé notre problème et nous a recommandé des solutions. Je recommande sans objection Guillaume avec qui je me referais un plaisir de collaborer vu sa réactivité, sa compétence et sa courtoisie
+- name: Dominique BRUGEROLLE de FRAISSINETTE
+  role: Fondateur de
+  organization: lasercleaning.ch
+  url: https://lasercleaning.ch/
+  rating: 5
+  text: Guillaume est quelqu'un d'hyper réactif, professionnel et sympathique. Merci pour vos services, merci pour tout. Je recommande très fortement.
+- name: Karolle-Anne Taillé
+  role: Fondatrice de
+  organization: kaacouture.com
+  url: https://kaacouture.com/
+  rating: 5
+  text: Une première étape franchie pour un audit dans le but d'installer un eshop sur un site vitrine. Guillaume s'est adapté à mes contraintes. Quelques coups de téléphone plus tard, un rendez-vous physique pour commenter ses indications sur un support excel. Il n'y a plus qu'à se plonger dedans et à fournir le travail avant la prochaine étape avec lui.
+- name: Monique Chartrand
+  role: Directrice de
+  organization: communautique.quebec
+  url: https://www.communautique.quebec/
+  rating: 5
+  text: "[...]Guillaume a su nous rassembler, nous guider et nous proposer exactement ce que nous recherchions et plus, car ses compétences et sa capacité à rechercher l'innovation est doublé de sa personnalité calme, très sympathique et de sa détermination à assurer le succès de l'entreprise ! [...]"

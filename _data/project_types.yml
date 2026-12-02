@@ -1,0 +1,47 @@
+# Les 5 types de projets et leur grille qualitative (source : CLAUDE.md, popups du portfolio d'index.html).
+# Aucun montant : uniquement des niveaux.
+- key: ecommerce
+  label: "Site e-commerce"
+  short: "E-commerce"
+  url: /chef-de-projet-site-ecommerce/
+  popup: portfolio-popup-1
+  icon: ph-shopping-cart
+  gestion: Simple
+  cout: Moyen
+  delai: Court
+- key: marketplace
+  label: "Marketplace"
+  short: "Marketplace"
+  url: /chef-de-projet-marketplace/
+  popup: portfolio-popup-2
+  icon: ph-storefront
+  gestion: Complexe
+  cout: Élevé
+  delai: Long
+- key: reservation
+  label: "Site de réservation"
+  short: "Réservation"
+  url: /chef-de-projet-site-reservation/
+  popup: portfolio-popup-3
+  icon: ph-calendar-check
+  gestion: Simple
+  cout: Moyen
+  delai: Court
+- key: abonnement
+  label: "Site de contenus sur abonnement"
+  short: "Abonnement"
+  url: /chef-de-projet-site-abonnement/
+  popup: portfolio-popup-4
+  icon: ph-lock-key
+  gestion: Complexe
+  cout: Moyen
+  delai: Moyen
+- key: devis
+  label: "Générateur de devis"
+  short: "Générateur de devis"
+  url: /chef-de-projet-generateur-de-devis/
+  popup: portfolio-popup-5
+  icon: ph-calculator
+  gestion: Modérée
+  cout: Élevé
+  delai: Long

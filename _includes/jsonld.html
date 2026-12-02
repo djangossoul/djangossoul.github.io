@@ -1,0 +1,192 @@
+{%- comment -%}
+Données structurées (P5). Un seul bloc JSON-LD par page, sous forme de @graph aux @id stables :
+- toutes les pages : Person (#guillaume), ProfessionalService (#dontbecool), WebSite (#website), WebPage (#webpage, avec dateModified depuis last_modified_at) ;
+- pages de service : Service ;
+- pages avec FAQ visible : FAQPage, générée depuis _data/faq.yml (même texte que le HTML) ;
+- pages internes : BreadcrumbList, identique au fil d'Ariane visible ;
+- accueil : Review, générées depuis _data/testimonials.yml (sans aggregateRating).
+Aucun prix : ni priceRange ni offers.
+Sources (consultées le 2026-12-01) : https://schema.org/Person, https://schema.org/ProfessionalService, https://schema.org/Service,
+https://schema.org/FAQPage, https://schema.org/BreadcrumbList, https://schema.org/Review
+{%- endcomment -%}
+{%- assign base = site.url -%}
+{%- assign o = site.owner -%}
+{%- capture area -%}
+[
+  { "@type": "City", "name": "Reims" },
+  { "@type": "AdministrativeArea", "name": "Marne" },
+  { "@type": "AdministrativeArea", "name": "Grand Est" },
+  { "@type": "Country", "name": "France" },
+  { "@type": "AdministrativeArea", "name": "Québec" },
+  { "@type": "Country", "name": "Suisse" }
+]
+{%- endcapture -%}
+{%- comment -%} Q/R de la page : clé du type pour un service, toutes pour /faq/. {%- endcomment -%}
+{%- if page.collection == "services" -%}
+  {%- assign faq_items = site.data.faq | where: "page", page.project_type -%}
+{%- elsif page.url == "/faq/" -%}
+  {%- assign faq_items = site.data.faq -%}
+{%- else -%}
+  {%- assign faq_items = nil -%}
+{%- endif -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "{{ base }}/#guillaume",
+      "name": {{ o.name | jsonify }},
+      "jobTitle": "Chef de projet web",
+      "url": "{{ base }}/",
+      "image": "{{ base }}/img/services/hero-01.avif",
+      "email": "mailto:{{ o.email }}",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": {{ o.address.locality | jsonify }},
+        "postalCode": {{ o.address.postal_code | jsonify }},
+        "addressRegion": {{ o.address.region | jsonify }},
+        "addressCountry": {{ o.address.country | jsonify }}
+      },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "Polytech Paris-Saclay" },
+        { "@type": "CollegeOrUniversity", "name": "Université Paris Dauphine" }
+      ],
+      "knowsAbout": ["Gestion de projet web", "E-commerce", "Marketplace", "Réservation en ligne", "Sites sur abonnement", "Générateurs de devis", "WordPress", "WooCommerce", "Dokan", "The Events Calendar", "Paid Memberships Pro", "PHP", "React", "Jekyll", "Figma"],
+      "knowsLanguage": "fr",
+      "worksFor": { "@id": "{{ base }}/#dontbecool" },
+      "sameAs": [
+        {%- if site.social.linkedin != "" %}{{ site.social.linkedin | jsonify }}{% endif -%}
+        {%- if site.social.malt != "" %}, {{ site.social.malt | jsonify }}{% endif %}
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "{{ base }}/#dontbecool",
+      "name": {{ o.brand | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "url": "{{ base }}/",
+      "image": "{{ base }}/img/og-image.jpg",
+      "logo": "{{ base }}/img/favicon/apple-touch-icon.png",
+      "email": {{ o.email | jsonify }},
+      "founder": { "@id": "{{ base }}/#guillaume" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": {{ o.address.street | jsonify }},
+        "postalCode": {{ o.address.postal_code | jsonify }},
+        "addressLocality": {{ o.address.locality | jsonify }},
+        "addressRegion": {{ o.address.region | jsonify }},
+        "addressCountry": {{ o.address.country | jsonify }}
+      },
+      "areaServed": {{ area }},
+      "knowsLanguage": "fr"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ base }}/#website",
+      "url": "{{ base }}/",
+      "name": {{ site.title | jsonify }},
+      "inLanguage": "fr",
+      "publisher": { "@id": "{{ base }}/#dontbecool" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "{{ page.url | absolute_url }}#webpage",
+      "url": "{{ page.url | absolute_url }}",
+      "name": {{ page.title | default: site.title | jsonify }},
+      "inLanguage": "fr",
+      "isPartOf": { "@id": "{{ base }}/#website" }
+      {%- if page.last_modified_at %},
+      "dateModified": "{{ page.last_modified_at | date: '%Y-%m-%d' }}"
+      {%- endif %}
+      {%- if page.collection == "services" %},
+      "mainEntity": { "@id": "{{ page.url | absolute_url }}#service" }
+      {%- elsif page.collection == "cas" %},
+      "mainEntity": { "@id": "{{ page.url | absolute_url }}#article" }
+      {%- elsif page.url == "/faq/" %},
+      "mainEntity": { "@id": "{{ page.url | absolute_url }}#faq" }
+      {%- endif %}
+      {%- if page.url != "/" %},
+      "breadcrumb": { "@id": "{{ page.url | absolute_url }}#breadcrumb" }
+      {%- endif %}
+    }
+    {%- if page.collection == "services" -%}
+    {%- assign type = site.data.project_types | where: "key", page.project_type | first %},
+    {
+      "@type": "Service",
+      "@id": "{{ page.url | absolute_url }}#service",
+      "name": {{ page.h1 | jsonify }},
+      "serviceType": {{ type.label | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "{{ page.url | absolute_url }}",
+      "provider": { "@id": "{{ base }}/#dontbecool" },
+      "areaServed": {{ area }}
+    }
+    {%- endif -%}
+    {%- if faq_items and faq_items.size > 0 %},
+    {
+      "@type": "FAQPage",
+      "@id": "{{ page.url | absolute_url }}#faq",
+      "url": "{{ page.url | absolute_url }}",
+      "mainEntity": [
+        {%- for item in faq_items %}
+        {
+          "@type": "Question",
+          "name": {{ item.question | jsonify }},
+          "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | jsonify }} }
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+    {%- endif -%}
+    {%- if page.url != "/" %},
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ page.url | absolute_url }}#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "{{ base }}/" }
+        {%- if page.breadcrumb_parent %},
+        { "@type": "ListItem", "position": 2, "name": {{ page.breadcrumb_parent.label | jsonify }}, "item": "{{ page.breadcrumb_parent.url | absolute_url }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.breadcrumb | default: page.title | jsonify }} }
+        {%- else %},
+        { "@type": "ListItem", "position": 2, "name": {{ page.breadcrumb | default: page.title | jsonify }} }
+        {%- endif %}
+      ]
+    }
+    {%- endif -%}
+    {%- if page.collection == "cas" -%}
+    {%- assign cas_type = site.data.project_types | where: "key", page.project_type | first %},
+    {
+      "@type": "Article",
+      "@id": "{{ page.url | absolute_url }}#article",
+      "headline": {{ page.h1 | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "url": "{{ page.url | absolute_url }}",
+      "mainEntityOfPage": { "@id": "{{ page.url | absolute_url }}#webpage" },
+      "inLanguage": "fr",
+      "datePublished": "{{ page.date | date: '%Y-%m-%d' }}",
+      "dateModified": "{{ page.last_modified_at | default: page.date | date: '%Y-%m-%d' }}",
+      "author": { "@id": "{{ base }}/#guillaume" },
+      "publisher": { "@id": "{{ base }}/#dontbecool" },
+      "about": [
+        { "@type": "Organization", "name": {{ page.client | jsonify }}{% if page.site_url %}, "url": {{ page.site_url | jsonify }}{% endif %} },
+        { "@id": "{{ cas_type.url | absolute_url }}#service" }
+      ]
+    }
+    {%- endif -%}
+    {%- if page.url == "/" -%}
+    {%- for t in site.data.testimonials %},
+    {
+      "@type": "Review",
+      "itemReviewed": { "@id": "{{ base }}/#dontbecool" },
+      "author": { "@type": "Person", "name": {{ t.name | jsonify }} },
+      {%- if t.rating and t.rating > 0 %}
+      "reviewRating": { "@type": "Rating", "ratingValue": {{ t.rating }}, "bestRating": 5 },
+      {%- endif %}
+      "reviewBody": {{ t.text | jsonify }}
+    }
+    {%- endfor -%}
+    {%- endif %}
+  ]
+}
+</script>

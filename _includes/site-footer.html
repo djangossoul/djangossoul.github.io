@@ -1,0 +1,97 @@
+{%- comment -%}
+Pied de page des pages internes : même structure et mêmes classes que la section "Contact" de l'accueil,
+sans les classes d'animation (animate-in-up, reveal-type) qui demandent le JavaScript de l'accueil.
+Les CGV et les mentions légales ont leurs propres pages, /cgv/ et /mentions-legales/ (audit SEO-04).
+{%- endcomment -%}
+<footer id="contact" class="inner contact inner-grid-bottom no-padding-bottom">
+  <div class="inner__wrapper">
+    <div class="container-fluid p-0">
+      <div class="row g-0">
+        <div class="col-12 col-xl-2">
+          <div class="inner__name">
+            <div class="content__block name-block">
+              <span class="section-name icon-right">
+                <span class="section-name-caption">Contact</span>
+                <i class="ph ph-arrow-down-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-xl-8">
+          <div class="inner__content">
+            <div class="footer site-footer-home" style="padding-top: 0;">
+              <div class="container-fluid p-0">
+                <div class="row g-0">
+                  <div class="col-12">
+
+                    <div class="content__block pre-grid-items">
+                      <div class="footer__link d-flex flex-column flex-md-row justify-content-md-between align-items-md-center">
+                        <div class="footer__text">Discutons de <br>votre projet !</div>
+                        <div class="footer__btn">
+                          <a href="{{ site.calendly }}" target="_blank" rel="noopener" class="btn btn-circle-icon hover-circle" aria-label="Discutons en visio">
+                            <em></em>
+                            <i class="ph-light ph-arrow-right"></i>
+                          </a>
+                        </div>
+                      </div>
+                      <p class="cta-note">Rendez-vous de {{ site.calendly_duree }} en visio.</p>
+                      <div class="footer__divider"></div>
+                    </div>
+
+                    <div class="content__block grid-block">
+                      <div class="container-fluid p-0 contact-data">
+                        <div class="row g-0">
+                          <div class="col-12 col-lg-3 contact-data__item grid-item">
+                            <a href="/" class="footer-logo logo-text"><span>dontbe.cool*</span></a>
+                          </div>
+                          <div class="col-12 col-md-4 col-lg-3 contact-data__item grid-item">
+                            <p class="contact-data__title tagline-chapter">Projets</p>
+                            <p class="contact-data__text small type-basic-160lh">
+                              {%- for t in site.data.project_types %}
+                              <a class="link-small-160lh" href="{{ t.url }}">{{ t.label }}</a>{% unless forloop.last %}<br>{% endunless %}
+                              {%- endfor %}
+                            </p>
+                          </div>
+                          <div class="col-12 col-md-4 col-lg-3 contact-data__item grid-item">
+                            <p class="contact-data__title tagline-chapter">Contact</p>
+                            <p class="contact-data__text small type-basic-160lh">
+                              <a class="link-small-160lh" href="mailto:{{ site.owner.email }}?subject=Message%20du%20site%20dontbe.cool">{{ site.owner.email }}</a>
+                              <br>
+                              <a class="link-small-160lh" href="https://www.google.com/maps/search/?api=1&amp;query={{ site.owner.address.postal_code }}+{{ site.owner.address.locality | uri_escape }}" target="_blank" rel="noopener">{{ site.owner.address.locality }}, agglomération de Reims</a>
+                              <br>
+                              <a class="link-small-160lh no-ext" href="{{ site.calendly }}" target="_blank" rel="noopener">Rendez-vous en visio</a>
+                            </p>
+                          </div>
+                          <div class="col-12 col-md-4 col-lg-3 contact-data__item grid-item">
+                            <p class="contact-data__title tagline-chapter">Plus d'infos</p>
+                            <p class="contact-data__text small type-basic-160lh">
+                              <a class="link-small-160lh" href="/methode/">Méthode</a>
+                              <br>
+                              <a class="link-small-160lh" href="/budget-et-delais/">Budget et délais</a>
+                              <br>
+                              <a class="link-small-160lh" href="/realisations/">Réalisations</a>
+                              <br>
+                              <a class="link-small-160lh" href="/faq/">FAQ</a>
+                              <br>
+                              <a class="link-small-160lh" href="/parcours/">Parcours et CV</a>
+                              <br>
+                              <a class="link-small-160lh" href="/cgv/">CGV</a>
+                              <br>
+                              <a class="link-small-160lh" href="/mentions-legales/">Mentions légales</a>
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-xl-2"></div>
+      </div>
+    </div>
+  </div>
+</footer>

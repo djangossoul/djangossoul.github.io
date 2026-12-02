@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{%- comment -%} Pages transverses : /methode/, /budget-et-delais/, /faq/, /parcours/. {%- endcomment -%}
+{%- assign parts = content | split: '<h2' -%}
+{%- assign intro = parts | first -%}
+{%- assign rest = content | remove_first: intro -%}
+{%- capture info -%}
+{%- if page.hero_info -%}
+{%- for item in page.hero_info -%}
+<div class="about-info__item"><p class="h6-like"><span class="about-info__label">{{ item.label }}</span>{% if item.url %}<a href="{{ item.url }}"{% if item.url contains "http" %} target="_blank" rel="noopener"{% endif %}>{{ item.value }}</a>{% else %}{{ item.value }}{% endif %}</p></div>
+{%- endfor -%}
+{%- endif -%}
+<div class="about-info__item"><p class="h6-like"><span class="about-info__label">Mise à jour</span><time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%d/%m/%Y" }}</time></p></div>
+{%- endcapture -%}
+{% include page-hero.html label=page.breadcrumb title=page.h1 intro=intro info=info cta=page.cta %}
+{% include sections.html html=rest %}
+{% include related-links.html %}

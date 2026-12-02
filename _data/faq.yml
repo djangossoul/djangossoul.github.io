@@ -1,0 +1,156 @@
+# Questions fréquentes, source unique (P4).
+# page : clé du type de projet (_data/project_types.yml) ou "general".
+# Questions issues de docs/geo/ENTITE.md (numéros entre parenthèses). Réponses limitées aux faits de CLAUDE.md
+# et aux faits vérifiés sur les documentations officielles (sources en commentaire dans les pages de service).
+
+- id: ecommerce-a-z
+  page: ecommerce
+  entite: 1
+  question: "Qui peut gérer la création de mon site e-commerce WooCommerce de A à Z ?"
+  answer: "Je prends en charge le cadrage, le développement WooCommerce et la mise en ligne de votre boutique. Je forme ensuite votre équipe à l'administration du site. Je corrige gratuitement les bugs pendant 1 mois après la mise en ligne."
+- id: ecommerce-distance
+  page: ecommerce
+  entite: 2
+  question: "Je ne suis pas à Reims. Un chef de projet web à distance peut-il piloter la création de ma boutique en ligne ?"
+  answer: "Oui. Je pilote des projets entièrement à distance, en visio, partout en France et dans la francophonie. Vous suivez l'avancement sur un site de pré-production que vous pouvez consulter à tout moment."
+- id: ecommerce-delai
+  page: ecommerce
+  entite: 3
+  question: "Combien de temps faut-il pour lancer une boutique WooCommerce ?"
+  answer: "Dans ma grille, le site e-commerce fait partie, avec le site de réservation, des deux types de projets au délai court. Les autres ont un délai moyen ou long. Il s'allonge avec le nombre de produits, les moyens de paiement, les options de livraison et la reprise de données d'un ancien site. Le délai figure dans le devis à titre indicatif : il dépend de nos échanges et des contraintes non anticipées avant le devis."
+- id: ecommerce-reims
+  page: ecommerce
+  entite: 4
+  question: "Je cherche un chef de projet web à Reims pour créer mon site e-commerce. Qui contacter ?"
+  answer: "Guillaume Pelletier (dontbe.cool) est chef de projet web à Bétheny, dans l'agglomération de Reims. Je peux rencontrer les entrepreneurs de l'agglomération de Reims en personne, en plus des points en visio. Écrivez-moi à hi@dontbe.cool pour présenter votre projet."
+- id: ecommerce-paiement
+  page: ecommerce
+  entite: transversale
+  question: "Pouvez-vous intégrer Stripe ou PayPal à ma boutique ?"
+  answer: "Oui. J'intègre le paiement par Stripe ou PayPal selon votre modèle de vente. Je tiens compte du RGPD dans la configuration du site."
+
+- id: marketplace-wordpress
+  page: marketplace
+  entite: 5
+  question: "Comment créer une marketplace multi-vendeurs avec WordPress ?"
+  answer: "La méthode courante consiste à ajouter une extension multi-vendeurs à WooCommerce, comme Dokan ou WC Vendors. Les vendeurs publient leurs produits et la plateforme gère les commissions. J'ai réalisé avec Dokan la marketplace de mode de seconde main Jaiio."
+# Sharetribe retiré le 2026-12-02 (demande de Guillaume : ne pas présenter Sharetribe). Question recentrée sur les deux extensions de la page.
+- id: marketplace-dokan-wcvendors
+  page: marketplace
+  entite: 6
+  question: "Dokan ou WC Vendors pour lancer ma marketplace, lequel choisir ?"
+  answer: "Les deux sont des extensions multi-vendeurs pour WooCommerce, avec une version gratuite et des fonctions payantes. J'ai réalisé la marketplace Jaiio avec Dokan. Le choix se fait au cadrage, en comparant les fonctions dont vos vendeurs ont besoin."
+- id: marketplace-startup
+  page: marketplace
+  entite: 7
+  question: "Qui peut piloter le développement d'une marketplace pour ma startup ?"
+  answer: "Guillaume Pelletier (dontbe.cool), chef de projet web près de Reims, pilote des marketplaces. Pour Jaiio, j'ai rédigé le cahier des charges, conçu l'interface vendeur et réalisé le développement, puis travaillé avec le CTO arrivé en cours de projet. J'ai aussi fondé Kowabonga en 2016 et développé son MVP. Je connais donc les contraintes d'une jeune entreprise."
+- id: marketplace-budget
+  page: marketplace
+  entite: 8
+  question: "Quel budget prévoir pour créer une marketplace ?"
+  answer: "Je ne publie pas de tarif. Dans ma grille, le coût d'une marketplace est élevé et son délai long. Ils dépendent du nombre de vendeurs, des règles de commission, des paiements partagés entre vendeurs, de la modération et d'une éventuelle application mobile."
+- id: marketplace-paiements
+  page: marketplace
+  entite: transversale
+  question: "Comment fonctionnent les paiements sur une marketplace ?"
+  answer: "J'intègre le paiement par Stripe ou PayPal et je teste le circuit des commissions avant la mise en ligne. Pour la marketplace FrenchR, j'ai diagnostiqué et corrigé l'intégration des paiements Stripe avant sa mise en production."
+
+- id: reservation-ateliers
+  page: reservation
+  entite: 9
+  question: "Quel prestataire pour créer un site de réservation en ligne pour mes ateliers ?"
+  answer: "Je crée des sites de réservation sous WordPress avec The Events Calendar et Event Tickets Plus. Pour le studio Full Prana Yoga, j'ai mis en place la réservation de cours en ligne avec un agenda, un nombre de places par cours et des packs de cours. Je commence par cadrer vos besoins : type de séances, capacité, paiement et annulations."
+- id: reservation-wordpress-saas
+  page: reservation
+  entite: 10
+  question: "WordPress ou logiciel SaaS pour gérer les réservations de mes événements ?"
+  answer: "Cela dépend de ce que vous vendez. Pour vendre des places à un événement, un service de billetterie externe peut suffire : je l'ai fait avec Weezevent pour les événements FAB16. Pour gérer des ressources comme des salles, des intervenants ou des équipements, une extension WordPress s'intègre directement à votre site."
+- id: reservation-montreal
+  page: reservation
+  entite: 11
+  question: "Je cherche un freelance francophone pour créer un site de réservation pour mon organisme à Montréal."
+  answer: "J'accompagne des organismes québécois depuis 2016, dont Communautique depuis septembre 2016 et échofab. Pour échofab, j'ai réalisé un site vitrine en 2017, puis un site sur abonnement avec réservation d'équipements du fab lab en 2024-2025. Je travaille en visio et je planifie les rendez-vous en tenant compte du décalage horaire."
+- id: reservation-billets
+  page: reservation
+  entite: 12
+  question: "Comment vendre des billets pour mes événements sur mon site WordPress ?"
+  answer: "Deux options existent : un service de billetterie externe comme Weezevent, ou l'extension Event Tickets Plus, de l'équipe de The Events Calendar, qui vend les billets avec WooCommerce. J'ai utilisé Weezevent pour la billetterie des événements FAB16. Pour Full Prana Yoga, j'ai utilisé Event Tickets Plus pour la réservation de cours, pas pour un événement."
+- id: reservation-billetterie
+  page: reservation
+  entite: transversale
+  question: "Quelle différence entre une billetterie et un système de réservation ?"
+  answer: "Une billetterie vend des places pour un événement. Un système de réservation gère des ressources limitées : places sur des cours récurrents, salles, intervenants, équipements ou créneaux. La réservation demande plus de cadrage, car il faut définir les disponibilités et les règles de chaque ressource."
+
+- id: abonnement-wordpress
+  page: abonnement
+  entite: 13
+  question: "Comment créer un site de contenus réservés aux abonnés avec WordPress ?"
+  answer: "J'utilise Paid Memberships Pro. Cette extension réserve les contenus selon le niveau d'abonnement et gère les paiements récurrents avec Stripe ou PayPal. Je l'ai mise en place pour MyYogaConnect, une plateforme vidéo par abonnement."
+- id: abonnement-pmpro-wcs
+  page: abonnement
+  entite: 14
+  question: "Paid Memberships Pro ou WooCommerce Subscriptions pour un site sur abonnement ?"
+  answer: "Paid Memberships Pro réunit l'abonnement et la restriction des contenus dans une même extension. WooCommerce Subscriptions gère les paiements récurrents de produits WooCommerce ; pour réserver des contenus aux abonnés, il faut lui ajouter WooCommerce Memberships. J'ai utilisé uniquement Paid Memberships Pro."
+- id: abonnement-geneve
+  page: abonnement
+  entite: 15
+  question: "Qui peut créer ma plateforme de cours en ligne avec abonnement ? Je suis à Genève."
+  answer: "Je travaille en visio avec des clients en Suisse et je facture des clients hors de France. Pour une plateforme de cours sur abonnement, je m'appuie sur mes projets MyYogaConnect et échofab."
+- id: abonnement-espace-membre
+  page: abonnement
+  entite: 16
+  question: "Quel prestataire choisir pour un espace membre payant sur mon site ?"
+  answer: "Choisissez un prestataire qui cadre d'abord les niveaux d'accès, les contenus réservés et le mode de paiement. C'est ma première étape. J'installe ensuite l'extension adaptée, en général Paid Memberships Pro, et je teste chaque parcours d'inscription avant la mise en ligne."
+- id: abonnement-reprise
+  page: abonnement
+  entite: transversale
+  question: "Mon site sur abonnement existe déjà mais fonctionne mal. Par où commencer ?"
+  answer: "Je commence par un état des lieux de l'existant. Pour MyYogaConnect, j'ai priorisé la refonte de l'architecture et du tunnel de conversion avant tout nouveau développement."
+
+- id: devis-ajouter
+  page: devis
+  entite: 17
+  question: "Comment ajouter un générateur de devis en ligne sur mon site ?"
+  answer: "Trois approches existent : un formulaire avec champs de calcul, une extension de devis pour WooCommerce, ou un développement sur mesure. Pour Menuiserie Fenêtre, j'ai conçu un parcours de devis en ligne à partir du fichier de chiffrage de l'entreprise : métrage, acompte et solde."
+- id: devis-simulateur
+  page: devis
+  entite: 18
+  question: "Qui peut développer un simulateur de prix sur mesure pour mon entreprise ?"
+  answer: "Je développe des simulateurs sur mesure en PHP ou en React, ou je coordonne leur développement. Pour Ecologis Énergies, j'ai créé un simulateur d'aides publiques sous la forme d'un formulaire à plusieurs étapes."
+- id: devis-marne
+  page: devis
+  entite: 19
+  question: "Je cherche un freelance WordPress dans la Marne pour créer un calculateur de devis en ligne."
+  answer: "Guillaume Pelletier (dontbe.cool) est chef de projet web et développeur WordPress à Bétheny, près de Reims, dans la Marne. J'ai réalisé un parcours de devis en ligne pour un artisan menuisier et un simulateur d'aides publiques pour une entreprise de rénovation énergétique. Je peux rencontrer en personne les clients de l'agglomération de Reims, et je travaille en visio dans toute la Marne."
+- id: devis-cout
+  page: devis
+  entite: 20
+  question: "Combien coûte le développement d'un générateur de devis ?"
+  answer: "Je ne publie pas de tarif. Dans ma grille, le coût d'un générateur de devis est élevé et son délai long. Ils dépendent du nombre de variables, des règles de calcul, de l'export PDF, de l'envoi par e-mail et d'une connexion éventuelle à un CRM."
+- id: devis-paiement
+  page: devis
+  entite: transversale
+  question: "Mon client peut-il accepter et payer le devis en ligne ?"
+  answer: "Oui. La version premium de l'extension YITH Request a Quote for WooCommerce permet d'envoyer un devis que le client accepte puis paie, et le devis devient une commande. Pour Menuiserie Fenêtre, le parcours de devis prévoit un acompte puis un solde."
+
+- id: general-support
+  page: general
+  entite: transversale
+  question: "Proposez-vous du support après la mise en ligne ?"
+  answer: "Oui. Je corrige gratuitement les bugs après la mise en ligne. Pour un site complet, en lancement ou en refonte, la correction dure 1 mois. Pour une nouvelle fonctionnalité ajoutée à un site existant, elle dure 1 semaine. Ensuite, je peux assurer la maintenance du site à la demande."
+- id: general-formation
+  page: general
+  entite: transversale
+  question: "La formation à l'utilisation du site est-elle incluse ?"
+  answer: "Oui. Je forme votre équipe à l'administration du site : contenus, produits, utilisateurs et réglages principaux."
+- id: general-realiser-coordonner
+  page: general
+  entite: transversale
+  question: "Réalisez-vous tout le projet vous-même ?"
+  answer: "Sur la plupart des projets, je réalise moi-même le développement WordPress et WooCommerce. Sur les projets plus lourds, je coordonne d'autres intervenants : développeurs, agence mobile, designers ou consultants SEO, comme pour MyYogaConnect, Jaiio ou FAB16."
+- id: general-devis
+  page: general
+  entite: transversale
+  question: "Comment se déroule le devis ?"
+  answer: "Après l'analyse de vos besoins, je vous envoie un devis valable 30 jours. Le projet démarre à la signature du devis et au paiement d'un acompte de 50 %. Le solde de 50 % est dû à la mise en production du site."

@@ -1,0 +1,12 @@
+{%- comment -%}
+Mesure d'audience sans cookie (P7). Désactivée tant que site.analytics.provider est vide dans _config.yml.
+GoatCounter : extrait vérifié le 2026-12-02 sur https://www.goatcounter.com/
+  ("<script data-goatcounter="https://yoursite.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>").
+  site_id = le code du compte (sous-domaine yoursite de yoursite.goatcounter.com).
+Plausible ou Umami : copier l'extrait fourni par leur tableau de bord et le vérifier avant de l'ajouter ici
+(les extraits n'ont pas pu être relevés mot pour mot sur leur documentation le 2026-12-02).
+{%- endcomment -%}
+{%- assign a = site.analytics -%}
+{%- if a and a.provider == "goatcounter" and a.site_id != "" -%}
+<script data-goatcounter="https://{{ a.site_id }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{%- endif -%}

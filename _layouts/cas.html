@@ -1,0 +1,66 @@
+---
+layout: default
+---
+{%- comment -%}
+Étude de cas (collection _cas). Fiche du client dans la colonne d'infos du hero ; sections Contexte, Enjeu,
+Décisions, Rôle, Résultat depuis le Markdown ; témoignage en section dédiée.
+{%- endcomment -%}
+{%- assign type = site.data.project_types | where: "key", page.project_type | first -%}
+{%- assign parts = content | split: '<h2' -%}
+{%- assign intro = parts | first -%}
+{%- assign rest = content | remove_first: intro -%}
+{%- capture info -%}
+<div class="about-info__item"><p class="h6-like"><span class="about-info__label">Client</span>{{ page.client }}</p></div>
+<div class="about-info__item"><p class="h6-like"><span class="about-info__label">Secteur</span>{{ page.secteur }}</p></div>
+<div class="about-info__item"><p class="h6-like"><span class="about-info__label">Pays</span>{{ page.pays }}</p></div>
+<div class="about-info__item"><p class="h6-like"><span class="about-info__label">Année</span>{{ page.annee }}</p></div>
+<div class="about-info__item"><p class="h6-like"><span class="about-info__label">Type de projet</span><a href="{{ type.url }}">{{ type.label }}</a></p></div>
+{%- if page.site_url %}
+<div class="about-info__item"><p class="h6-like"><span class="about-info__label">Site</span><a href="{{ page.site_url }}" target="_blank" rel="noopener">{{ page.site_url | remove: "https://" | remove: "www." | remove: "/" }}</a>{% if page.site_note %}<br><small>{{ page.site_note }}</small>{% endif %}</p></div>
+{%- endif %}
+{%- endcapture -%}
+{%- capture intro_html -%}<p>{{ page.description }}</p>{%- endcapture -%}
+{% include page-hero.html label="Étude de cas" title=page.h1 intro=intro_html info=info info_side="below" cta=true %}
+{% include sections.html html=rest %}
+{%- if page.images and page.images.size > 0 -%}
+{%- capture apercu -%}
+<h2 id="apercu">Aperçu</h2>
+<div class="cas-shots">
+  {%- for im in page.images %}
+  <figure class="cas-shot">
+    <a href="{{ im.src }}" target="_blank" rel="noopener"><img src="{{ im.src }}" alt="{{ im.alt }}" loading="lazy"></a>
+    {%- if im.caption %}<figcaption>{{ im.caption }}</figcaption>{% endif %}
+  </figure>
+  {%- endfor %}
+</div>
+{%- endcapture -%}
+{% include sections.html html=apercu %}
+{%- endif -%}
+{%- if page.testimonial -%}
+{%- capture temoignage -%}
+<h2 id="temoignage">Témoignage</h2>
+{%- if page.testimonial.context %}
+<p class="cas-temoignage__context">{{ page.testimonial.context }}</p>
+{%- endif %}
+<blockquote class="cas-temoignage">
+  <p>{{ page.testimonial.text }}</p>
+  <footer>{{ page.testimonial.author }}, {{ page.testimonial.role }}</footer>
+</blockquote>
+{%- endcapture -%}
+{% include sections.html html=temoignage %}
+{%- endif -%}
+{%- capture cas_contact -%}
+<h2 id="contact-projet">Un projet comparable ?</h2>
+<p>Parlons de votre projet lors d'un premier échange en visio, ou écrivez-moi à <a href="mailto:{{ site.owner.email }}">{{ site.owner.email }}</a>.</p>
+{% include cta-button.html %}
+{%- endcapture -%}
+{% include sections.html html=cas_contact %}
+{%- capture cas_related -%}
+<h2 id="pages-liees">À lire aussi</h2>
+<ul class="socials-lines d-flex flex-column related-lines">
+  <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="{{ type.url }}"><span class="h4">Chef de projet {{ type.label | downcase }}</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+  <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="/realisations/"><span class="h4">Toutes les réalisations</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+  <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="/methode/"><span class="h4">Ma méthode de pilotage</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+</ul>
+{%- endcapture -%}
+{% include sections.html html=cas_related %}

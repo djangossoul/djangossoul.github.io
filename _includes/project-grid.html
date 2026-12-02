@@ -1,0 +1,28 @@
+{%- comment -%}
+Grille qualitative des 5 types de projets (gestion, coût, délai), sans montant.
+Paramètre optionnel : include.only (clé d'un type) pour n'afficher qu'une ligne.
+{%- endcomment -%}
+<table class="project-grid">
+  <caption class="visually-hidden">Niveaux de gestion, de coût et de délai par type de projet</caption>
+  <thead>
+    <tr>
+      <th scope="col">Type de projet</th>
+      <th scope="col">Gestion</th>
+      <th scope="col">Coût</th>
+      <th scope="col">Délai</th>
+    </tr>
+  </thead>
+  <tbody>
+    {%- for t in site.data.project_types %}
+    {%- if include.only == nil or include.only == t.key %}
+    <tr>
+      <th scope="row">{% if include.only %}{{ t.label }}{% else %}<a href="{{ t.url }}">{{ t.label }}</a>{% endif %}</th>
+      <td>{{ t.gestion }}</td>
+      <td>{{ t.cout }}</td>
+      <td>{{ t.delai }}</td>
+    </tr>
+    {%- endif %}
+    {%- endfor %}
+  </tbody>
+</table>
+<p class="project-grid-note">Niveaux indicatifs. Le budget et le délai exacts sont fixés dans le devis, après l'analyse des besoins.</p>

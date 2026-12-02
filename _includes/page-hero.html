@@ -1,0 +1,82 @@
+{%- comment -%}
+En-tête des pages internes, sur le modèle de la section "Mon approche" de l'accueil :
+libellé à gauche, titre en grand, puis colonne d'infos courtes (about-info) et texte d'introduction (about-descr) avec bouton.
+Paramètres : include.label, include.title, include.intro (HTML), include.info (HTML des about-info__item), include.cta (true/false).
+{%- endcomment -%}
+<section class="inner page-hero" id="haut">
+  <div class="inner__wrapper">
+    <div class="container-fluid p-0">
+      <!-- Fil d'Ariane sur sa propre ligne : le libellé de gauche reste aligné sur le titre. -->
+      <div class="row g-0">
+        <div class="col-12 col-xl-2"></div>
+        <div class="col-12 col-xl-8">
+          <div class="content__block">
+            {% include breadcrumb.html %}
+          </div>
+        </div>
+      </div>
+      <div class="row g-0">
+        <div class="col-12 col-xl-2">
+          <div class="inner__name">
+            <div class="content__block name-block">
+              <span class="section-name icon-right">
+                <span class="section-name-caption">{{ include.label }}</span>
+                <i class="ph ph-arrow-down-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-xl-8">
+          <div class="inner__content">
+            <div class="content__block section-text-title">
+              <div class="block__descr">
+                <h1 class="page-hero__title">{{ include.title }}</h1>
+              </div>
+            </div>
+            <div class="content__block grid-block">
+              <div class="container-fluid p-0">
+                <div class="row g-0 justify-content-between">
+                  {%- if include.info and include.info != "" and include.info_side == "right" %}
+                  <div class="col-12 col-md-8 grid-item about-descr pre-title">
+                  {%- elsif include.info and include.info != "" and include.info_side == "below" %}
+                  <div class="col-12 col-md-10 grid-item about-descr pre-title">
+                  {%- elsif include.info and include.info != "" %}
+                  <!-- Introduction et bouton avant la fiche dans le HTML (lecture d'écran, mobile) ; la fiche reste à gauche à partir de 768 px (audit A11Y-06, CONV-01). -->
+                  <div class="col-12 col-md-8 order-md-2 grid-item about-descr pre-title">
+                  {%- else %}
+                  <div class="col-12 col-md-10 grid-item about-descr pre-title">
+                  {%- endif %}
+                    <div class="about-descr__text type-basic-160lh page-hero__intro">
+                      {{ include.intro }}
+                    </div>
+                    {%- if include.cta %}
+                    {% include cta-button.html %}
+                    {%- endif %}
+                  </div>
+                  {%- if include.info and include.info != "" and include.info_side != "right" and include.info_side != "below" %}
+                  <div class="col-12 col-md-4 order-md-1 grid-item about-info pre-title">
+                    {{ include.info }}
+                  </div>
+                  {%- endif %}
+                  {%- if include.info and include.info != "" and include.info_side == "right" %}
+                  <!-- Variante discrète, à droite (page Réalisations) -->
+                  <div class="col-12 col-md-3 grid-item about-info about-info--side pre-title">
+                    {{ include.info }}
+                  </div>
+                  {%- endif %}
+                  {%- if include.info and include.info != "" and include.info_side == "below" %}
+                  <!-- Variante en grille sous l'introduction (études de cas) : évite une longue colonne à côté d'un texte court -->
+                  <div class="col-12 grid-item about-info about-info--grid pre-title">
+                    {{ include.info }}
+                  </div>
+                  {%- endif %}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-xl-2"></div>
+      </div>
+    </div>
+  </div>
+</section>

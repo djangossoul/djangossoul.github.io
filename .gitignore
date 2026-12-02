@@ -1,0 +1,12 @@
+# Build Jekyll local
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+# Données clients non publiques (le dépôt GitHub est public)
+docs/geo/prive/
+# Configuration locale de Claude Code
+.claude/
+_site_test/

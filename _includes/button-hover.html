@@ -1,0 +1,22 @@
+{%- comment -%}
+Effet au survol des boutons ronds (hover-circle) et des boutons hover-default sur les pages internes,
+qui ne chargent pas js/app-min.js. Reprend la section "Buttons Hover Effect" et la détection
+touch / no-touch de js/app.js, sans jQuery.
+{%- endcomment -%}
+<script>
+(function () {
+  var touch = /Android|webOS|iPhone|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+  document.documentElement.classList.add(touch ? 'touch' : 'no-touch');
+  function place(e) {
+    var btn = e.currentTarget, em = btn.querySelector('em');
+    if (!em) return;
+    var r = btn.getBoundingClientRect();
+    em.style.top = (e.clientY - r.top) + 'px';
+    em.style.left = (e.clientX - r.left) + 'px';
+  }
+  document.querySelectorAll('.hover-default, .hover-circle').forEach(function (btn) {
+    btn.addEventListener('mouseenter', place);
+    btn.addEventListener('mouseout', place);
+  });
+})();
+</script>

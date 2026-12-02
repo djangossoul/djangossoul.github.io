@@ -1,0 +1,10 @@
+{%- comment -%} Fil d'Ariane. page.breadcrumb_parent (optionnel) : { label, url }. Le JSON-LD BreadcrumbList sera ajouté en P5. {%- endcomment -%}
+<nav class="breadcrumb-nav" aria-label="Fil d'Ariane">
+  <ol>
+    <li><a href="/">Accueil</a></li>
+    {%- if page.breadcrumb_parent %}
+    <li><a href="{{ page.breadcrumb_parent.url }}">{{ page.breadcrumb_parent.label }}</a></li>
+    {%- endif %}
+    <li aria-current="page">{{ page.breadcrumb | default: page.h1 | default: page.title }}</li>
+  </ol>
+</nav>

@@ -1,0 +1,27 @@
+---
+layout: default
+title: "Mentions légales | dontbe.cool"
+description: "Mentions légales du site dontbe.cool : éditeur, hébergeur et contact."
+breadcrumb: "Mentions légales"
+last_modified_at: 2026-12-02
+permalink: /mentions-legales/
+---
+{%- comment -%} Page dédiée aux mentions légales (audit SEO-04) : texte dans _includes/legal-mentions.html. {%- endcomment -%}
+{% include page-hero.html label="Mentions" title="Mentions légales" intro="<p>Éditeur, hébergeur et contact du site dontbe.cool.</p>" %}
+<section class="inner page-section legal-page-section">
+  <div class="inner__wrapper">
+    <div class="container-fluid p-0">
+      <div class="row g-0">
+        <div class="col-12 col-xl-2"></div>
+        <div class="col-12 col-xl-8">
+          <div class="inner__content">
+            <div class="content__block legal-page">
+{% include legal-mentions.html %}
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-xl-2"></div>
+      </div>
+    </div>
+  </div>
+</section>

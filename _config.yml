@@ -1,0 +1,96 @@
+# Configuration Jekyll minimale pour dontbe.cool.
+# Le site est un index.html statique sans front matter : Jekyll le copie tel quel.
+# Ce fichier sert uniquement à empêcher la publication des fichiers de travail.
+#
+# Source : https://jekyllrb.com/docs/configuration/options/ (consultée le 2026-12-01)
+# - exclude : "Exclude directories and/or files from the conversion."
+# - En Jekyll 3, exclude remplace la liste d'exclusion par défaut ; en Jekyll 4, il s'y ajoute.
+#   Les entrées par défaut (Gemfile, vendor, etc.) sont donc reprises ici explicitement.
+# - include contient .htaccess par défaut : le fichier reste publié comme avant.
+
+url: "https://dontbe.cool"
+title: "dontbe.cool"
+# Meta description de l'accueil (150 car.), issue de docs/geo/ENTITE.md.
+description: "Chef de projet web à Reims : je cadre puis je développe ou je coordonne votre site e-commerce, marketplace, réservation, abonnement ou devis en ligne."
+# Phrase d'entité (24 mots), issue de docs/geo/ENTITE.md.
+entity: "Guillaume Pelletier est chef de projet web freelance qui cadre puis développe ou coordonne des sites e-commerce et plateformes pour les entrepreneurs, à Reims."
+
+# Identité et coordonnées : source unique, lue par index.html via Liquid ({{ site.owner.email }}, etc.).
+# Une valeur vide masque l'élément correspondant sur le site.
+owner:
+  name: "Guillaume Pelletier"
+  brand: "dontbe.cool"
+  status: "Entreprise individuelle (micro-entreprise)"
+  # Deux SIRET différents figuraient sur le site (CGV : 79077832800068 ; mentions légales : 79077832800050).
+  # Même SIREN 790778328, deux établissements (NIC). 00068 confirmé par Guillaume le 2026-12-01.
+  siret: "79077832800068"
+  vat: "FR79 790 778 328"
+  email: "hi@dontbe.cool"
+  address:
+    street: "23, rue Paul Bert"
+    postal_code: "51450"
+    locality: "Bétheny"
+    region: "Grand Est"
+    country: "FR"
+
+# Prise de rendez-vous en visio (boutons "Discutons en visio !"). Youform retiré le 2026-12-01.
+calendly: "https://calendly.com/dontbecool/avant-vente"
+# Durée du rendez-vous Calendly, affichée près des boutons (audit CONV-10, validée par Guillaume le 2026-12-02).
+calendly_duree: "45 minutes"
+
+# Mesure d'audience sans cookie (_includes/analytics.html). Vide = désactivée.
+# provider : "goatcounter" ; site_id : code du compte GoatCounter (yoursite dans yoursite.goatcounter.com).
+analytics:
+  provider: ""
+  site_id: ""
+
+social:
+  linkedin: "https://www.linkedin.com/in/guillaumepelletier1/"
+  malt: "https://www.malt.fr/profile/guillaumepelletier" # Vide = lien masqué.
+
+# Hébergeur du site (mentions légales). Le site est servi par GitHub Pages, derrière Cloudflare.
+# Source : https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
+# (section "Contact Us", consultée le 2026-12-01). Aucun numéro de téléphone n'y figure.
+host:
+  name: "GitHub, Inc."
+  address: "88 Colin P. Kelly Jr. St., San Francisco, CA 94107, États-Unis"
+  url: "https://github.com"
+
+# Architecture multi-pages (P3). Une page par intention, l'accueil reste le hub.
+collections:
+  services:
+    output: true
+    permalink: /:name/ # surchargé par le permalink de chaque fichier
+  cas:
+    output: true
+    permalink: /realisations/:name/
+
+defaults:
+  - scope: { path: "", type: services }
+    values: { layout: service }
+  - scope: { path: "", type: cas }
+    values:
+      layout: cas
+      breadcrumb_parent: { label: "Réalisations", url: "/realisations/" }
+
+# Apostrophes et guillemets droits dans le Markdown (règle de rédaction de CLAUDE.md).
+# Source : https://kramdown.gettalong.org/options.html (option smart_quotes). Effet contrôlé sur le build du 2026-12-01 : 0 apostrophe courbe dans les pages Markdown.
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+
+# jekyll-sitemap fait partie des plugins autorisés par GitHub Pages.
+# Source : https://pages.github.com/versions/ (consultée le 2026-12-01, voir docs/geo/JOURNAL.md)
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - CLAUDE.md
+  - docs/
+  - TODO.txt
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - .sass-cache/
+  - .jekyll-cache/

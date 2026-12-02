@@ -1,0 +1,37 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# dontbe.cool
+
+> Guillaume Pelletier est chef de projet web freelance qui cadre puis développe ou coordonne des sites e-commerce et plateformes pour les entrepreneurs, à Reims.
+
+Base URL: {{ site.url }}/
+
+Guillaume Pelletier est chef de projet web indépendant depuis septembre 2016. Il travaille en micro-entreprise à Bétheny, dans l'agglomération de Reims (Marne, Grand Est). Il travaille aussi à distance, en visio, pour toute la France et la francophonie. Il a des clients en France, au Québec et en Suisse. Sur la plupart des projets, il cadre, pilote et réalise lui-même le développement WordPress et WooCommerce. Sur les projets plus lourds, il coordonne d'autres intervenants. Aucun tarif n'est publié : le budget et le délai figurent dans le devis, après l'analyse des besoins.
+
+## Services
+{% for t in site.data.project_types %}
+- [{{ t.label }}]({{ t.url | absolute_url }}): {% assign s = site.services | where: "project_type", t.key | first %}{{ s.description }}
+{%- endfor %}
+
+## Méthode, budget et questions
+
+- [Méthode de pilotage]({{ "/methode/" | absolute_url }}): {{ site.pages | where: "url", "/methode/" | map: "description" | first }}
+- [Budget et délais]({{ "/budget-et-delais/" | absolute_url }}): {{ site.pages | where: "url", "/budget-et-delais/" | map: "description" | first }}
+- [FAQ]({{ "/faq/" | absolute_url }}): {{ site.pages | where: "url", "/faq/" | map: "description" | first }}
+
+## Réalisations
+
+- [Réalisations et études de cas]({{ "/realisations/" | absolute_url }}): {{ site.pages | where: "url", "/realisations/" | map: "description" | first }}
+{%- for c in site.cas %}
+- [{{ c.client }}]({{ c.url | absolute_url }}): {{ c.description }}
+{%- endfor %}
+
+## Contact
+
+- [Prendre rendez-vous en visio]({{ site.calendly }}): rendez-vous d'avant-vente sur Calendly.
+- [E-mail](mailto:{{ site.owner.email }}): {{ site.owner.email }}
+- [LinkedIn]({{ site.social.linkedin }}): profil de Guillaume Pelletier.
+- [Malt]({{ site.social.malt }}): profil freelance de Guillaume Pelletier.

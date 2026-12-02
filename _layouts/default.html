@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ page.title }}</title>
+    <meta name="description" content="{{ page.description | default: site.description }}">
+    <meta name="author" content="{{ site.owner.name }}">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="{{ page.url | absolute_url }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {%- if page.last_modified_at %}
+    <meta property="article:modified_time" content="{{ page.last_modified_at | date_to_xmlschema }}">
+    {%- endif %}
+
+    <link rel="icon" href="/img/favicon/favicon.ico" sizes="any">
+    <link rel="icon" href="/img/favicon/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/img/favicon/apple-touch-icon.png">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:title" content="{{ page.title }}">
+    <meta property="og:description" content="{{ page.description | default: site.description }}">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:image" content="{{ '/img/og-image.jpg' | absolute_url }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:site_name" content="{{ site.title }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ page.title }}">
+    <meta name="twitter:description" content="{{ page.description | default: site.description }}">
+    <meta name="twitter:image" content="{{ '/img/og-image.jpg' | absolute_url }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap">
+    <link rel="stylesheet" href="/css/plugins-min.css?v={{ site.time | date: '%s' }}">
+    <link rel="stylesheet" href="/css/main-min.css?v={{ site.time | date: '%s' }}">
+    <link rel="stylesheet" href="/css/pages.css?v={{ site.time | date: '%s' }}">
+
+
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFAF0">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">
+
+    {% include jsonld.html %}
+    {% include analytics.html %}
+  </head>
+
+  <body>
+    <a class="visually-hidden-focusable skip-link" href="#page-content">Aller au contenu</a>
+    <header id="header" class="header d-flex justify-content-center">
+      <div class="header__navigation d-flex justify-content-start">
+        <nav id="menu" class="menu" aria-label="Navigation principale">
+          <ul class="menu__list d-flex justify-content-start">
+{% include menu-items.html %}
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="logo">
+      <a href="/" class="logo__link" aria-label="dontbe.cool, accueil">
+        <img src="/img/favicon/favicon.avif" alt="" width="125" height="125" style="object-fit:contain; width:50px; height:auto;">
+        <span class="logo-text">dontbe.cool*</span>
+      </a>
+    </div>
+
+    <main id="page-content" class="page-content page-v2">
+      {{ content }}
+    </main>
+
+    <div class="page-content page-v2">
+      {% include site-footer.html %}
+    </div>
+    {% include button-hover.html %}
+    {% include calendly.html %}
+  </body>
+</html>

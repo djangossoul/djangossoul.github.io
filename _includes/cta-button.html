@@ -1,0 +1,13 @@
+{%- comment -%}
+Bouton "Discutons en visio !" (Calendly), identique au bouton rond du haut de l'accueil (btn-circle-text hover-circle).
+Le lien fonctionne sans JavaScript (nouvel onglet) ; avec JavaScript, la fenêtre Calendly s'ouvre sur la page.
+L'effet au survol est assuré par _includes/button-hover.html. Paramètre facultatif : include.class (classes du conteneur).
+La note de durée suit le bouton (audit CONV-10).
+{%- endcomment -%}
+<div class="cta-circle {{ include.class }}">
+  <a class="btn btn-circle-text hover-circle" aria-label="Discutons en visio !" href="{{ site.calendly }}" target="_blank" rel="noopener">
+    <em></em>
+    <span class="btn-caption">Discutons <br>en visio !</span>
+  </a>
+  <p class="cta-note">Rendez-vous de {{ site.calendly_duree }} en visio.</p>
+</div>

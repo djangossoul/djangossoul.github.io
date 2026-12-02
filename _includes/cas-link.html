@@ -1,0 +1,12 @@
+{%- comment -%}
+Lien vers l'étude de cas publiée du type de projet de la page (P6). Rien n'est affiché si aucun cas n'est publié.
+Sortie en Markdown : un élément de liste placé en tête de la liste "Réalisations liées" (.link-lines), pour avoir
+la même taille et les mêmes séparateurs que les autres réalisations. Le h1 du cas "Nom : description" est découpé
+au premier " : ". L'include doit être sur la ligne qui précède directement le premier "- " de la liste.
+{%- endcomment -%}
+{%- assign cas_publies = site.cas | where: "project_type", page.project_type %}
+{%- for c in cas_publies %}
+{%- assign nom = c.h1 | split: " : " | first %}
+{%- assign descr = c.h1 | remove_first: nom | remove_first: " : " %}
+- [{{ nom }}, étude de cas détaillée]({{ c.url }}) : {{ descr }}.
+{%- endfor -%}
