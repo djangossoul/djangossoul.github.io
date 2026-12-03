@@ -823,3 +823,24 @@ Fait :
 Points à vérifier :
 - Pour une nouvelle capture d'étude de cas, générer aussi la version -700.jpg (script de redimensionnement System.Drawing, largeur 700, qualité 80), sinon l'image ne s'affiche pas.
 - Relancer Lighthouse en ligne après le push.
+
+## 2026-12-03 : Lighthouse après les corrections (branche p7)
+
+Fait (même protocole que la mesure du matin, après le push des corrections) :
+
+| Page | Perf. avant -> après | Access. avant -> après | LCP avant -> après | Poids |
+|---|---|---|---|---|
+| Accueil, mobile | 63 -> 69 | 96 -> 100 | 6,5 s -> 5,8 s | 1 078 Ko |
+| Accueil, ordinateur | 94 -> 95 | 100 | 1,4 s | 1 078 Ko |
+| E-commerce, mobile | 81 -> 82 | 96 -> 100 | 3,8 s -> 3,7 s | 386 Ko |
+| E-commerce, ordinateur | 99 | 100 | 0,9 s -> 0,8 s | 386 Ko |
+| Marketplace, mobile | 82 -> 80 | 96 -> 100 | 3,6 s -> 3,9 s | 386 Ko |
+| FAQ, mobile | 83 | 100 | 3,7 s -> 3,6 s | 387 Ko |
+| Kaa Couture, mobile | 82 -> 83 | 95 -> 100 | 3,7 s | 830 -> 520 Ko |
+
+- Accessibilité à 100 sur les 7 mesures ; bonnes pratiques et SEO à 100 partout.
+- Les écarts de performance de quelques points (accueil 63 -> 69, marketplace 82 -> 80) relèvent surtout de la variation normale d'une mesure à l'autre : les corrections ne visaient pas la vitesse, sauf les images de l'étude de cas (310 Ko de moins).
+
+Reste (chantier plus lourd, non engagé) :
+- Pages internes : les 3 feuilles CSS bloquent l'affichage (environ 2 s de gain estimé en mobile).
+- Accueil mobile : animation d'entrée qui retarde la photo du hero, 114 Ko de JavaScript inutilisé dans libs.min.js, 2 215 éléments.
