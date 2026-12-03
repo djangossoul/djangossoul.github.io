@@ -1092,3 +1092,16 @@ Fait (site en ligne, Lighthouse 12, après vérification que la nouvelle page d'
 Reste (accueil mobile, gains faibles) : 75 Ko de JavaScript inutilisé dans libs.min.js ; 2 206 éléments ; Render Delay du LCP encore de 1,5 à 2,1 s en simulation (pages.css et home-theme.css bloquent l'affichage).
 
 Point à vérifier : sur un vrai téléphone, le menu, les popups et les bandeaux répondent dès les premières secondes.
+
+## 2026-12-03 : Google Business Profile, GoatCounter, secteur LinkedIn, app.js retiré (branche p7)
+
+Fait :
+- Google Business Profile : la fiche existe déjà (précisé par Guillaume). Zone de service : Reims, Bétheny, Tinqueux, Saint-Brice-Courcelles, Cormontreuil. Horaires : du lundi au vendredi, de 9 h à 17 h. Reporté dans PRESENCE-EXTERNE.md (section 3) et dans CLAUDE.md.
+- GoatCounter : Guillaume accepte l'écart avec la recommandation de 25 mois de la CNIL (pas de suppression annuelle). Reporté dans CNIL-GOATCOUNTER.md et CLAUDE.md. Les mentions légales restent sans durée de conservation.
+- Secteur LinkedIn : le champ "Secteur" se trouve dans la fenêtre "Modifier le résumé" (crayon de la section d'introduction), plus bas que le titre. Lu sans rien enregistrer : la valeur actuelle est "Technologie, information et Internet". Elle convient. Source : https://www.linkedin.com/help/linkedin/answer/a595160 (aide LinkedIn, champ "Industry" de la fenêtre d'intro).
+- js/app.js supprimé : source non minifiée, jamais chargée par le site, restée à l'ancienne version (bootstrap.ScrollSpy). js/app-min.js est la seule version à modifier. Le commentaire de _includes/button-hover.html pointe désormais vers app-min.js (commentaire Liquid, pas de changement visible).
+
+Reste à compléter par Guillaume :
+- Adresse publique de la fiche Google Business Profile : à fournir si elle doit être ajoutée au JSON-LD (sameAs), comme Trustpilot.
+- Premier relevé de citations (docs/geo/suivi/).
+- Photo d'au moins 800 x 800 px.

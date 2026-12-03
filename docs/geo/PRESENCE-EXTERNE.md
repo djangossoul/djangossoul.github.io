@@ -33,7 +33,7 @@ Les résultats de recherche n'affichent que le début du titre : "Chef de projet
 
 - Poste actuel affiché : Chef de projet web indépendant, dontbe.cool.
 - Lieu : Reims, Grand Est, France. LinkedIn propose des villes : Reims est plus recherché que Bétheny, comme sur le site.
-- Secteur : choisir dans la liste de LinkedIn le plus proche de "Services et conseil en informatique" ou "Conception de sites web". [À COMPLÉTER PAR GUILLAUME : choix dans la liste]
+- Secteur : champ "Secteur" de la fenêtre "Modifier le résumé" (crayon de la section d'introduction, plus bas que le titre du profil). Valeur actuelle, lue le 2026-12-03 : "Technologie, information et Internet". Elle convient ; la changer n'est pas nécessaire.
 
 ### URL personnalisée
 
@@ -250,18 +250,24 @@ https://support.google.com/business/answer/9157481 (zones de service : 20 au plu
 https://support.google.com/business/answer/3039617 (description : 750 caractères au plus, ni URL ni HTML ; jusqu'à 9 catégories en plus de la principale)
 https://support.google.com/business/answer/7249669 (catégories : choisir dans la liste, pas de catégorie créée) -->
 
-### Éligibilité : le point à trancher
+### État (2026-12-03)
+
+La fiche existe déjà (précisé par Guillaume le 2026-12-03).
+- Zone de service : Reims, Bétheny, Tinqueux, Saint-Brice-Courcelles, Cormontreuil.
+- Horaires : du lundi au vendredi, de 9 h à 17 h.
+
+### Éligibilité
 
 Google exige un contact en personne avec les clients pendant les horaires indiqués ("make in-person contact with customers during its stated hours"). Les entreprises uniquement en ligne ne sont pas éligibles.
 
-Guillaume rencontre en personne les clients de l'agglomération de Reims, et pas au-delà. La fiche n'est donc défendable que pour cette zone, comme entreprise à zone de service. Si ces rencontres sont rares, la fiche risque une suspension. [À COMPLÉTER PAR GUILLAUME : créer la fiche ou non]
+Guillaume rencontre en personne les clients de l'agglomération de Reims, et pas au-delà. La fiche n'est donc défendable que pour cette zone, comme entreprise à zone de service. Si ces rencontres sont rares, la fiche risque une suspension. La fiche existe : la garder limitée à cette zone.
 
-### Si la fiche est créée
+### Réglages de la fiche
 
 - Nom : "dontbe.cool" ou "Guillaume Pelletier", tel qu'il figure sur les factures. Rien d'autre : ajouter "chef de projet web Reims" au nom est interdit.
 - Adresse : renseignée pour la vérification, puis masquée. Guillaume ne reçoit pas de clients à Bétheny ("you should hide your business address from customers").
-- Zone de service : les communes de l'agglomération de Reims où une rencontre est possible, par exemple Reims, Bétheny, Cormontreuil, Tinqueux, Saint-Brice-Courcelles. [À COMPLÉTER PAR GUILLAUME : liste exacte, 20 au plus]. Pas de rayon, pas de "France entière".
-- Horaires : ceux où une rencontre ou un appel est réellement possible. [À COMPLÉTER PAR GUILLAUME]
+- Zone de service : les communes de l'agglomération de Reims où une rencontre est possible, par exemple Reims, Bétheny, Cormontreuil, Tinqueux, Saint-Brice-Courcelles. Choix de Guillaume (2026-12-03) : Reims, Bétheny, Tinqueux, Saint-Brice-Courcelles, Cormontreuil. Pas de rayon, pas de "France entière".
+- Horaires : ceux où une rencontre ou un appel est réellement possible. Choix de Guillaume (2026-12-03) : du lundi au vendredi, de 9 h à 17 h.
 - Catégorie principale : la plus précise trouvée dans la liste de l'éditeur. Chercher "Concepteur de sites Web" ou "Service de conception de sites Web" (noms non vérifiés : la liste officielle n'était pas lisible le 2026-12-03). Catégories secondaires possibles, si elles existent : "Consultant en marketing Internet", "Développeur de logiciels". En choisir le moins possible : Google conseille "as few categories as possible".
 - Site web : https://dontbe.cool. Lien de rendez-vous : https://calendly.com/dontbecool/avant-vente.
 - Téléphone : facultatif sur la fiche ; le laisser vide (décision du 2026-12-02).

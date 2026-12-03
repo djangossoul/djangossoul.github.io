@@ -27,7 +27,8 @@ Faits (seule source autorisée, ne rien inventer au-delà) :
 - Les clients n'ont pas refusé d'apparaître dans le portfolio (nom et lien publiables). Les résultats chiffrés et les incidents demandent un accord explicite. Décidé le 2026-12-03 : Guillaume ne demandera pas cet accord. Les résultats chiffrés et les incidents des clients ne sont donc pas publiés, et aucune tâche ne les attend plus.
 - Témoignages (précisé le 2026-12-03) : recueillis sur le profil LinkedIn de Guillaume, sur son profil Malt et sur Trustpilot (https://fr.trustpilot.com/review/dontbe.cool).
 - Profils (décidé le 2026-12-03) : la disponibilité Malt n'est pas affichée ; les langues reprennent celles du CV ; les expériences de 2008 à 2013 restent telles qu'elles sont sur LinkedIn. Le tarif journalier reste affiché sur Malt, qui l'exige pour apparaître dans les résultats de recherche (précisé le 2026-12-03) ; son montant n'est jamais repris sur le site ni dans le dépôt. Sur Malt, l'expérience MyYogaConnect est retirée, Kowabonga et F.Iniciativas sont ajoutées. LinkedIn ne propose pas de télétravail complet dans les lieux de la recherche de CDI.
-- GoatCounter (précisé le 2026-12-03) : aucun réglage ne limite la durée de conservation des statistiques agrégées, gardées jusqu'à suppression manuelle.
+- GoatCounter (précisé le 2026-12-03) : aucun réglage ne limite la durée de conservation des statistiques agrégées, gardées jusqu'à suppression manuelle. Écart avec la recommandation de 25 mois de la CNIL accepté par Guillaume (2026-12-03) : pas de suppression annuelle.
+- Google Business Profile (précisé le 2026-12-03) : la fiche existe. Zone de service : Reims, Bétheny, Tinqueux, Saint-Brice-Courcelles, Cormontreuil. Horaires : du lundi au vendredi, de 9 h à 17 h.
 - Ecologis Énergies (vérifié le 2026-12-03) : ecologisenergies.fr affiche que le nom de domaine est à vendre. Le domaine reste cité en texte seul, sans lien.
 
 Règles de rédaction :

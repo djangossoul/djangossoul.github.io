@@ -38,6 +38,7 @@ GoatCounter fonde son analyse sur l'absence de donnée personnelle et sur l'int�
 ## À faire par Guillaume
 
 - Conservation : la CNIL recommande 25 mois au plus. C'est une recommandation, pas une condition de l'exemption. Les statistiques de GoatCounter sont agrégées et ne contiennent pas de donnée personnelle, ce qui limite l'enjeu. Pour suivre quand même la recommandation, supprimer à la main, une fois par an, les statistiques de plus de 25 mois, si GoatCounter le permet. Sinon, noter ici l'écart accepté.
+  - Décision de Guillaume (2026-12-03) : écart accepté. Les statistiques agrégées sont gardées sans suppression annuelle.
 - Les mentions légales n'indiquent pas de durée de conservation : n'en ajouter une que si elle est réellement appliquée.
 - Laisser désactivée l'option qui enregistre chaque page vue individuellement, sauf besoin précis.
 - Revoir cette évaluation une fois par an, ou si GoatCounter change sa politique de confidentialité (la CNIL recommande un "réexamen périodique").
