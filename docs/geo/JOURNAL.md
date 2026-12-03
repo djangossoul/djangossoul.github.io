@@ -992,3 +992,36 @@ Fait (site en ligne, Lighthouse 12 ; accueil mobile mesuré trois fois) :
 - Vérifié en ligne : img/og-dontbecool.jpg et img/guillaume-pelletier.jpg répondent (HTTP 200), og:image pointe vers la nouvelle image, gallery-init.js n'est plus chargé.
 
 Reste (accueil mobile, gain incertain) : purge du CSS du thème, retrait de Bootstrap (seul ScrollSpy est utilisé), réduction du nombre d'éléments (2 206).
+
+## 2026-12-03 : vérification des profils, vitesse de l'accueil, relevé de citations (branche p7)
+
+Fait :
+- Profils LinkedIn et Malt relus en ligne (lecture seule, rien modifié), comparés à PRESENCE-EXTERNE.md et aux faits de CLAUDE.md.
+  - LinkedIn conforme : titre (version sans CDI), lieu, site, section Infos (une phrase d'accroche ajoutée par Guillaume en tête), expérience dontbe.cool avec les 5 projets représentatifs, services, recherche de CDI visible des recruteurs seulement.
+  - Malt conforme : titre (version courte), description, expérience dontbe.cool, 5 compétences en tête (E-commerce, Marketplace, WordPress, WooCommerce, Gestion de projet web).
+- Accueil, Bootstrap JS retiré de js/libs.min.js (80 Ko bruts) : seul bootstrap.ScrollSpy servait. Remplacé dans js/app-min.js par une vingtaine de lignes : le lien de la dernière section passée au-dessus de 60 % de la fenêtre reçoit la classe active (comme rootMargin -40 %), un clic fait défiler en douceur (sans animation si le visiteur demande moins d'animations). Attention : Bootstrap était collé à SplitType sur la même ligne ; la coupe s'arrête à la fin du bundle Bootstrap (après "Tooltip:...}})),"). libs.min.js : 161 -> 138 Ko gzip.
+- Accueil, CSS du thème réduit : _scripts/purge_internal_css.rb accepte l'argument "home" et écrit css/home-theme.css à partir de l'accueil seul (537 -> 118 Ko bruts), avec une liste blanche pour les classes posées en JavaScript (Magnific Popup mfp-*, SplitType, pin-spacer, classes de Modernizr et de détection du navigateur, is-hidden, is-visible). index.html charge ce fichier au lieu de plugins-min.css et main-min.css, qui restent les sources.
+- Accueil, Google Fonts chargée sans bloquer le rendu (media="print" puis "all", avec noscript), comme sur les pages internes.
+- Vérifié : captures pleine page identiques au pixel près sur ordinateur (1350 px, clair et sombre) ; sur mobile (412 px), les écarts avant/après sont exactement ceux de deux captures successives sans changement (zones animées). Menu actif sur Accueil, Projets, À propos, Contact et entre deux sections ; clic sur un lien du menu ; fenêtre de projet (Magnific Popup) ; bouton pause des bandeaux ; bascule clair/sombre. Aucune erreur de console.
+- Lighthouse mobile en local (fichiers non compressés, à titre de comparaison seulement) : performance 56 -> 62, FCP 8,6 -> 5,5 s, LCP 10,4 -> 7,5 s, poids 1 811 -> 1 324 Kio.
+- Relevé de citations : docs/geo/suivi/releves.csv ne contient que l'en-tête. Aucun relevé à analyser ; rien n'a été inventé.
+
+Reste à compléter par Guillaume :
+- Premier relevé de citations : poser les 20 questions de docs/geo/suivi/requetes.csv aux moteurs, une ligne par réponse dans releves.csv, puis `ruby _scripts/rapport_citations.rb`.
+- LinkedIn :
+  - Kowabonga commence en février 2016 sur LinkedIn, en janvier 2016 dans les faits du site.
+  - Recherche de CDI : lieux "Reims, sur site, hybride" ; le télétravail complet n'y figure pas.
+  - Formation : "Polytech'Paris-Sud" sur LinkedIn et "Polytech Paris-Sud" sur Malt, "Polytech Paris-Saclay" sur le site et dans le JSON-LD. Choisir un nom et l'utiliser partout.
+  - Facultatif : "Diplôme co-délivré avec l'École des Mines" dans la description de Dauphine ; compétences épinglées orientées CDI (aucun outil : choix possible) ; section Sélection composée de posts et non des liens du site.
+- Malt :
+  - Le tarif journalier est affiché sur le profil public, alors que la décision était de ne pas l'afficher. Le masquer si Malt le permet, sinon noter que Malt l'impose.
+  - Langues différentes de LinkedIn (anglais "complète" sur Malt, "fonctionnelle" sur LinkedIn ; allemand absent de Malt). Les aligner sur le CV.
+  - Préférence "En télétravail uniquement" : une rencontre en personne est possible dans l'agglomération de Reims.
+  - Expériences : MyYogaConnect est intitulée "Développeur web" et ne mentionne pas la coordination ; Kowabonga et F.Iniciativas absentes.
+  - Compétences au-delà des 5 premières anciennes (Vidéo, Email marketing, PHP 5) ; Paid Memberships Pro, The Events Calendar et Cahier des charges absents. Catégories : trois catégories de développeur, aucune de gestion de projet.
+  - Portfolio non vérifié : Malt le masque aux visiteurs non connectés.
+
+Points à vérifier :
+- Après le push : relancer Lighthouse en ligne sur l'accueil (mobile et ordinateur) et ouvrir l'accueil sur un téléphone.
+- js/app.js (source non minifiée, non chargée par le site) appelle encore bootstrap.ScrollSpy : il n'est plus à jour par rapport à app-min.js.
+- À chaque changement de l'accueil ou du thème : relancer `bundle exec ruby _scripts/purge_internal_css.rb home`, sinon une nouvelle classe peut rester sans style.

@@ -40,8 +40,9 @@ last_modified_at: 2026-12-03
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Google Fonts -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap">
+    <!-- Google Fonts, chargée sans bloquer le rendu comme sur les pages internes (2026-12-03) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"></noscript>
 
     <!-- Facebook Metadata Start -->
     <meta property="og:type" content="website">
@@ -66,11 +67,9 @@ last_modified_at: 2026-12-03
     <link rel="preload" href="img/services/hero-01.avif" as="image" type="image/avif" fetchpriority="high">
 
     <!-- Template Styles Start -->
-    <link rel="preload" href="css/plugins-min.css?v={{ site.time | date: '%s' }}" as="style">
-    <link rel="preload" href="css/main-min.css?v={{ site.time | date: '%s' }}" as="style">
-    <!-- Critical CSS loaded synchronously -->
-    <link rel="stylesheet" type="text/css" href="css/plugins-min.css?v={{ site.time | date: '%s' }}">
-    <link rel="stylesheet" type="text/css" href="css/main-min.css?v={{ site.time | date: '%s' }}">
+    <!-- Thème réduit aux règles utilisées par l'accueil (2026-12-03) : css/home-theme.css est généré depuis
+         plugins-min.css et main-min.css par `_scripts/purge_internal_css.rb home` (537 Ko -> 118 Ko non compressés). -->
+    <link rel="stylesheet" type="text/css" href="css/home-theme.css?v={{ site.time | date: '%s' }}">
     <style>.title__aside::before{content:attr(data-text)}</style>
     <link rel="stylesheet" type="text/css" href="css/pages.css?v={{ site.time | date: '%s' }}">
 

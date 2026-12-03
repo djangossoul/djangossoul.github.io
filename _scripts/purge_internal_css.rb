@@ -2,13 +2,17 @@
 #
 # Pourquoi : les pages internes chargeaient plugins-min.css et main-min.css en entier (environ 525 Ko
 # non compressés), alors qu'elles n'en utilisent qu'une petite partie. Lighthouse mesurait environ 2 s
-# de rendu bloqué sur mobile. L'accueil garde les fichiers complets.
+# de rendu bloqué sur mobile. L'accueil a reçu le même traitement le 2026-12-03 (mode "home" ci-dessous).
 #
 # Usage, après `bundle exec jekyll build` :
 #   bundle exec ruby _scripts/purge_internal_css.rb
+#   bundle exec ruby _scripts/purge_internal_css.rb home
 #   bundle exec jekyll build
-# Écrit css/internal-theme.css (versionné). À relancer quand un gabarit, un include, une page interne,
-# plugins-min.css ou main-min.css change.
+# Sans argument : écrit css/internal-theme.css, à partir des pages internes.
+# Avec "home" (ajouté le 2026-12-03) : écrit css/home-theme.css, à partir de l'accueil seul, avec une liste
+# blanche plus large pour les classes ajoutées en JavaScript sur l'accueil (Magnific Popup, SplitType,
+# ScrollTrigger, détection du navigateur et de Modernizr, classes posées par app-min.js).
+# Fichiers versionnés. À relancer quand un gabarit, un include, une page, plugins-min.css ou main-min.css change.
 #
 # Méthode : chaque sélecteur est testé avec Nokogiri sur toutes les pages HTML de _site sauf l'accueil,
 # sans ses pseudo-classes. Un sélecteur est gardé s'il correspond à un élément, si Nokogiri ne sait pas
@@ -19,10 +23,16 @@ require "nokogiri"
 ROOT = File.expand_path("..", __dir__)
 SITE = File.join(ROOT, "_site")
 SOURCES = %w[css/plugins-min.css css/main-min.css].freeze
-OUTPUT = File.join(ROOT, "css/internal-theme.css")
-SAFELIST = /\b(no-touch|touch|calendly|is-active|active|show|open|loaded)\b|color-scheme/
+HOME = ARGV[0] == "home"
+OUTPUT = File.join(ROOT, HOME ? "css/home-theme.css" : "css/internal-theme.css")
+SAFELIST = if HOME
+             /\b(no-touch|touch|calendly|is-active|is-hidden|is-visible|active|show|open|loaded|js|no-js|svg|no-svg|chrome|webkit|safari|firefox|win|mac|linux|mobile|ios|android|ie|edge|word|char|line|pin-spacer|typed-cursor)\b|mfp-|color-scheme/
+           else
+             /\b(no-touch|touch|calendly|is-active|active|show|open|loaded)\b|color-scheme/
+           end
 
-pages = Dir.glob(File.join(SITE, "**/*.html")).reject { |f| f == File.join(SITE, "index.html") }
+index = File.join(SITE, "index.html")
+pages = HOME ? [index] : Dir.glob(File.join(SITE, "**/*.html")).reject { |f| f == index }
 abort "Aucune page dans _site : lancer jekyll build d'abord." if pages.empty?
 DOCS = pages.map { |f| Nokogiri::HTML5(File.read(f, encoding: "utf-8")) }
 
@@ -162,7 +172,7 @@ def purge(items)
   out
 end
 
-result = +"/* Généré par _scripts/purge_internal_css.rb à partir de #{SOURCES.join(' et ')}. Ne pas modifier à la main. */\n"
+result = +"/* Généré par _scripts/purge_internal_css.rb#{HOME ? ' home' : ''} à partir de #{SOURCES.join(' et ')}. Ne pas modifier à la main. */\n"
 before = 0
 SOURCES.each do |src|
   css = File.read(File.join(ROOT, src), encoding: "utf-8")
