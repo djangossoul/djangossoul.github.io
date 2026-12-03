@@ -48,6 +48,10 @@ social:
   linkedin: "https://www.linkedin.com/in/guillaumepelletier1/"
   malt: "https://www.malt.fr/profile/guillaumepelletier" # Vide = lien masqué.
   trustpilot: "https://fr.trustpilot.com/review/dontbe.cool" # Adresse donnée par Guillaume le 2026-12-03 (page refusée aux lectures automatiques, HTTP 403).
+  # Fiche Google Business Profile "dontbe.cool". Lien de partage donné par Guillaume le 2026-12-03 (share.google),
+  # remplacé par l'adresse Google Maps stable de la fiche (identifiant cid), vérifiée le 2026-12-03 : elle ouvre la fiche
+  # "dontbe.cool", dont le site web est dontbe.cool.
+  google_business: "https://maps.google.com/?cid=2286681716504063883"
 
 # Hébergeur du site (mentions légales). Le site est servi par GitHub Pages, derrière Cloudflare.
 # Source : https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement

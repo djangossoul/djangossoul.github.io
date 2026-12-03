@@ -1105,3 +1105,11 @@ Reste à compléter par Guillaume :
 - Adresse publique de la fiche Google Business Profile : à fournir si elle doit être ajoutée au JSON-LD (sameAs), comme Trustpilot.
 - Premier relevé de citations (docs/geo/suivi/).
 - Photo d'au moins 800 x 800 px.
+
+## 2026-12-03 : fiche Google Business Profile ajoutée au JSON-LD (branche p7)
+
+Fait :
+- Lien de partage donné par Guillaume (share.google). Il redirige vers une recherche Google sur l'entité /g/11q7z_vlfb. L'adresse Google Maps stable de la fiche en a été tirée : https://maps.google.com/?cid=2286681716504063883. Vérifiée dans Chrome : elle ouvre la fiche "dontbe.cool", dont le site web est dontbe.cool.
+- _config.yml : social.google_business. _includes/jsonld.html : le sameAs du ProfessionalService liste Trustpilot et la fiche Google (sur toutes les pages, le bloc étant commun).
+- check_jsonld.rb : 19 pages, aucun problème. Aucun contenu visible modifié, donc pas de last_modified_at.
+- PRESENCE-EXTERNE.md : adresse de la fiche dans la section 3 et dans le tableau des annuaires.

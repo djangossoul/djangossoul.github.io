@@ -80,8 +80,11 @@ https://schema.org/FAQPage, https://schema.org/BreadcrumbList, https://schema.or
       },
       "areaServed": {{ area }},
       "knowsLanguage": "fr"
-      {%- if site.social.trustpilot and site.social.trustpilot != "" %},
-      "sameAs": [{{ site.social.trustpilot | jsonify }}]
+      {%- assign business_links = "" | split: "" -%}
+      {%- if site.social.trustpilot and site.social.trustpilot != "" -%}{%- assign business_links = business_links | push: site.social.trustpilot -%}{%- endif -%}
+      {%- if site.social.google_business and site.social.google_business != "" -%}{%- assign business_links = business_links | push: site.social.google_business -%}{%- endif -%}
+      {%- if business_links.size > 0 %},
+      "sameAs": {{ business_links | jsonify }}
       {%- endif %}
     },
     {

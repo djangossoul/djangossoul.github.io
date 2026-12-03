@@ -252,7 +252,7 @@ https://support.google.com/business/answer/7249669 (catégories : choisir dans l
 
 ### État (2026-12-03)
 
-La fiche existe déjà (précisé par Guillaume le 2026-12-03).
+La fiche existe déjà (précisé par Guillaume le 2026-12-03) : https://maps.google.com/?cid=2286681716504063883 (nom affiché : dontbe.cool ; site web : dontbe.cool). Elle figure dans le JSON-LD du site (sameAs du ProfessionalService).
 - Zone de service : Reims, Bétheny, Tinqueux, Saint-Brice-Courcelles, Cormontreuil.
 - Horaires : du lundi au vendredi, de 9 h à 17 h.
 
@@ -294,7 +294,7 @@ Vérifiés en ligne le 2026-12-03 (page chargée, contenu de 2026). Aucune inscr
 |---|---|---|---|---|
 | 1 | LinkedIn | https://www.linkedin.com/in/guillaumepelletier1/ | Réseau professionnel | Source citée par le site (sameAs), recruteurs pour le CDI |
 | 2 | Malt | https://www.malt.fr/profile/guillaumepelletier | Plateforme de freelances | Source citée par le site ; des profils y annoncent des missions en Suisse romande |
-| 3 | Google Business Profile | https://business.google.com/ | Fiche locale Google | Recherches "à Reims" (sous réserve d'éligibilité, section 3) |
+| 3 | Google Business Profile | https://maps.google.com/?cid=2286681716504063883 | Fiche locale Google | Fiche existante ; recherches "à Reims" ; liée depuis le JSON-LD (sameAs) depuis le 2026-12-03 |
 | 4 | Codeur.com | https://www.codeur.com/users/sign_up?typology=prestataire | Appels d'offres de projets web | Compte gratuit ; répondre aux projets demande un abonnement |
 | 5 | Freelance-Informatique | https://www.freelance-informatique.fr/freelances | Missions IT | Dépôt de profil annoncé gratuit ; surtout du développement |
 | 6 | FreelanceRepublik | https://www.freelancerepublik.com/portail | Freelances tech sélectionnés | Gratuit pour le freelance, profil validé à la main |
