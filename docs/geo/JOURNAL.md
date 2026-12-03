@@ -857,3 +857,22 @@ Fait :
 Points à vérifier :
 - Relancer `bundle exec ruby _scripts/purge_internal_css.rb` après `jekyll build` quand un gabarit, un include, une page interne ou le CSS du thème change, puis rebuilder. Une nouvelle classe du thème absente du fichier généré ne serait pas stylée.
 - Relancer Lighthouse en ligne après le push (le serveur local ne compresse pas, la mesure locale n'est pas représentative).
+
+## 2026-12-03 : Lighthouse après l'allègement du CSS des pages internes (branche p7)
+
+Fait (même protocole, site en ligne, Lighthouse 12) :
+
+| Page | Perf. avant -> après | FCP avant -> après | LCP avant -> après | Poids |
+|---|---|---|---|---|
+| E-commerce, mobile | 82 -> 95 | 3,4 s -> 1,9 s | 3,7 s -> 2,6 s | 386 -> 322 Ko |
+| E-commerce, ordinateur | 99 | 0,6 s | 0,8 s | 386 -> 322 Ko |
+| Marketplace, mobile | 80 -> 89 | 2,7 s | 3,9 s -> 3,1 s | 386 -> 322 Ko |
+| FAQ, mobile | 83 -> 90 | 2,7 s | 3,6 s -> 3,0 s | 387 -> 323 Ko |
+| Kaa Couture, mobile | 83 -> 90 | 2,7 s | 3,7 s -> 3,0 s | 520 -> 456 Ko |
+
+- Accessibilité, bonnes pratiques et SEO à 100 sur les 5 mesures.
+- Le blocage restant vient des deux petites feuilles (internal-theme.css 11 Ko et pages.css 7 Ko compressés) : il s'agit surtout du temps de connexion simulé, pas de leur poids.
+
+Reste (optionnel) :
+- Intégrer ces deux feuilles dans le head des pages internes supprimerait les deux requêtes bloquantes, au prix d'un HTML plus lourd et sans cache entre les pages.
+- Accueil mobile : inchangé (animation d'entrée, JavaScript inutilisé, 2 215 éléments).
