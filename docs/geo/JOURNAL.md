@@ -1113,3 +1113,28 @@ Fait :
 - _config.yml : social.google_business. _includes/jsonld.html : le sameAs du ProfessionalService liste Trustpilot et la fiche Google (sur toutes les pages, le bloc étant commun).
 - check_jsonld.rb : 19 pages, aucun problème. Aucun contenu visible modifié, donc pas de last_modified_at.
 - PRESENCE-EXTERNE.md : adresse de la fiche dans la section 3 et dans le tableau des annuaires.
+
+## 2026-12-03 : premier relevé de citations (branche p7)
+
+Fait :
+- Relevé fait par Claude dans le navigateur intégré de l'application, sans compte, le 2026-12-03. Les 20 requêtes de docs/geo/suivi/requetes.csv, une nouvelle conversation par requête. Résultats dans releves.csv, rapport dans rapport.md.
+- dontbe.cool n'est cité dans aucune des 46 réponses relevées : ChatGPT 0/20, Google AI Overviews 0/20, Gemini 0/6.
+- Concurrents les plus cités : La Fabrique du Net (5), Codeur.com (4), IMPAAKT et La Main Web (3). Sur les requêtes locales, les moteurs citent des agences rémoises et des plateformes de freelances (Malt, Codeur.com).
+- Colonne concurrents_cites : prestataires nommés dans la réponse (ChatGPT, Gemini) ; pour Google, sources de l'Aperçu IA et premiers résultats naturels quand ce sont des prestataires. Les éditeurs de logiciels et les tutoriels ne sont pas comptés comme concurrents ; ils sont notés dans l'extrait.
+- _scripts/rapport_citations.rb : lecture des CSV par File.read puis CSV.parse. CSV.read échouait sur Windows avec un fichier en fins de ligne CRLF ("Any value after quoted field isn't allowed"). Vérifié sur une copie CRLF du relevé.
+
+Moteurs non relevés :
+- Perplexity : sans compte, la question renvoie vers l'inscription.
+- Copilot : la page demande un compte Microsoft ("gratuit avec un compte Microsoft connecté").
+- Claude.ai : redirection vers la page de connexion.
+- Gemini, requêtes 7 à 20 : après 6 réponses, la réponse suivante est grisée et la page demande de se connecter. Le blocage n'a pas été contourné.
+
+Biais à garder en tête pour comparer les relevés :
+- Sans compte, ChatGPT et Gemini localisent par l'adresse IP (Reims). Sur des requêtes sans lieu, ChatGPT propose des prestataires rémois. Un relevé fait depuis une autre ville donnerait d'autres noms.
+- Les réponses varient d'une session à l'autre : un relevé est un instantané, pas une mesure stable.
+
+Reste à compléter par Guillaume :
+- Relevé avec ses comptes (Perplexity, Copilot, Claude, Gemini au-delà de 6 questions), s'il veut couvrir ces moteurs. Même format, même date pour toutes les lignes d'un relevé.
+- Prochain relevé : dans un mois environ, pour mesurer l'évolution.
+
+Points à vérifier : aucun.

@@ -15,8 +15,11 @@ require "csv"
 MOTEURS = ["ChatGPT", "Claude", "Perplexity", "Gemini", "Google AI Overviews", "Copilot"].freeze
 dir = ARGV[0] || File.expand_path("../docs/geo/suivi", __dir__)
 
-requetes = CSV.read(File.join(dir, "requetes.csv"), headers: true, encoding: "bom|utf-8").to_h { |r| [r["id"], r] }
-releves = CSV.read(File.join(dir, "releves.csv"), headers: true, encoding: "bom|utf-8").map(&:to_h)
+# Lecture en chaîne puis CSV.parse : CSV.read échoue sur Windows avec des fins de ligne CRLF
+# et des caractères accentués ("Any value after quoted field isn't allowed", constaté le 2026-12-03, csv 3.3.7).
+lire_csv = ->(nom) { CSV.parse(File.read(File.join(dir, nom), encoding: "bom|utf-8"), headers: true) }
+requetes = lire_csv.("requetes.csv").to_h { |r| [r["id"], r] }
+releves = lire_csv.("releves.csv").map(&:to_h)
 releves.each do |r|
   r["cite"] = %w[oui o yes y 1 true].include?(r["cite"].to_s.strip.downcase)
   r["type_projet"] = requetes.dig(r["requete_id"].to_s.strip, "type_projet") || "inconnu"
