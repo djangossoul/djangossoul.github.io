@@ -975,3 +975,20 @@ Fait :
 Reste à compléter par Guillaume :
 - PRESENCE-EXTERNE.md : secteur LinkedIn (ligne 36) ; Google Business Profile, créer ou non la fiche, zone et horaires (lignes 248 à 255) ; photo d'au moins 800 x 800 px (ligne 335).
 - CNIL-GOATCOUNTER.md : suppression manuelle annuelle des statistiques de plus de 25 mois, ou écart accepté.
+
+## 2026-12-03 : Lighthouse après l'allègement de libs.min.js (branche p7)
+
+Fait (site en ligne, Lighthouse 12 ; accueil mobile mesuré trois fois) :
+
+| Page | Perf. | FCP | LCP | Poids | Éléments |
+|---|---|---|---|---|---|
+| Accueil, mobile (3 mesures) | 83, 72, 72 (avant : 79 et 72) | 2,5 à 3,5 s | 3,9 à 5,3 s | 756 à 763 Ko (avant : 788) | 2 206 (avant : 2 215) |
+| Accueil, ordinateur | 97 | 0,8 s | 1,1 s | 763 Ko | 2 206 |
+| FAQ, mobile | 97 | 1,7 s | 2,4 s | 118 Ko | 447 |
+
+- Accessibilité, bonnes pratiques et SEO à 100 sur les 5 mesures, bouton pause et ligne des sources de témoignages compris.
+- JavaScript inutilisé estimé : 114 -> 90 Ko.
+- L'accueil mobile varie de plus de 10 points d'une mesure à l'autre : le gain de l'allègement est réel en poids mais se lit mal dans le score.
+- Vérifié en ligne : img/og-dontbecool.jpg et img/guillaume-pelletier.jpg répondent (HTTP 200), og:image pointe vers la nouvelle image, gallery-init.js n'est plus chargé.
+
+Reste (accueil mobile, gain incertain) : purge du CSS du thème, retrait de Bootstrap (seul ScrollSpy est utilisé), réduction du nombre d'éléments (2 206).
