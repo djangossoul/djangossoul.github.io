@@ -6,7 +6,7 @@ breadcrumb: "Site de réservation"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: reservation
 sisters: [abonnement, ecommerce]
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 temoignage: "Aurore Guillot"
 permalink: /chef-de-projet-site-reservation/
 ---

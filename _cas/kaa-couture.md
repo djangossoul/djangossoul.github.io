@@ -18,7 +18,7 @@ images:
   - { src: "/img/cas/kaa-couture/configurateur.jpg", alt: "Configurateur de robe personnalisée de Kaa Couture : choix de la dentelle, du tissu, du buste, du dos et des manches, aperçu de la robe et prix", caption: "Le configurateur 2D : la cliente choisit ses options, la robe s'affiche selon ses choix." }
   - { src: "/img/cas/kaa-couture/accueil.jpg", alt: "Page d'accueil du site Kaa Couture", caption: "La page d'accueil du site." }
 date: 2026-12-01
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 published: true # publication demandée par Guillaume le 2026-12-01 (accord client non noté)
 ---
 <!-- Contexte : https://kaacouture.com/ et https://kaacouture.com/portrait/ (lus le 2026-12-01). Le reste : réponses de Guillaume dans docs/geo/QUESTIONS-CAS.md. -->

@@ -810,3 +810,16 @@ Constats :
 
 Points à vérifier :
 - Les mesures Lighthouse depuis le navigateur sans interface ont pu compter quelques visites dans GoatCounter.
+
+## 2026-12-03 : corrections issues de Lighthouse (branche p7)
+
+Fait :
+- Accueil : les 5 cartes de projets (role="button") ont un nom accessible, par exemple aria-label="Site e-commerce, voir le détail" (audit aria-command-name).
+- Contraste : vrai défaut, pas un faux positif. Le bouton rond au milieu des pages de service et des études de cas prenait la règle des liens du contenu (texte sombre, souligné, sur le fond noir du bouton en mobile, contraste 1,15). Règle de css/pages.css limitée aux liens qui ne sont pas des boutons (a:not(.btn)). Vérifié : texte clair sur fond noir, sans soulignement.
+- Études de cas : une version de 700 px est générée à côté de chaque capture (nom-700.jpg, JPEG qualité 80, 10 fichiers, de 21 à 86 Ko au lieu de 67 à 282 Ko). _layouts/cas.html sert les deux tailles (srcset, sizes "(min-width: 992px) 33vw, 80vw") ; le lien ouvre toujours l'original. Vérifié : un téléphone de 375 px charge la version de 700 px.
+- last_modified_at au 2026-12-03 sur les 5 pages de service et les 5 études de cas (bouton corrigé).
+- Build OK, check_jsonld OK.
+
+Points à vérifier :
+- Pour une nouvelle capture d'étude de cas, générer aussi la version -700.jpg (script de redimensionnement System.Drawing, largeur 700, qualité 80), sinon l'image ne s'affiche pas.
+- Relancer Lighthouse en ligne après le push.

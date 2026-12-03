@@ -6,7 +6,7 @@ breadcrumb: "Site sur abonnement"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: abonnement
 sisters: [reservation, marketplace]
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 permalink: /chef-de-projet-site-abonnement/
 ---
 {: .page-lead}

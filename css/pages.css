@@ -75,10 +75,12 @@
 .page-v2 .about-info__label { display: block; font-size: 1.4rem; color: var(--t-medium); margin-bottom: .2rem; }
 
 /* Le thème fixe une taille de police sur tous les liens (22 px) : les liens du contenu
-   reprennent la taille du texte qui les entoure et restent soulignés. */
-.page-v2 .page-section__body a,
-.page-v2 .page-hero__intro a,
-.page-v2 .about-info a,
+   reprennent la taille du texte qui les entoure et restent soulignés.
+   Les boutons (.btn) sont exclus : le bouton rond au milieu des pages de service prenait sinon un texte sombre
+   sur fond noir sur mobile (contraste 1,15, Lighthouse du 2026-12-03). */
+.page-v2 .page-section__body a:not(.btn),
+.page-v2 .page-hero__intro a:not(.btn),
+.page-v2 .about-info a:not(.btn),
 .breadcrumb-nav a,
 .home-project-grid a,
 .popup-page-link a,

@@ -15,7 +15,7 @@ images:
   - { src: "/img/cas/echofab/accueil.jpg", alt: "Accueil du site vitrine d'échofab : formations, publics (entrepreneurs, étudiants, artistes) et événements du fab lab", caption: "Le site vitrine de 2017 : l'accueil présente les formations, les publics et les événements du fab lab." }
   - { src: "/img/cas/echofab/projet.jpg", alt: "Page projet du site vitrine d'échofab : fiche du robot InMoov imprimé en 3D", caption: "Le site vitrine : une page projet du fab lab. La version sur abonnement avec réservation n'est plus en ligne." }
 date: 2026-12-01
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 published: true # publication demandée par Guillaume le 2026-12-01 (accord client non noté)
 ---
 <!-- Contexte : https://www.echofab.quebec/ (lu le 2026-12-01). Le reste : réponses de Guillaume dans docs/geo/QUESTIONS-CAS.md.

@@ -6,7 +6,7 @@ breadcrumb: "Marketplace"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: marketplace
 sisters: [ecommerce, abonnement]
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 temoignage: "Judith Fauconnier"
 permalink: /chef-de-projet-marketplace/
 ---

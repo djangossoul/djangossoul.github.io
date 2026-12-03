@@ -6,7 +6,7 @@ breadcrumb: "Générateur de devis"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: devis
 sisters: [ecommerce, reservation]
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 temoignage: "Romain Plagnard"
 permalink: /chef-de-projet-generateur-de-devis/
 ---

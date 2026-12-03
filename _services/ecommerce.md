@@ -6,7 +6,7 @@ breadcrumb: "Site e-commerce"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: ecommerce
 sisters: [marketplace, devis]
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 temoignage: "Karolle-Anne Taillé"
 temoignage_contexte: "Témoignage donné juste après l'audit UX de la boutique, avant la mise en place du configurateur visuel."
 permalink: /chef-de-projet-site-ecommerce/
