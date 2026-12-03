@@ -1025,3 +1025,20 @@ Points à vérifier :
 - Après le push : relancer Lighthouse en ligne sur l'accueil (mobile et ordinateur) et ouvrir l'accueil sur un téléphone.
 - js/app.js (source non minifiée, non chargée par le site) appelle encore bootstrap.ScrollSpy : il n'est plus à jour par rapport à app-min.js.
 - À chaque changement de l'accueil ou du thème : relancer `bundle exec ruby _scripts/purge_internal_css.rb home`, sinon une nouvelle classe peut rester sans style.
+
+## 2026-12-03 : profils corrigés par Guillaume, relecture (branche p7)
+
+Fait :
+- Relu en ligne après les corrections de Guillaume :
+  - LinkedIn : Kowabonga commence en janvier 2016 ; la formation s'appelle Polytech Paris-Saclay.
+  - Malt : la formation s'appelle Polytech Paris-Saclay ; les expériences sont dontbe.cool, Kowabonga (janvier à août 2016) et F.Iniciativas (septembre 2013 à décembre 2015), avec les textes de PRESENCE-EXTERNE.md ; MyYogaConnect et Communautique ne figurent plus. Lieu de travail : "Accepte de travailler sur site", Reims (jusqu'à 10 km).
+- Réponses de Guillaume reportées dans CLAUDE.md et PRESENCE-EXTERNE.md :
+  - LinkedIn n'a pas d'option de télétravail complet dans les lieux de la recherche de CDI. La section Infos et /parcours/ le précisent déjà.
+  - Le tarif journalier reste affiché sur Malt : c'est un critère pour apparaître dans les résultats de recherche (aide Malt lue le 2026-12-03, source en commentaire). Son montant n'est écrit ni sur le site ni dans le dépôt.
+- Aide Malt sur le lieu de travail lue : jusqu'à cinq villes, périmètre de 10 à 50 km, aucune zone si le travail se fait uniquement à distance. Elle ne dit pas si une zone sur site retire le profil des recherches de missions à distance.
+- Aucune page du site modifiée.
+
+Reste à compléter par Guillaume :
+- Malt, lieu de travail : vérifier dans l'éditeur si la mention "Travaille majoritairement à distance", visible avant le changement, peut être gardée avec la zone de Reims.
+- Malt, langues : l'anglais est "capacité professionnelle complète" sur Malt et "fonctionnelle" sur LinkedIn ; l'allemand ("capacité professionnelle limitée" sur LinkedIn) manque sur Malt.
+- Malt, facultatif : compétences au-delà des 5 premières (Vidéo, Email marketing, PHP 5) ; catégories uniquement de développeur.

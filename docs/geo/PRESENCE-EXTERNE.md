@@ -141,7 +141,7 @@ Ne pas indiquer de tarif (le site n'en publie pas).
 
 - Intitulés : Chef de projet web ; Chef de projet digital.
 - Type de contrat : CDI.
-- Lieux : Reims ; télétravail.
+- Lieux : Reims ; télétravail. LinkedIn ne propose pas de télétravail complet dans ces lieux (constaté par Guillaume le 2026-12-03) : le profil affiche "Reims, sur site, hybride". La section Infos et la page /parcours/ précisent le télétravail complet.
 - Visibilité : choisir l'option réservée aux recruteurs, pour rester discret, comme sur le site (pas de mention à l'accueil ni sur les pages de service).
 
 ### Langues
@@ -170,7 +170,14 @@ La même que sur LinkedIn (`img/guillaume-pelletier.jpg`).
 
 ### Tarif journalier
 
-Non affiché (décision du 2026-12-03). L'aide de Malt le compte parmi les éléments d'un profil "complet".
+Affiché sur Malt. Le tarif journalier fait partie des critères pour apparaître dans les résultats de recherche Malt (précisé par Guillaume le 2026-12-03). Son montant n'est repris ni sur le site ni dans ce dépôt.
+<!-- Aide Malt lue le 2026-12-03 : https://help.malt.com/hc/fr/articles/29532973052178-Comment-rendre-mon-profil-visible-dans-les-recherches (critères de visibilité : photo, titre, 4 compétences, 1 expérience, niveau d'expérience, langue, tarif journalier, localisation et préférences, disponibilité...) -->
+
+### Lieu de travail
+
+Choix fait le 2026-12-03 : "Accepte de travailler sur site", Reims (jusqu'à 10 km).
+<!-- Aide Malt lue le 2026-12-03 : https://help.malt.com/hc/fr/articles/29517405925778-Comment-compl%C3%A9ter-et-modifier-mon-profil-freelance, section "Emplacement et préférences de lieu de travail" : jusqu'à cinq villes, périmètre de 10 à 50 km ; "Si vous travaillez uniquement à distance, n'indiquez aucune zone d'activité." L'aide ne dit pas si une zone sur site retire le profil des recherches de freelances à distance. -->
+L'aide de Malt ne dit pas si cette zone retire le profil des recherches de missions à distance. Avant le changement, le profil affichait aussi "Travaille majoritairement à distance" : vérifier dans l'éditeur si cette mention peut être gardée avec la zone de Reims. La description dit déjà "Je travaille en visio partout en France et en francophonie."
 
 ### Description (bio longue d'ENTITE.md complétée, 960 car., minimum 200)
 
@@ -194,6 +201,8 @@ Malt demande au moins 4 tags. Un guide tiers indique que les 5 premières compé
 Ensuite : Paid Memberships Pro, The Events Calendar, PHP, React, SQL, Symfony, Figma, Trello, Notion, Redmine, Miro, n8n, Jekyll, GitHub Actions, Ansible.
 
 ### Expériences (environ 300 car. chacune, minimum 100)
+
+Fait le 2026-12-03 : les trois expériences ci-dessous sont en ligne ; MyYogaConnect ("Développeur web") et Communautique ne figurent plus sur Malt.
 
 - **Chef de projet web indépendant, dontbe.cool** (depuis septembre 2016) :
   > Pilotage de projets web pour des entrepreneurs et des organismes en France, au Québec et en Suisse : e-commerce, marketplaces, réservation, contenus sur abonnement, générateurs de devis. Cadrage de chaque projet, développement WordPress et WooCommerce sur la plupart, coordination d'intervenants sur les plus lourds.
