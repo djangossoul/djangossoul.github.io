@@ -1138,3 +1138,27 @@ Reste à compléter par Guillaume :
 - Prochain relevé : dans un mois environ, pour mesurer l'évolution.
 
 Points à vérifier : aucun.
+
+## 2026-12-03 : relevé de citations complété avec les comptes de Guillaume (branche p7)
+
+Fait :
+- Relevé fait par Claude dans le Chrome de Guillaume, avec ses comptes, le 2026-12-03. Même méthode : une nouvelle conversation par requête.
+- Pour limiter la personnalisation : Claude.ai en mode incognito (sans mémoire ni historique) ; Gemini en discussion temporaire (réactivée avant chaque requête). Perplexity et Copilot n'ont pas été mis en mode privé.
+- Résultat : dontbe.cool est cité 1 fois sur 109 réponses (relevé de l'après-midi compris). Perplexity, requête 4 (chef de projet web à Reims, e-commerce) : Guillaume Pelletier (dontbe.cool) est recommandé en premier comme interlocuteur unique, avec dontbe.cool en source, devant IMPAAKT, La Main Web, Pixodeo et Zetruc.
+- Aucune citation chez Claude (0/20), Copilot (0/19), Gemini (0/20, requêtes 1 à 6 sans compte, 7 à 20 avec compte). Sur la même requête 4, Copilot, Claude et Gemini citent des agences rémoises (La Main Web, IMPAAKT, Zetruc, Octopus Web, Netcreative, Reims Digital, Axomedia, Farman Communication).
+- Concurrents les plus cités sur l'ensemble : Codeur.com, IMPAAKT et La Fabrique du Net (6), La Main Web (5), Zetruc (4), Malt (3).
+- Les freelances nommés par leur prénom (Claude, requête 19 ; Copilot, requête 11) ne sont pas reportés nommément dans releves.csv.
+
+Non relevé :
+- Perplexity, requêtes 11 à 20 : limite de recherches gratuites atteinte après 10 requêtes ("access will reset in a few hours").
+- Copilot, requête 20 : vérification "Verify you are human" affichée. Elle n'a pas été cochée par Claude.
+
+Biais à garder en tête :
+- La citation de Perplexity peut être influencée par le compte : le nom de Guillaume figure dans le profil. dontbe.cool est cité comme source web, ce qui montre que la page est trouvée par la recherche. À confirmer par une requête sans compte ou depuis un autre compte.
+- Claude a répondu sans recherche web sur la plupart des requêtes (connaissances du modèle) ; il a cherché sur la requête 4.
+
+Reste à compléter par Guillaume :
+- Perplexity, requêtes 11 à 20, après la remise à zéro du quota : à ajouter à releves.csv avec la date 2026-12-03 pour rester dans le même relevé.
+- Copilot, requête 20 : cocher la vérification dans l'onglet Copilot, puis poser la question.
+
+Points à vérifier : la citation Perplexity de la requête 4 sans être connecté à son compte.
