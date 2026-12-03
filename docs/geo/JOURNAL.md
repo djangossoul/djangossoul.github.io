@@ -762,3 +762,13 @@ Fait :
 
 Points à vérifier :
 - Retirer "ecologisenergies.fr" de la rangée de l'accueil si le site est bien hors ligne.
+## 2026-12-03 : après la mise en ligne (branche p7)
+
+Fait (par Guillaume) :
+- Sitemap soumis dans Google Search Console et dans Bing Webmaster Tools.
+- Cloudflare, Security > Settings > AI Crawler and Agent access policies : Search, Training et Agents sur "Allow (do not block)", agents personnels sur Allow, Bot Preference Sync désactivé. Bot Fight Mode désactivé. Le robots.txt servi en ligne est celui du dépôt, sans ajout de Cloudflare (contrôlé le 2026-12-03).
+- Source des libellés : https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/ et https://developers.cloudflare.com/bots/additional-configurations/managed-robots-txt/ (pages du 2026-11-02, lues le 2026-12-03).
+
+Reste à compléter par Guillaume :
+- AI Crawl Control > Crawlers : vérifier qu'aucun robot n'est sur Block dans la colonne Action.
+- GoatCounter : créer le compte et donner le code du site.
