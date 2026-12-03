@@ -24,7 +24,9 @@ DROP = %w[GSUB GPOS GDEF DSIG kern].freeze
 
 pages = Dir.glob(File.join(SITE, "**/*.html"))
 abort "Aucune page dans _site : lancer jekyll build d'abord." if pages.empty?
-names = pages.flat_map { |f| File.read(f, encoding: "utf-8").scan(/\bph-([a-z0-9-]+)/).flatten }.uniq - %w[fill light bold thin duotone]
+# Les scripts du site comptent aussi : app-min.js remplace l'icône pause par play (bandeaux défilants).
+sources = pages + Dir.glob(File.join(ROOT, "js/app*.js"))
+names = sources.flat_map { |f| File.read(f, encoding: "utf-8").scan(/\bph-([a-z][a-z0-9-]*)/).flatten }.uniq - %w[fill light bold thin duotone]
 css = File.read(File.join(ROOT, "css/plugins-min.css"), encoding: "utf-8")
 codepoints = names.map do |n|
   m = css.match(/\.ph\.ph-#{Regexp.escape(n)}:before\{content:"\\([0-9a-f]+)"\}/)

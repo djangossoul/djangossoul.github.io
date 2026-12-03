@@ -446,3 +446,11 @@ body:has(.calendly-overlay) .header { display: none !important; }
   .header { left: 50%; transform: translateX(-50%); }
   .menu__link { min-width: 3.4rem; padding: 0 .3rem; }
 }
+
+/* Bouton pause des bandeaux défilants de l'accueil (WCAG 2.2.2, 2026-12-03) */
+.marquee-toggle-wrap { display: flex; justify-content: flex-end; padding: 0 2rem .8rem; }
+.marquee-toggle { display: inline-flex; align-items: center; gap: .6rem; padding: .6rem 1.2rem; min-height: 4.4rem; font: inherit; font-size: 1.4rem; line-height: 1; color: var(--t-bright); background: transparent; border: 1px solid currentColor; border-radius: 10rem; cursor: pointer; }
+.marquee-toggle[hidden] { display: none; }
+.marquee-toggle:hover { opacity: .75; }
+.marquee-toggle:focus-visible { outline: 2px solid var(--t-bright); outline-offset: 2px; }
+.marquee-toggle i { font-size: 1.6rem; }

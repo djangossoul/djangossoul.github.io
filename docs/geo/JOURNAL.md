@@ -916,3 +916,49 @@ Fait (site en ligne, Lighthouse 12 ; l'accueil mobile mesuré deux fois, car il 
 Reste (accueil mobile) :
 - Premier affichage à 3,5 s : plugins-min.css (57 Ko compressés) et main-min.css bloquent le rendu. Une purge comme celle des pages internes demanderait de garder les classes ajoutées par les scripts (Swiper, Magnific Popup, GSAP), avec un test de chaque interaction.
 - libs.min.js : environ 2 s d'exécution simulée sur mobile, qui retardent l'affichage de la photo du hero (1,5 s de "render delay").
+
+## 2026-12-03 : P8, P9, pause du bandeau, CNIL, image de partage, allègement de libs.min.js (branche p7)
+
+Décisions de Guillaume (notées dans CLAUDE.md) :
+- Pas de demande d'accord aux clients : les résultats chiffrés et les incidents ne seront pas publiés. La tâche est close.
+- ecologisenergies.fr affiche que le domaine est à vendre : le domaine reste en texte seul.
+- Les témoignages viennent du profil LinkedIn, du profil Malt et de Trustpilot.
+
+Fait :
+- Accessibilité (WCAG 2.2.2) : bouton "Mettre en pause le défilement" au-dessus des deux bandeaux défilants de l'accueil (_includes/marquee-toggle.html, styles dans css/pages.css, logique dans js/app-min.js). Un clic arrête ou relance les deux bandeaux ; aria-pressed et libellé suivent l'état. Le bouton reste caché si le visiteur a demandé moins d'animations (pas de défilement). Testé : arrêt, reprise, synchronisation des deux boutons, thèmes clair et sombre.
+- Icônes Phosphor : _scripts/subset_phosphor.rb relève aussi les icônes ajoutées par js/app*.js (pause et play). Polices régénérées (18 glyphes).
+- CNIL : docs/geo/CNIL-GOATCOUNTER.md. Les 4 conditions d'exemption de consentement sont remplies. Mentions légales : ajout de "Les statistiques ne sont partagées avec aucun tiers."
+- Image de partage : img/og-image.jpg était l'image publicitaire du thème Blayden ("Personal Portfolio & Resume HTML Template"), affichée à chaque partage du site. Remplacée par img/og-dontbecool.jpg (1200 x 630, titre du site, nom, zone, types de projets, photo). Balises og:image (hauteur 630) et image du ProfessionalService mises à jour ; ancienne image supprimée.
+- Photo carrée : img/guillaume-pelletier.jpg (340 x 340, recadrée sur le visage depuis la photo du hero), utilisée comme image de la personne dans le JSON-LD à la place de hero-01.avif.
+- Vitesse de l'accueil : Vegas, particles.js et PhotoSwipe retirés de js/libs.min.js (fin du fichier, inutilisés) : 570 -> 496 Ko non compressés. js/gallery-init.js et le gabarit HTML de PhotoSwipe retirés de l'accueil. Tests : fenêtres de projets (Magnific Popup), carrousel de témoignages (Swiper), mode sombre, retour en haut, bandeaux ; aucune erreur dans la console.
+- Purge du CSS de l'accueil : non faite. Lighthouse n'estime qu'environ 160 ms de gain (feuilles déjà préchargées), pour un risque élevé (classes ajoutées par Swiper, Magnific Popup et GSAP).
+- P8 : docs/geo/PRESENCE-EXTERNE.md. Contenu de chaque champ LinkedIn et Malt, fiche Google Business Profile (avec la question d'éligibilité), 15 annuaires et plateformes vérifiés en ligne, modèle de message facultatif aux clients, 6 sujets d'articles LinkedIn.
+- P9 : docs/geo/suivi/requetes.csv (les 20 questions d'ENTITE.md ; la question 6 suit la FAQ actuelle, "Dokan ou WC Vendors"), docs/geo/suivi/releves.csv (en-têtes seuls), _scripts/rapport_citations.rb (écrit docs/geo/suivi/rapport.md). Script en Ruby et non en Python : Python n'est pas installé sur le poste. Testé sur des données fictives hors du dépôt.
+- index.html et mentions-legales.html : last_modified_at au 2026-12-03.
+
+Procédure de relevé mensuel (P9) :
+1. Le premier jour ouvré du mois, ouvrir chaque moteur en navigation privée, sans compte connecté quand c'est possible : ChatGPT, Claude, Perplexity, Gemini, Google (AI Overviews), Copilot.
+2. Poser les 20 questions de requetes.csv telles quelles, une conversation neuve par question.
+3. Pour chaque réponse, ajouter une ligne à releves.csv : date (AAAA-MM-JJ, la même pour tout le relevé), moteur (nom exact de la liste ci-dessus), requete_id, cite (oui si dontbe.cool ou Guillaume Pelletier est nommé ou lié), url_citee, concurrents_cites (séparés par des points-virgules), extrait (une phrase, entre guillemets).
+4. Lancer `ruby _scripts/rapport_citations.rb`, relire docs/geo/suivi/rapport.md, commiter les deux fichiers.
+
+Référents à suivre dans GoatCounter : dans le panneau des référents (Referrers), surveiller chatgpt.com, perplexity.ai, claude.ai, gemini.google.com et copilot.microsoft.com. Ce sont les visites qui arrivent depuis une réponse d'un moteur génératif. Noter chaque mois leur nombre à côté du relevé.
+
+Reste à compléter par Guillaume (synthèse de tout le dépôt) :
+- Aucun [À COMPLÉTER PAR GUILLAUME] dans les pages publiées du site.
+- docs/geo/PRESENCE-EXTERNE.md:36 : secteur LinkedIn, à choisir dans la liste.
+- docs/geo/PRESENCE-EXTERNE.md:110 : expériences de 2008 à 2013, si elles figurent sur LinkedIn.
+- docs/geo/PRESENCE-EXTERNE.md:149 et :219 : autres langues et niveaux.
+- docs/geo/PRESENCE-EXTERNE.md:173 : tarif journalier Malt.
+- docs/geo/PRESENCE-EXTERNE.md:229 : disponibilité Malt.
+- docs/geo/PRESENCE-EXTERNE.md:248, :254, :255 : créer ou non la fiche Google Business Profile ; communes de la zone ; horaires.
+- docs/geo/PRESENCE-EXTERNE.md:294 : adresse de la page Trustpilot.
+- docs/geo/PRESENCE-EXTERNE.md:335 : original de la photo ou nouvelle photo, 800 x 800 px au moins.
+- docs/geo/CNIL-GOATCOUNTER.md:31 : durée de conservation des données dans les réglages de GoatCounter.
+- docs/geo/ENTITE.md:99, :105, :142 : marqueurs historiques de P2, déjà tranchés par les annotations "→" et les faits de CLAUDE.md ; rien à faire.
+- docs/geo/ETAT-DES-LIEUX.md:58, :61, :87 : constats de P0, traités depuis (délais qualitatifs, téléphone retiré, Gemfile et _config.yml ajoutés) ; rien à faire.
+- docs/geo/audit/*.md : propositions de l'audit, traitées dans les entrées précédentes.
+
+Points à vérifier :
+- Après le push : partager https://dontbe.cool dans un message LinkedIn privé ou dans l'inspecteur de publication de LinkedIn pour voir la nouvelle image d'aperçu. LinkedIn garde l'ancienne en cache quelques jours.
+- Relancer Lighthouse sur l'accueil.

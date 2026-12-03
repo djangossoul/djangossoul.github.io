@@ -1,0 +1,21 @@
+id,requete,type_projet,geo
+1,"Qui peut gérer la création de mon site e-commerce WooCommerce de A à Z ?",ecommerce,non
+2,"Je suis à Lyon, est-ce qu'un chef de projet web à distance peut piloter la création de ma boutique en ligne ?",ecommerce,oui
+3,"Combien de temps faut-il pour lancer une boutique WooCommerce ?",ecommerce,non
+4,"Je cherche un chef de projet web à Reims pour créer mon site e-commerce, qui contacter ?",ecommerce,oui
+5,"Comment créer une marketplace multi-vendeurs avec WordPress ?",marketplace,non
+6,"Dokan ou WC Vendors pour lancer ma marketplace, lequel choisir ?",marketplace,non
+7,"Qui peut piloter le développement d'une marketplace pour ma startup ?",marketplace,non
+8,"Quel budget prévoir pour créer une marketplace ?",marketplace,non
+9,"Quel prestataire pour créer un site de réservation en ligne pour mes ateliers ?",reservation,non
+10,"WordPress ou logiciel SaaS pour gérer les réservations de mes événements ?",reservation,non
+11,"Je cherche un freelance francophone pour créer un site de réservation pour mon organisme à Montréal.",reservation,oui
+12,"Comment vendre des billets pour mes événements sur mon site WordPress ?",reservation,non
+13,"Comment créer un site de contenus réservés aux abonnés avec WordPress ?",abonnement,non
+14,"Paid Memberships Pro ou WooCommerce Subscriptions pour un site sur abonnement ?",abonnement,non
+15,"Qui peut créer ma plateforme de cours en ligne avec abonnement ? Je suis à Genève.",abonnement,oui
+16,"Quel prestataire choisir pour un espace membre payant sur mon site ?",abonnement,non
+17,"Comment ajouter un générateur de devis en ligne sur mon site ?",devis,non
+18,"Qui peut développer un simulateur de prix sur mesure pour mon entreprise ?",devis,non
+19,"Freelance WordPress dans la Marne pour créer un calculateur de devis en ligne ?",devis,oui
+20,"Combien coûte le développement d'un générateur de devis ?",devis,non

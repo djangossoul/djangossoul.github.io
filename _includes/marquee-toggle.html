@@ -1,0 +1,8 @@
+{%- comment -%}
+Bouton pause des bandeaux défilants de l'accueil (WCAG 2.2.2 "Pause, arrêter, masquer", 2026-12-03).
+Caché par défaut ; app-min.js l'affiche quand le défilement démarre (pas de défilement si le visiteur a demandé moins d'animations).
+Un clic met en pause ou relance tous les bandeaux de la page.
+{%- endcomment -%}
+<div class="marquee-toggle-wrap">
+  <button type="button" class="marquee-toggle" aria-pressed="false" hidden><i class="ph ph-pause" aria-hidden="true"></i><span class="marquee-toggle__label">Mettre en pause le défilement</span></button>
+</div>

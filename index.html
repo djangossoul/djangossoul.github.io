@@ -3,7 +3,7 @@
 # layout: null empêche GitHub Pages (jekyll-default-layout) d'envelopper l'accueil dans _layouts/default.html.
 layout: null
 title: "Chef de projet web à Reims pour entrepreneurs | dontbe.cool"
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 <!DOCTYPE html>
 <html lang="fr" dir="ltr">
@@ -49,17 +49,17 @@ last_modified_at: 2026-12-02
     <meta property="og:title" content="{{ page.title }}">
     <meta property="og:description" content="{{ site.description }}">
     <meta property="og:url" content="https://dontbe.cool/">
-    <meta property="og:image" content="https://dontbe.cool/img/og-image.jpg">
+    <meta property="og:image" content="https://dontbe.cool/img/og-dontbecool.jpg">
     <meta property="og:site_name" content="{{ site.title }}">
     <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="1200">
+    <meta property="og:image:height" content="630">
     <!-- Facebook Metadata End -->
     
     <!-- Twitter Metadata Start -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ page.title }}">
     <meta name="twitter:description" content="{{ site.description }}">
-    <meta name="twitter:image" content="https://dontbe.cool/img/og-image.jpg">
+    <meta name="twitter:image" content="https://dontbe.cool/img/og-dontbecool.jpg">
     <!-- Twitter Metadata End -->
 
     <!-- Preload Hero Image for LCP Optimization -->
@@ -2029,6 +2029,7 @@ last_modified_at: 2026-12-02
                 <!-- Content Block - Marquee Start -->
                 <div class="content__block no-padding">
                   <!-- Marquee V1 Divider Start : défilement automatique rétabli à la demande de Guillaume (2026-12-02) ; arrêté si le visiteur a demandé moins d'animations (prefers-reduced-motion) -->
+                  {% include marquee-toggle.html %}
                   <div class="items items--gsap" role="region" aria-label="Sites réalisés">
                     <div class="items__container">
                       <!-- single item 1-->
@@ -3383,6 +3384,7 @@ last_modified_at: 2026-12-02
 
                 <!-- Content Block - Follow Me Marquee with SVG Objects Start -->
                 <div class="content__block no-padding section-tagline-title">
+                  {% include marquee-toggle.html %}
                   <div class="items items--gsap">
                     <div class="items__container">
                       <!-- single item -->
@@ -3680,64 +3682,10 @@ last_modified_at: 2026-12-02
     </a>
     <!-- To Top Button End -->
 
-    <!-- Root element of PhotoSwipe. Must have class pswp. -->
-    <div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
-
-      <!-- Background of PhotoSwipe.
-      It's a separate element, as animating opacity is faster than rgba(). -->
-      <div class="pswp__bg"></div>
-
-      <!-- Slides wrapper with overflow:hidden. -->
-      <div class="pswp__scroll-wrap">
-
-        <!-- Container that holds slides. PhotoSwipe keeps only 3 slides in DOM to save memory. -->
-        <!-- don't modify these 3 pswp__item elements, data is added later on. -->
-        <div class="pswp__container">
-          <div class="pswp__item"></div>
-          <div class="pswp__item"></div>
-          <div class="pswp__item"></div>
-        </div>
-
-        <!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
-        <div class="pswp__ui pswp__ui--hidden">
-
-          <div class="pswp__top-bar">
-
-            <!--  Controls are self-explanatory. Order can be changed. -->
-
-            <div class="pswp__counter"></div>
-
-            <button class="pswp__button pswp__button--close link-s" title="Close (Esc)"></button>
-
-            <button class="pswp__button pswp__button--share link-s" title="Share"></button>
-
-            <button class="pswp__button pswp__button--fs link-s" title="Toggle fullscreen"></button>
-
-            <button class="pswp__button pswp__button--zoom link-s" title="Zoom in/out"></button>
-
-          </div>
-
-            <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-              <div class="pswp__share-tooltip"></div>
-            </div>
-
-            <button class="pswp__button pswp__button--arrow--left link-s" title="Previous (arrow left)"></button>
-
-            <button class="pswp__button pswp__button--arrow--right link-s" title="Next (arrow right)"></button>
-
-            <div class="pswp__caption">
-              <div class="pswp__caption__center"></div>
-            </div>
-
-        </div>
-
-      </div>
-
-    </div>
+    <!-- Galerie PhotoSwipe retirée le 2026-12-03 : aucune galerie sur le site, bibliothèque retirée de libs.min.js. -->
 
     <!-- Load Scripts Start -->
     <script src="js/libs.min.js?v={{ site.time | date: '%s' }}" defer></script>
-    <script src="js/gallery-init.js?v={{ site.time | date: '%s' }}" defer></script>
     <script src="js/app-min.js?v={{ site.time | date: '%s' }}" defer></script>
     <!-- Load Scripts End -->
     
