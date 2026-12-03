@@ -1042,3 +1042,22 @@ Reste à compléter par Guillaume :
 - Malt, lieu de travail : vérifier dans l'éditeur si la mention "Travaille majoritairement à distance", visible avant le changement, peut être gardée avec la zone de Reims.
 - Malt, langues : l'anglais est "capacité professionnelle complète" sur Malt et "fonctionnelle" sur LinkedIn ; l'allemand ("capacité professionnelle limitée" sur LinkedIn) manque sur Malt.
 - Malt, facultatif : compétences au-delà des 5 premières (Vidéo, Email marketing, PHP 5) ; catégories uniquement de développeur.
+
+## 2026-12-03 : Lighthouse après le retrait de Bootstrap et la réduction du CSS de l'accueil (branche p7)
+
+Fait (site en ligne, Lighthouse 12, après vérification que home-theme.css, le nouveau app-min.js et le nouveau libs.min.js sont servis ; accueil mobile mesuré trois fois) :
+
+| Page | Perf. | FCP | LCP | Poids | Éléments |
+|---|---|---|---|---|---|
+| Accueil, mobile (3 mesures) | 83, 77, 78 (avant : 83, 72, 72) | 2,8 à 2,9 s (avant : 2,5 à 3,5) | 3,7 à 4,7 s (avant : 3,9 à 5,3) | 683 Ko (avant : 756 à 763) | 2 206 |
+| Accueil, ordinateur | 97 (avant : 97) | 0,7 s | 1,2 s | 683 Ko | 2 206 |
+| FAQ, mobile | 97 | 1,7 s | 2,4 s | 118 Ko | 447 |
+
+- Accessibilité, bonnes pratiques et SEO à 100 sur les 5 mesures.
+- Accueil mobile : CSS inutilisé estimé 13 Ko (avant : plus de 100 Ko) ; JavaScript inutilisé 75 Ko (avant : 90 Ko) ; CSS bloquant : home-theme.css (19 Ko compressés) et pages.css (8 Ko).
+- Le score mobile reste variable d'une mesure à l'autre. Le gain se lit surtout en poids (-75 Ko) et sur le LCP.
+
+Reste (accueil mobile) :
+- LCP : 57 % du temps de la photo du hero est du "Render Delay" (environ 2,7 s sur une mesure). La photo est chargée tôt, mais l'animation d'entrée du thème (classes loading__fade, révélation en GSAP) retarde son affichage. Raccourcir ou retirer cette animation sur mobile est le levier principal restant. C'est un choix visuel, à décider par Guillaume.
+- JavaScript : 75 Ko inutilisés dans libs.min.js (Modernizr, ajaxChimp, Observer de GSAP, imagesLoaded, en partie). Gain faible, coupe délicate (bibliothèques collées sur une même ligne).
+- 2 206 éléments : réduction possible seulement en touchant au contenu de l'accueil.
