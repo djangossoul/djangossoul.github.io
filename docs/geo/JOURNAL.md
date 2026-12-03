@@ -1076,3 +1076,19 @@ Fait :
 Points à vérifier :
 - Après le push : Lighthouse en ligne sur l'accueil (mobile et ordinateur).
 - Sur un vrai téléphone : le menu, les popups et les bandeaux répondent dès les premières secondes (ils attendent maintenant la première peinture de la page).
+## 2026-12-03 : Lighthouse après le chargement différé des scripts de l'accueil (branche p7)
+
+Fait (site en ligne, Lighthouse 12, après vérification que la nouvelle page d'accueil est servie ; accueil mobile mesuré trois fois) :
+
+| Page | Perf. | FCP | LCP | TBT | Poids |
+|---|---|---|---|---|---|
+| Accueil, mobile (3 mesures) | 91, 88, 84 (avant : 83, 77, 78) | 1,9 à 2,0 s (avant : 2,8 à 2,9) | 3,2 à 3,7 s (avant : 3,7 à 4,7) | 120 à 240 ms | 684 Ko |
+| Accueil, ordinateur | 99 (avant : 97) | 0,6 s | 0,8 s (avant : 1,2) | 10 ms | 684 Ko |
+| FAQ, mobile | 96 | 1,8 s | 2,4 s | 0 ms | 118 Ko |
+
+- Accessibilité, bonnes pratiques et SEO à 100 sur les 5 mesures.
+- Depuis le début du chantier, accueil mobile : 69 -> 84 à 91.
+
+Reste (accueil mobile, gains faibles) : 75 Ko de JavaScript inutilisé dans libs.min.js ; 2 206 éléments ; Render Delay du LCP encore de 1,5 à 2,1 s en simulation (pages.css et home-theme.css bloquent l'affichage).
+
+Point à vérifier : sur un vrai téléphone, le menu, les popups et les bandeaux répondent dès les premières secondes.
