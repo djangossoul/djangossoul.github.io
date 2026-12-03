@@ -1058,6 +1058,21 @@ Fait (site en ligne, Lighthouse 12, après vérification que home-theme.css, le 
 - Le score mobile reste variable d'une mesure à l'autre. Le gain se lit surtout en poids (-75 Ko) et sur le LCP.
 
 Reste (accueil mobile) :
-- LCP : 57 % du temps de la photo du hero est du "Render Delay" (environ 2,7 s sur une mesure). La photo est chargée tôt, mais l'animation d'entrée du thème (classes loading__fade, révélation en GSAP) retarde son affichage. Raccourcir ou retirer cette animation sur mobile est le levier principal restant. C'est un choix visuel, à décider par Guillaume.
+- LCP : 57 % du temps de la photo du hero est du "Render Delay" (environ 2,7 s sur une mesure). La photo est chargée tôt mais peinte tard. [Corrigé dans l'entrée suivante : il n'y a pas d'animation d'entrée ; la cause est l'exécution des scripts.]
 - JavaScript : 75 Ko inutilisés dans libs.min.js (Modernizr, ajaxChimp, Observer de GSAP, imagesLoaded, en partie). Gain faible, coupe délicate (bibliothèques collées sur une même ligne).
 - 2 206 éléments : réduction possible seulement en touchant au contenu de l'accueil.
+
+## 2026-12-03 : scripts de l'accueil chargés après l'affichage de la photo du hero (branche p7)
+
+Correction de l'entrée précédente : l'accueil n'a pas d'animation d'entrée. Les classes loading__fade et loading__item n'ont aucune règle CSS, et app-min.js ne contient pas de loader. Le "Render Delay" du LCP venait de l'exécution de libs.min.js et app-min.js (GSAP, SplitType, bandeaux, ScrollTrigger) : en mobile simulé, environ 1,5 s de travail non attribué et 1 s de style et de mise en page occupaient le fil principal avant que la photo soit peinte. Modernizr a été mesuré à part : 10 à 20 ms, non retenu.
+
+Fait :
+- index.html : les deux balises script defer sont remplacées par un petit script qui les ajoute (async = false, ordre gardé) quand la photo du hero est chargée et que la page a été peinte une première fois (entrée "first-contentful-paint"), puis après une image. Repli : chargement au bout de 4 s quoi qu'il arrive. Premier essai sur le seul événement load de la photo : sans effet, car la photo se charge avant que le CSS laisse peindre la page.
+- index.html, en tête : le thème choisi avec le bouton clair/sombre (localStorage "template.theme") est appliqué avant le premier affichage, puisque app-min.js arrive plus tard. Le thème du système était déjà géré par le CSS (prefers-color-scheme).
+- Toutes les animations concernées sont sous la ligne de flottaison ; le parallaxe de la photo part de 0 en haut de page.
+- Vérifié en local : menu actif sur les 4 sections, découpage des titres (82 caractères), bouton pause des bandeaux, fenêtre de projet, bouton haut de page, thème mémorisé, mobile et ordinateur ; captures pleine page sur ordinateur identiques au pixel près à la version précédente (clair et sombre).
+- Lighthouse mobile en local (fichiers non compressés, 2 mesures chacune) : performance 60-62 -> 74, FCP 5,5-5,9 -> 3,8 s, LCP 7,5-7,8 -> 4,8 s, TBT 100-110 -> 90 ms. Les scripts sont maintenant demandés après le LCP observé.
+
+Points à vérifier :
+- Après le push : Lighthouse en ligne sur l'accueil (mobile et ordinateur).
+- Sur un vrai téléphone : le menu, les popups et les bandeaux répondent dès les premières secondes (ils attendent maintenant la première peinture de la page).

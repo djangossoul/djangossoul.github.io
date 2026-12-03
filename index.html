@@ -82,6 +82,8 @@ last_modified_at: 2026-12-03
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <!-- Custom Browser Color End -->
+    <!-- Thème choisi par le visiteur (bouton clair/sombre), appliqué avant le premier affichage : app-min.js est chargé plus tard (2026-12-03). -->
+    <script>try{var t=localStorage.getItem("template.theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("color-scheme",t)}catch(e){}</script>
 
 
     <!-- Données structurées (P5) : générées depuis _config.yml et _data, voir _includes/jsonld.html -->
@@ -3686,8 +3688,48 @@ last_modified_at: 2026-12-03
     <!-- Galerie PhotoSwipe retirée le 2026-12-03 : aucune galerie sur le site, bibliothèque retirée de libs.min.js. -->
 
     <!-- Load Scripts Start -->
-    <script src="js/libs.min.js?v={{ site.time | date: '%s' }}" defer></script>
-    <script src="js/app-min.js?v={{ site.time | date: '%s' }}" defer></script>
+    <!-- Scripts chargés après l'affichage de la photo du hero (2026-12-03). Avec defer, leur exécution
+         (GSAP, SplitType, bandeaux) occupait le fil principal pendant que la photo attendait d'être peinte :
+         Lighthouse mobile mesurait 1,6 à 2,7 s de "Render Delay" sur le LCP. Les animations concernées sont
+         toutes sous la ligne de flottaison. Ordre d'exécution gardé avec async = false. -->
+    <script>
+      (function () {
+        var started = false;
+        function load() {
+          if (started) return;
+          started = true;
+          ["js/libs.min.js?v={{ site.time | date: '%s' }}", "js/app-min.js?v={{ site.time | date: '%s' }}"].forEach(function (src) {
+            var s = document.createElement("script");
+            s.src = src;
+            s.async = false;
+            document.body.appendChild(s);
+          });
+        }
+        // Attend que la photo soit chargée ET que la page ait été peinte une première fois (le CSS peut
+        // bloquer l'affichage après le chargement de la photo), puis laisse passer une image.
+        var img = document.querySelector(".intro-bg-03__01 img");
+        var imgReady = !img || img.complete;
+        var painted = performance.getEntriesByName && performance.getEntriesByName("first-contentful-paint").length > 0;
+        function check() {
+          if (imgReady && painted) requestAnimationFrame(function () { setTimeout(load, 0); });
+        }
+        if (!imgReady) {
+          img.addEventListener("load", function () { imgReady = true; check(); }, { once: true });
+          img.addEventListener("error", function () { imgReady = true; check(); }, { once: true });
+        }
+        if (!painted) {
+          try {
+            new PerformanceObserver(function (list, obs) {
+              if (list.getEntriesByName("first-contentful-paint").length) { painted = true; obs.disconnect(); check(); }
+            }).observe({ type: "paint", buffered: true });
+          } catch (e) {
+            window.addEventListener("load", function () { painted = true; check(); }, { once: true });
+          }
+        }
+        check();
+        setTimeout(load, 4000);
+      })();
+    </script>
     <!-- Load Scripts End -->
     
   {% include calendly.html %}
