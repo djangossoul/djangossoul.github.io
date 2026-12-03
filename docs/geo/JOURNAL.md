@@ -785,3 +785,4 @@ Reste à compléter par Guillaume :
 
 Points à vérifier :
 - Contrôler la configuration avec l'outil d'auto-évaluation de la CNIL (exemption de consentement).
+- (2026-12-03, après le push) Vérifié en ligne : script présent sur /, /faq/ et /mentions-legales/ ; une visite depuis Chrome envoie /count (réponse 200) ; le tableau de bord affiche les 2 visites de test (/ et /faq/, Chrome, Windows, France). Le bloqueur DNS laisse désormais passer gc.zgo.at et goatcounter.com.
