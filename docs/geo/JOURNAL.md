@@ -786,3 +786,27 @@ Reste à compléter par Guillaume :
 Points à vérifier :
 - Contrôler la configuration avec l'outil d'auto-évaluation de la CNIL (exemption de consentement).
 - (2026-12-03, après le push) Vérifié en ligne : script présent sur /, /faq/ et /mentions-legales/ ; une visite depuis Chrome envoie /count (réponse 200) ; le tableau de bord affiche les 2 visites de test (/ et /faq/, Chrome, Windows, France). Le bloqueur DNS laisse désormais passer gc.zgo.at et goatcounter.com.
+
+## 2026-12-03 : Lighthouse sur le site en ligne (branche p7)
+
+Fait (Lighthouse 12 via npx, Chrome headless, depuis le poste de Guillaume, 2026-12-03) :
+
+| Page | Perf. | Access. | Bonnes pratiques | SEO | FCP | LCP |
+|---|---|---|---|---|---|---|
+| Accueil, mobile | 63 | 96 | 100 | 100 | 5,0 s | 6,5 s |
+| Accueil, ordinateur | 94 | 100 | 100 | 100 | 1,0 s | 1,4 s |
+| E-commerce, mobile | 81 | 96 | 100 | 100 | 3,4 s | 3,8 s |
+| E-commerce, ordinateur | 99 | 100 | 100 | 100 | 0,7 s | 0,9 s |
+| Marketplace, mobile | 82 | 96 | 100 | 100 | 3,5 s | 3,6 s |
+| FAQ, mobile | 83 | 100 | 100 | 100 | 3,3 s | 3,7 s |
+| Kaa Couture, mobile | 82 | 95 | 100 | 100 | 3,4 s | 3,7 s |
+
+Constats :
+- Pages internes, mobile : les 3 feuilles CSS (plugins-min.css 60 Ko, main-min.css 16 Ko, pages.css 7 Ko) bloquent l'affichage, environ 2,2 s de gain estimé.
+- Accueil, mobile : l'élément principal (LCP) est la photo du hero ; elle se charge vite (0,5 s) mais attend 2,6 s avant de démarrer et 2,9 s après pour s'afficher (animation d'entrée). libs.min.js : 114 Ko de JavaScript inutilisé. 2 215 éléments dans la page.
+- Accessibilité accueil : les 5 cartes de projets (role="button") n'ont pas de nom accessible (aria-command-name).
+- Contraste signalé sur le libellé des boutons ronds (texte #151617 sur fond noir) : probablement mesuré pendant l'animation du bouton, à vérifier.
+- Étude Kaa Couture : accueil.jpg et configurateur.jpg sont servies plus grandes que nécessaire (environ 370 Ko à gagner).
+
+Points à vérifier :
+- Les mesures Lighthouse depuis le navigateur sans interface ont pu compter quelques visites dans GoatCounter.
