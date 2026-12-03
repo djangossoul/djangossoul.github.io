@@ -898,3 +898,21 @@ Non fait (gain incertain ou risque de changement visible) :
 - Images des cartes de projets (5 x 45 à 60 Ko en 1 536 px, chargées en fond CSS) : des versions plus petites seraient moins nettes sur les écrans de téléphone haute densité.
 - libs.min.js (185 Ko, dont 114 Ko inutilisés selon Lighthouse) : retirer des bibliothèques du paquet minifié demande de tester toutes les animations de l'accueil.
 - 6 icônes de la section savoir-faire en AVIF plus grandes que leur affichage (64 Ko) : pas d'outil AVIF installé.
+
+## 2026-12-03 : Lighthouse après la réduction des polices d'icônes (branche p7)
+
+Fait (site en ligne, Lighthouse 12 ; l'accueil mobile mesuré deux fois, car il varie d'une mesure à l'autre) :
+
+| Page | Perf. avant -> après | FCP | LCP avant -> après | Poids avant -> après |
+|---|---|---|---|---|
+| Accueil, mobile (2 mesures) | 69 -> 79 et 72 | 3,4 s -> 3,5 s | 5,8 s -> 4,0 s et 5,2 s | 1 078 -> 788 Ko |
+| Accueil, ordinateur | 95 -> 97 | 0,8 s | 1,4 s -> 1,1 s | 1 078 -> 788 Ko |
+| E-commerce, mobile | 95 -> 97 | 1,8 s | 2,6 s -> 2,4 s | 322 -> 117 Ko |
+| FAQ, mobile | 90 -> 98 | 1,7 s | 3,0 s -> 2,0 s | 323 -> 118 Ko |
+
+- Accessibilité, bonnes pratiques et SEO à 100 sur les 5 mesures.
+- Pages internes : 117 Ko au total, contre 386 Ko le matin.
+
+Reste (accueil mobile) :
+- Premier affichage à 3,5 s : plugins-min.css (57 Ko compressés) et main-min.css bloquent le rendu. Une purge comme celle des pages internes demanderait de garder les classes ajoutées par les scripts (Swiper, Magnific Popup, GSAP), avec un test de chaque interaction.
+- libs.min.js : environ 2 s d'exécution simulée sur mobile, qui retardent l'affichage de la photo du hero (1,5 s de "render delay").
