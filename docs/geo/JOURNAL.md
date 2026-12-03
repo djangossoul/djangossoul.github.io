@@ -770,4 +770,18 @@ Fait (par Guillaume) :
 - Source des libellés : https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/ et https://developers.cloudflare.com/bots/additional-configurations/managed-robots-txt/ (pages du 2026-11-02, lues le 2026-12-03).
 
 Reste à compléter par Guillaume :
-- GoatCounter : créer le compte et donner le code du site.
+
+## 2026-12-03 : GoatCounter activé (branche p7)
+
+Fait :
+- Compte GoatCounter créé par Guillaume, code du site "dontbecool". `_config.yml` : `analytics.provider: "goatcounter"`, `site_id: "dontbecool"`. L'extrait produit par `_includes/analytics.html` est identique à celui affiché par GoatCounter ; il est présent sur les 19 pages générées.
+- Mentions légales : section "Mesure d'audience" (GoatCounter, statistiques anonymes, aucun cookie, pas de données personnelles conservées, hébergement en Finlande et en Allemagne, aucun traceur publicitaire), affichée seulement quand GoatCounter est actif. `last_modified_at` de /mentions-legales/ au 2026-12-03.
+- Le réseau de Guillaume bloquait goatcounter.com et gc.zgo.at (DNS 192.168.1.210 et .211 en 0.0.0.0) : règles d'autorisation à ajouter dans le bloqueur DNS.
+- Build OK, check_jsonld OK.
+
+Reste à compléter par Guillaume :
+- Fusionner p7 dans main et pousser, puis vérifier dans le tableau de bord GoatCounter que les visites arrivent.
+- Dans GoatCounter, ignorer ses propres visites si souhaité.
+
+Points à vérifier :
+- Contrôler la configuration avec l'outil d'auto-évaluation de la CNIL (exemption de consentement).

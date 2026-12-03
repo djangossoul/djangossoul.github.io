@@ -41,8 +41,8 @@ calendly_duree: "45 minutes"
 # Mesure d'audience sans cookie (_includes/analytics.html). Vide = désactivée.
 # provider : "goatcounter" ; site_id : code du compte GoatCounter (yoursite dans yoursite.goatcounter.com).
 analytics:
-  provider: ""
-  site_id: ""
+  provider: "goatcounter"
+  site_id: "dontbecool" # compte créé par Guillaume le 2026-12-03 (https://dontbecool.goatcounter.com)
 
 social:
   linkedin: "https://www.linkedin.com/in/guillaumepelletier1/"
