@@ -844,3 +844,16 @@ Fait (même protocole que la mesure du matin, après le push des corrections) :
 Reste (chantier plus lourd, non engagé) :
 - Pages internes : les 3 feuilles CSS bloquent l'affichage (environ 2 s de gain estimé en mobile).
 - Accueil mobile : animation d'entrée qui retarde la photo du hero, 114 Ko de JavaScript inutilisé dans libs.min.js, 2 215 éléments.
+
+## 2026-12-03 : CSS des pages internes allégé (branche p7)
+
+Fait :
+- Nouveau script _scripts/purge_internal_css.rb : il garde, dans plugins-min.css et main-min.css, les seules règles utilisées par les 18 pages internes de _site (Nokogiri, sélecteurs testés sans leurs pseudo-classes ; classes ajoutées en JavaScript gardées d'office). Résultat dans css/internal-theme.css.
+- _layouts/default.html charge css/internal-theme.css à la place de plugins-min.css et main-min.css. L'accueil garde les fichiers complets.
+- CSS bloquant des pages internes : 525 Ko -> 62 Ko non compressés, 72 Ko -> 10 Ko compressés (plus pages.css, 6,5 Ko compressés).
+- Feuille Google Fonts chargée sans bloquer le rendu (media="print" puis "all", avec une copie en noscript). La police reste en display=swap.
+- Vérification : 72 captures pleine page (18 pages, 375 et 1440 px, thème clair et sombre) identiques à l'octet près avant et après. JSON-LD : OK. Aucun contenu visible modifié, donc pas de changement de last_modified_at.
+
+Points à vérifier :
+- Relancer `bundle exec ruby _scripts/purge_internal_css.rb` après `jekyll build` quand un gabarit, un include, une page interne ou le CSS du thème change, puis rebuilder. Une nouvelle classe du thème absente du fichier généré ne serait pas stylée.
+- Relancer Lighthouse en ligne après le push (le serveur local ne compresse pas, la mesure locale n'est pas représentative).
