@@ -962,3 +962,16 @@ Reste à compléter par Guillaume (synthèse de tout le dépôt) :
 Points à vérifier :
 - Après le push : partager https://dontbe.cool dans un message LinkedIn privé ou dans l'inspecteur de publication de LinkedIn pour voir la nouvelle image d'aperçu. LinkedIn garde l'ancienne en cache quelques jours.
 - Relancer Lighthouse sur l'accueil.
+
+## 2026-12-03 : réponses de Guillaume sur les profils, Trustpilot et GoatCounter (branche p7)
+
+Fait :
+- Trustpilot (https://fr.trustpilot.com/review/dontbe.cool, adresse donnée par Guillaume) : ajouté à _config.yml (social.trustpilot), au JSON-LD du ProfessionalService (sameAs) et à l'accueil, sous "Mes recommandations" : "Recommandations recueillies sur LinkedIn, Malt et Trustpilot." avec les trois liens. La page Trustpilot refuse les lectures automatiques (HTTP 403) : lien non vérifié par un robot.
+- PRESENCE-EXTERNE.md : tarif journalier et disponibilité Malt non affichés ; langues reprises du CV ; expériences de 2008 à 2013 laissées telles qu'elles sont sur LinkedIn ; adresse Trustpilot.
+- CNIL-GOATCOUNTER.md : GoatCounter n'a pas de réglage de durée de conservation (vérifié par Guillaume). La recommandation de 25 mois n'est pas suivie automatiquement ; ce n'est pas une condition de l'exemption. Aucune durée ajoutée aux mentions légales.
+- CLAUDE.md : ces décisions ajoutées aux faits.
+- index.html : last_modified_at déjà au 2026-12-03.
+
+Reste à compléter par Guillaume :
+- PRESENCE-EXTERNE.md : secteur LinkedIn (ligne 36) ; Google Business Profile, créer ou non la fiche, zone et horaires (lignes 248 à 255) ; photo d'au moins 800 x 800 px (ligne 335).
+- CNIL-GOATCOUNTER.md : suppression manuelle annuelle des statistiques de plus de 25 mois, ou écart accepté.

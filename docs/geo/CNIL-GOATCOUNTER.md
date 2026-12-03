@@ -2,7 +2,7 @@
 
 Question : la mesure d'audience de dontbe.cool par GoatCounter peut-elle se passer du consentement des visiteurs (pas de bandeau) ?
 
-Réponse : oui, au vu des pages lues le 2026-12-03, les conditions d'exemption de la CNIL sont remplies. Une seule recommandation reste à vérifier dans le tableau de bord GoatCounter : la durée de conservation des données (voir la fin du document).
+Réponse : oui, au vu des pages lues le 2026-12-03, les conditions d'exemption de la CNIL sont remplies. Une recommandation n'est pas suivie automatiquement : la durée de conservation des données (voir la fin du document).
 
 Cette évaluation n'est pas un avis juridique. La CNIL précise que son outil d'auto-évaluation "ne préjuge pas" de son analyse en cas de contrôle.
 
@@ -28,7 +28,7 @@ Cette évaluation n'est pas un avis juridique. La CNIL précise que son outil d'
 |---|---|---|
 | Informer les utilisateurs | Bloc "Mesure d'audience" des mentions légales : outil, finalité, absence de cookie, hébergement dans l'Union européenne, absence de partage avec des tiers (phrase ajoutée le 2026-12-03). | Fait |
 | Durée de vie des traceurs de 13 mois au plus | Aucun traceur déposé dans le navigateur. | Sans objet |
-| Conservation des données de 25 mois au plus | La politique de GoatCounter ne donne pas de durée de conservation des statistiques agrégées. | À vérifier par Guillaume |
+| Conservation des données de 25 mois au plus | GoatCounter n'a pas de réglage de durée : les statistiques agrégées restent jusqu'à leur suppression manuelle (vérifié par Guillaume le 2026-12-03). | Non suivie automatiquement |
 | Attention aux transferts hors de l'Union européenne | Serveurs chez Hetzner en Finlande et en Allemagne ; exploitant situé en Irlande. | Oui |
 
 ## Point d'attention
@@ -37,6 +37,7 @@ GoatCounter fonde son analyse sur l'absence de donnée personnelle et sur l'int�
 
 ## À faire par Guillaume
 
-- Dans GoatCounter (Settings), regarder s'il existe un réglage de durée de conservation des données. S'il existe, choisir 25 mois au plus. Me donner la durée retenue : je l'ajouterai aux mentions légales.
+- Conservation : la CNIL recommande 25 mois au plus. C'est une recommandation, pas une condition de l'exemption. Les statistiques de GoatCounter sont agrégées et ne contiennent pas de donnée personnelle, ce qui limite l'enjeu. Pour suivre quand même la recommandation, supprimer à la main, une fois par an, les statistiques de plus de 25 mois, si GoatCounter le permet. Sinon, noter ici l'écart accepté.
+- Les mentions légales n'indiquent pas de durée de conservation : n'en ajouter une que si elle est réellement appliquée.
 - Laisser désactivée l'option qui enregistre chaque page vue individuellement, sauf besoin précis.
 - Revoir cette évaluation une fois par an, ou si GoatCounter change sa politique de confidentialité (la CNIL recommande un "réexamen périodique").

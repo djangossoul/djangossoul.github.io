@@ -107,7 +107,7 @@ Compétences à rattacher : Gestion de projet web, WordPress, WooCommerce, Dokan
 
 > Rédaction de demandes de subventions et de crédit d'impôt recherche pour des projets de R&D : enjeux technologiques, phases du projet, budget.
 
-Autres expériences du CV (2008 à 2013) : [À COMPLÉTER PAR GUILLAUME, si elles figurent déjà sur LinkedIn, les garder telles quelles].
+Expériences de 2008 à 2013 : les laisser telles qu'elles sont sur LinkedIn (décision du 2026-12-03).
 
 ### Formation
 
@@ -146,7 +146,7 @@ Ne pas indiquer de tarif (le site n'en publie pas).
 
 ### Langues
 
-Français : langue maternelle. Autres langues et niveaux : [À COMPLÉTER PAR GUILLAUME].
+Reprendre les langues et les niveaux du CV (décision du 2026-12-03).
 
 ### Recommandations
 
@@ -170,7 +170,7 @@ La même que sur LinkedIn (`img/guillaume-pelletier.jpg`).
 
 ### Tarif journalier
 
-Malt l'exige pour un profil complet. Le site ne publie aucun montant : le tarif n'existe que sur Malt. [À COMPLÉTER PAR GUILLAUME]
+Non affiché (décision du 2026-12-03). L'aide de Malt le compte parmi les éléments d'un profil "complet".
 
 ### Description (bio longue d'ENTITE.md complétée, 960 car., minimum 200)
 
@@ -216,7 +216,7 @@ Si Malt refuse les liens externes dans ces fiches, garder le texte seul.
 ### Formations, langues, localisation
 
 - Formations : les mêmes que sur LinkedIn.
-- Langues : Français, langue maternelle. Autres : [À COMPLÉTER PAR GUILLAUME].
+- Langues : celles du CV, avec les mêmes niveaux.
 - Localisation : Bétheny (51450), agglomération de Reims.
 - Mode de travail : à distance ; rencontre en personne possible dans l'agglomération de Reims uniquement.
 
@@ -226,7 +226,7 @@ Commerce en ligne et mode (Kaa Couture, Jaiio), bien-être et yoga (MyYogaConnec
 
 ### Disponibilité
 
-[À COMPLÉTER PAR GUILLAUME] Mettre à jour à chaque fin de projet : Malt affiche la disponibilité dans les résultats.
+Non affichée (décision du 2026-12-03).
 
 ### Recommandations
 
@@ -291,7 +291,7 @@ Vérifiés en ligne le 2026-12-03 (page chargée, contenu de 2026). Aucune inscr
 | 12 | Jemepropose | https://www.jemepropose.com/register/mon-compte/ | Annonces de services | Catégorie "Informatique & Web", annonces gratuites ; public surtout de particuliers |
 | 13 | La French Tech Est | https://lafrenchtechest.fr/ | Communauté French Tech du Grand Est | Événements startups ; pas de fiche freelance |
 | 14 | WordPress, événements | https://events.wordpress.org/ | Meetups et WordCamps | Communauté WordPress francophone ; prendre la parole ou participer |
-| 15 | Trustpilot | [À COMPLÉTER PAR GUILLAUME : adresse de la page] | Avis clients | Source d'une partie des témoignages du site |
+| 15 | Trustpilot | https://fr.trustpilot.com/review/dontbe.cool | Avis clients | Source d'une partie des témoignages du site ; liée depuis l'accueil et le JSON-LD (sameAs) |
 
 Non retenus ou non vérifiés :
 - Upwork, Fiverr, Workana, Sortlist : pages refusées à la lecture automatique (erreur 403). À regarder à la main.

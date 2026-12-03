@@ -454,3 +454,7 @@ body:has(.calendly-overlay) .header { display: none !important; }
 .marquee-toggle:hover { opacity: .75; }
 .marquee-toggle:focus-visible { outline: 2px solid var(--t-bright); outline-offset: 2px; }
 .marquee-toggle i { font-size: 1.6rem; }
+
+/* Sources des témoignages de l'accueil (2026-12-03) */
+.testimonials-sources { margin: 0 0 2.4rem; font-size: 1.6rem; color: var(--t-medium, var(--t-bright)); }
+.testimonials-sources a { color: var(--t-bright); text-decoration: underline; text-underline-offset: .3rem; }

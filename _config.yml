@@ -47,6 +47,7 @@ analytics:
 social:
   linkedin: "https://www.linkedin.com/in/guillaumepelletier1/"
   malt: "https://www.malt.fr/profile/guillaumepelletier" # Vide = lien masqué.
+  trustpilot: "https://fr.trustpilot.com/review/dontbe.cool" # Adresse donnée par Guillaume le 2026-12-03 (page refusée aux lectures automatiques, HTTP 403).
 
 # Hébergeur du site (mentions légales). Le site est servi par GitHub Pages, derrière Cloudflare.
 # Source : https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement

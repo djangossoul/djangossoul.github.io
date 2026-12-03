@@ -80,6 +80,9 @@ https://schema.org/FAQPage, https://schema.org/BreadcrumbList, https://schema.or
       },
       "areaServed": {{ area }},
       "knowsLanguage": "fr"
+      {%- if site.social.trustpilot and site.social.trustpilot != "" %},
+      "sameAs": [{{ site.social.trustpilot | jsonify }}]
+      {%- endif %}
     },
     {
       "@type": "WebSite",
