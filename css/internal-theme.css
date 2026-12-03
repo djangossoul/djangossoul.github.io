@@ -55,7 +55,7 @@ table{border-collapse:collapse;border-spacing:0}
 .order-md-1{-webkit-box-ordinal-group:2!important;-moz-box-ordinal-group:2!important;-ms-flex-order:1!important;order:1!important}
 .order-md-2{-webkit-box-ordinal-group:3!important;-moz-box-ordinal-group:3!important;-ms-flex-order:2!important;order:2!important}
 }
-@font-face{font-family:"Phosphor-Fill";src:url(../fonts/Phosphor/Phosphor-Fill.woff2) format("woff2"),url(../fonts/Phosphor/Phosphor-Fill.woff) format("woff"),url(../fonts/Phosphor/Phosphor-Fill.ttf) format("truetype"),url("../fonts/Phosphor/Phosphor-Fill.svg#Phosphor-Fill") format("svg");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Phosphor-Fill";src:url(../fonts/Phosphor/subset/Phosphor-Fill.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
 .ph-fill.ph-book-open:before{content:"\e9c7"}
 .ph-fill.ph-book-open-text:before{content:"\e9c8"}
 .ph-fill.ph-door-open:before{content:"\eaa9"}
@@ -68,7 +68,7 @@ table{border-collapse:collapse;border-spacing:0}
 .ph-fill.ph-lock-open:before{content:"\ebd7"}
 .ph-fill.ph-lock-simple-open:before{content:"\ebd9"}
 .ph-fill.ph-shopping-bag-open:before{content:"\ecdd"}
-@font-face{font-family:"Phosphor-Light";src:url(../fonts/Phosphor/Phosphor-Light.woff2) format("woff2"),url(../fonts/Phosphor/Phosphor-Light.woff) format("woff"),url(../fonts/Phosphor/Phosphor-Light.ttf) format("truetype"),url("../fonts/Phosphor/Phosphor-Light.svg#Phosphor-Light") format("svg");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Phosphor-Light";src:url(../fonts/Phosphor/subset/Phosphor-Light.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
 .ph-light{font-family:"Phosphor-Light"!important;speak:never;font-style:normal;font-weight:400;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .ph-light.ph-arrow-right:before{content:"\e95c"}
 .ph-light.ph-book-open:before{content:"\e9c7"}
@@ -83,7 +83,7 @@ table{border-collapse:collapse;border-spacing:0}
 .ph-light.ph-lock-open:before{content:"\ebd7"}
 .ph-light.ph-lock-simple-open:before{content:"\ebd9"}
 .ph-light.ph-shopping-bag-open:before{content:"\ecdd"}
-@font-face{font-family:"Phosphor";src:url(../fonts/Phosphor/Phosphor.woff2) format("woff2"),url(../fonts/Phosphor/Phosphor.woff) format("woff"),url(../fonts/Phosphor/Phosphor.ttf) format("truetype"),url("../fonts/Phosphor/Phosphor.svg#Phosphor") format("svg");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Phosphor";src:url(../fonts/Phosphor/subset/Phosphor.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
 .ph{font-family:"Phosphor"!important;speak:never;font-style:normal;font-weight:400;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .ph.ph-arrow-down-right:before{content:"\e93c"}
 .ph.ph-arrow-up-right:before{content:"\e97f"}

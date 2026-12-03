@@ -876,3 +876,25 @@ Fait (même protocole, site en ligne, Lighthouse 12) :
 Reste (optionnel) :
 - Intégrer ces deux feuilles dans le head des pages internes supprimerait les deux requêtes bloquantes, au prix d'un HTML plus lourd et sans cache entre les pages.
 - Accueil mobile : inchangé (animation d'entrée, JavaScript inutilisé, 2 215 éléments).
+
+## 2026-12-03 : vitesse de l'accueil, polices d'icônes réduites (branche p7)
+
+Constat (Lighthouse mobile en ligne, accueil à 69, LCP 5,8 s) :
+- Pas d'animation qui cache la photo du hero : le retard vient de la concurrence réseau et du JavaScript.
+- Les trois polices d'icônes Phosphor (normale, Fill, Light) pesaient 310 Ko, en priorité très haute, pour 15 icônes utilisées.
+- La photo du hero était préchargée en priorité basse.
+
+Fait :
+- Nouveau script _scripts/subset_phosphor.rb (Ruby seul, sans outil externe) : il relève les icônes ph-* de toutes les pages de _site et écrit des polices réduites à ces icônes dans fonts/Phosphor/subset/ (WOFF). 310 Ko -> 11 Ko pour les trois.
+- css/plugins-min.css : les trois @font-face Phosphor pointent vers fonts/Phosphor/subset/. css/internal-theme.css régénéré.
+- index.html : préchargement de la photo du hero en priorité haute (fetchpriority="high").
+- Vérifications : les 45 icônes (15 x 3 graisses) dessinées avec la police d'origine et la police réduite sont identiques au pixel près ; 72 captures des pages internes identiques à l'octet près ; JSON-LD OK.
+
+Points à vérifier :
+- Quand une page utilise une nouvelle icône Phosphor, relancer dans l'ordre : jekyll build, `bundle exec ruby _scripts/subset_phosphor.rb`, `bundle exec ruby _scripts/purge_internal_css.rb`, jekyll build. Le script s'arrête avec un message si une icône est inconnue.
+- Relancer Lighthouse en ligne après le push.
+
+Non fait (gain incertain ou risque de changement visible) :
+- Images des cartes de projets (5 x 45 à 60 Ko en 1 536 px, chargées en fond CSS) : des versions plus petites seraient moins nettes sur les écrans de téléphone haute densité.
+- libs.min.js (185 Ko, dont 114 Ko inutilisés selon Lighthouse) : retirer des bibliothèques du paquet minifié demande de tester toutes les animations de l'accueil.
+- 6 icônes de la section savoir-faire en AVIF plus grandes que leur affichage (64 Ko) : pas d'outil AVIF installé.
