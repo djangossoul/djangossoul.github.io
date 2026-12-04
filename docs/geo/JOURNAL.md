@@ -1259,3 +1259,12 @@ Fait (site en ligne, Lighthouse 12, accueil mobile mesuré trois fois) :
 Reste à compléter par Guillaume : purger dans Cloudflare l'adresse https://dontbe.cool/img/features/target-320.avif (Caching, Configuration, Custom Purge). Optionnel : ne pas mettre en cache les réponses 404 dans la règle de cache des images.
 
 Points à vérifier : après la purge, l'icône s'affiche sur le site en ligne et les bonnes pratiques reviennent à 100.
+## 2026-12-04 : vérification après la purge Cloudflare de target-320.avif (branche p7)
+
+Fait :
+- Guillaume a purgé l'adresse dans Cloudflare. `img/features/target-320.avif` répond 200 (image/avif, 9 227 octets).
+- Lighthouse 12 en ligne, accueil mobile, trois mesures : performance 97, 92, 92 ; FCP 1,5 à 1,9 s ; LCP 2,2 à 3,1 s ; TBT 90 ms ; 497 à 504 Kio (582 Kio avant la réduction des icônes, 685 Kio avant l'allègement des visuels de projets). Accessibilité, bonnes pratiques et SEO à 100. Aucune réponse en erreur.
+
+Reste à compléter par Guillaume : optionnel, ne pas mettre en cache les réponses 404 dans la règle de cache des images de Cloudflare.
+
+Points à vérifier : aucun.
