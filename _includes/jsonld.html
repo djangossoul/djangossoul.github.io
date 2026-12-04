@@ -8,6 +8,9 @@ Données structurées (P5). Un seul bloc JSON-LD par page, sous forme de @graph 
 Aucun prix : ni priceRange ni offers.
 Sources (consultées le 2026-12-01) : https://schema.org/Person, https://schema.org/ProfessionalService, https://schema.org/Service,
 https://schema.org/FAQPage, https://schema.org/BreadcrumbList, https://schema.org/Review
+Horaires (2026-12-04) : du lundi au vendredi, de 9 h à 17 h, comme sur la fiche Google Business Profile.
+Format vérifié le 2026-12-04 : https://schema.org/OpeningHoursSpecification et
+https://developers.google.com/search/docs/appearance/structured-data/local-business (exemple "Standard hours" : noms de jours courts, "09:00").
 {%- endcomment -%}
 {%- assign base = site.url -%}
 {%- assign o = site.owner -%}
@@ -79,6 +82,14 @@ https://schema.org/FAQPage, https://schema.org/BreadcrumbList, https://schema.or
         "addressCountry": {{ o.address.country | jsonify }}
       },
       "areaServed": {{ area }},
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ],
       "knowsLanguage": "fr"
       {%- assign business_links = "" | split: "" -%}
       {%- if site.social.trustpilot and site.social.trustpilot != "" -%}{%- assign business_links = business_links | push: site.social.trustpilot -%}{%- endif -%}

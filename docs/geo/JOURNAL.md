@@ -1268,3 +1268,15 @@ Fait :
 Reste à compléter par Guillaume : optionnel, ne pas mettre en cache les réponses 404 dans la règle de cache des images de Cloudflare.
 
 Points à vérifier : aucun.
+## 2026-12-04 : horaires dans le JSON-LD et dimensions des images (branche p7, suite de TODO.txt)
+
+Fait :
+- TODO.txt comparé à l'état du site. Déjà fait ou sans objet : préchargement de l'image d'accueil, pré-résolution des domaines externes (aucun appelé au chargement), descriptions des projets, Service, Review, ProfessionalService, fil d'Ariane visible, réglages mobiles. Écarté : horaires 9 h-18 h (faux), langue anglaise et AggregateRating (non validés), vidéo (aucune), plan du site des images (peu utile). Gardé pour plus tard : JavaScript inutilisé de `js/libs.min.js` (environ 75 Kio selon Lighthouse), risqué pour les animations.
+- `_includes/jsonld.html` : `openingHoursSpecification` ajouté à ProfessionalService, du lundi au vendredi, de 9 h à 17 h (horaires de la fiche Google Business Profile). Format vérifié sur schema.org et sur la documentation Google LocalBusiness, sources en commentaire.
+- Accueil : `width` et `height` ajoutés aux 147 images qui n'en avaient pas, avec les dimensions réelles des fichiers (lues avec sharp). Études de cas : dimensions ajoutées dans le front matter des 10 captures et reprises par `_layouts/cas.html`.
+- Vérifié dans l'aperçu local (1024 px et 375 px, fenêtres de projets comprises, et une étude de cas) : taille affichée identique avec et sans les attributs pour toutes les images, car la règle `img { width: 100%; height: auto }` du thème décide de la taille ; aucune image cassée, aucune erreur dans la console. `bundle exec jekyll build` sans erreur.
+- `last_modified_at` non modifié : le contenu visible des pages ne change pas.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : après le push, l'audit Lighthouse "images sans dimensions" passe au vert sur l'accueil ; test des résultats enrichis de Google sur l'accueil pour les horaires.

@@ -30,7 +30,7 @@ Décisions, Rôle, Résultat depuis le Markdown ; témoignage en section dédié
   <figure class="cas-shot">
     {%- comment -%} Version de 700 px générée à côté de chaque capture (nom-700.jpg, 2026-12-03, Lighthouse "uses-responsive-images"). Le lien ouvre toujours l'original de 1400 px. {%- endcomment -%}
     {%- assign im_700 = im.src | replace: ".jpg", "-700.jpg" %}
-    <a href="{{ im.src }}" target="_blank" rel="noopener"><img src="{{ im_700 }}" srcset="{{ im_700 }} 700w, {{ im.src }} 1400w" sizes="(min-width: 992px) 33vw, 80vw" alt="{{ im.alt }}" loading="lazy"></a>
+    <a href="{{ im.src }}" target="_blank" rel="noopener"><img src="{{ im_700 }}" srcset="{{ im_700 }} 700w, {{ im.src }} 1400w" sizes="(min-width: 992px) 33vw, 80vw"{% if im.width %} width="{{ im.width }}" height="{{ im.height }}"{% endif %} alt="{{ im.alt }}" loading="lazy"></a>
     {%- if im.caption %}<figcaption>{{ im.caption }}</figcaption>{% endif %}
   </figure>
   {%- endfor %}

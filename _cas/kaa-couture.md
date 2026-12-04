@@ -15,8 +15,8 @@ testimonial:
   context: "Ce témoignage date de juste après l'audit UX. La boutique existait déjà, sans le configurateur visuel."
   text: "Une première étape franchie pour un audit dans le but d'installer un eshop sur un site vitrine. Guillaume s'est adapté à mes contraintes. Quelques coups de téléphone plus tard, un rendez-vous physique pour commenter ses indications sur un support excel. Il n'y a plus qu'à se plonger dedans et à fournir le travail avant la prochaine étape avec lui."
 images:
-  - { src: "/img/cas/kaa-couture/configurateur.jpg", alt: "Configurateur de robe personnalisée de Kaa Couture : choix de la dentelle, du tissu, du buste, du dos et des manches, aperçu de la robe et prix", caption: "Le configurateur 2D : la cliente choisit ses options, la robe s'affiche selon ses choix." }
-  - { src: "/img/cas/kaa-couture/accueil.jpg", alt: "Page d'accueil du site Kaa Couture", caption: "La page d'accueil du site." }
+  - { src: "/img/cas/kaa-couture/configurateur.jpg", width: 1400, height: 1460, alt: "Configurateur de robe personnalisée de Kaa Couture : choix de la dentelle, du tissu, du buste, du dos et des manches, aperçu de la robe et prix", caption: "Le configurateur 2D : la cliente choisit ses options, la robe s'affiche selon ses choix." }
+  - { src: "/img/cas/kaa-couture/accueil.jpg", width: 1400, height: 1461, alt: "Page d'accueil du site Kaa Couture", caption: "La page d'accueil du site." }
 date: 2026-12-01
 last_modified_at: 2026-12-03
 published: true # publication demandée par Guillaume le 2026-12-01 (accord client non noté)

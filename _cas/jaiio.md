@@ -10,8 +10,8 @@ annee: "2021-2022"
 project_type: marketplace
 site_url: "https://jaiio.fr/"
 images:
-  - { src: "/img/cas/jaiio/suivi-ventes.jpg", alt: "Espace vendeur de Jaiio : tableau de suivi des ventes avec statut, prix et date de chaque article", caption: "L'espace vendeur : suivi des ventes." }
-  - { src: "/img/cas/jaiio/formulaire-vendre.jpg", alt: "Formulaire de mise en vente de Jaiio en cinq étapes : charte qualité, articles, estimation, méthode d'enlèvement, informations", caption: "Le processus de mise en vente côté vendeur." }
+  - { src: "/img/cas/jaiio/suivi-ventes.jpg", width: 1400, height: 988, alt: "Espace vendeur de Jaiio : tableau de suivi des ventes avec statut, prix et date de chaque article", caption: "L'espace vendeur : suivi des ventes." }
+  - { src: "/img/cas/jaiio/formulaire-vendre.jpg", width: 1400, height: 1461, alt: "Formulaire de mise en vente de Jaiio en cinq étapes : charte qualité, articles, estimation, méthode d'enlèvement, informations", caption: "Le processus de mise en vente côté vendeur." }
 date: 2026-12-01
 last_modified_at: 2026-12-03
 published: true # publication demandée par Guillaume le 2026-12-01 (accord client non noté)

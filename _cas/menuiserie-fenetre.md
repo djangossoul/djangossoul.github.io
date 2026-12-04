@@ -14,8 +14,8 @@ testimonial:
   role: "co-gérant de Menuiserie Fenêtre"
   text: "Guillaume est quelqu'un de sympa, dispo, réactif et sérieux. Rare dans le monde des développeurs. Je le recommande vivement pour son travail et son professionnalisme."
 images:
-  - { src: "/img/cas/menuiserie-fenetre/produit.jpg", alt: "Fiche produit de Menuiserie Fenêtre : la hauteur, la largeur et les options de vitrage calculent le prix, puis le bouton Ajouter au devis", caption: "La fiche produit : les mesures et les options calculent le prix avant l'ajout au devis." }
-  - { src: "/img/cas/menuiserie-fenetre/demande-de-devis.jpg", alt: "Page de demande de devis de Menuiserie Fenêtre : récapitulatif des options et des dimensions, frais de livraison et bouton Demander un devis", caption: "La demande de devis reprend les options et les mesures saisies." }
+  - { src: "/img/cas/menuiserie-fenetre/produit.jpg", width: 1400, height: 1524, alt: "Fiche produit de Menuiserie Fenêtre : la hauteur, la largeur et les options de vitrage calculent le prix, puis le bouton Ajouter au devis", caption: "La fiche produit : les mesures et les options calculent le prix avant l'ajout au devis." }
+  - { src: "/img/cas/menuiserie-fenetre/demande-de-devis.jpg", width: 1400, height: 1524, alt: "Page de demande de devis de Menuiserie Fenêtre : récapitulatif des options et des dimensions, frais de livraison et bouton Demander un devis", caption: "La demande de devis reprend les options et les mesures saisies." }
 date: 2026-12-01
 last_modified_at: 2026-12-03
 published: true # publication demandée par Guillaume le 2026-12-01 (accord client non noté)

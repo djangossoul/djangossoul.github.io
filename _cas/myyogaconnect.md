@@ -10,8 +10,8 @@ annee: "2018-2019"
 project_type: abonnement
 # Pas de ligne "Site" : le site n'est plus en ligne et la raison (suite de l'histoire du client) n'est pas publiée sans accord (2026-12-02).
 images:
-  - { src: "/img/cas/myyogaconnect/abonnements.jpg", alt: "Page des abonnements de MyYogaConnect : formules mensuelle, découverte et annuelle", caption: "La page des abonnements." }
-  - { src: "/img/cas/myyogaconnect/videos.jpg", alt: "Catalogue des vidéos de yoga de MyYogaConnect, classées par catégorie", caption: "Le catalogue des vidéos réservées aux abonnés." }
+  - { src: "/img/cas/myyogaconnect/abonnements.jpg", width: 1400, height: 1461, alt: "Page des abonnements de MyYogaConnect : formules mensuelle, découverte et annuelle", caption: "La page des abonnements." }
+  - { src: "/img/cas/myyogaconnect/videos.jpg", width: 1400, height: 1461, alt: "Catalogue des vidéos de yoga de MyYogaConnect, classées par catégorie", caption: "Le catalogue des vidéos réservées aux abonnés." }
 date: 2026-12-01
 last_modified_at: 2026-12-03
 published: true # publication demandée par Guillaume le 2026-12-01 (accord client non noté)
