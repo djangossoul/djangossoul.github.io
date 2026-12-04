@@ -1177,3 +1177,17 @@ Reste à compléter par Guillaume :
 - Prochain relevé vers début janvier 2027, mêmes requêtes.
 
 Points à vérifier : aucun.
+
+## 2026-12-04 : vérification de la citation Perplexity sans compte (branche p7)
+
+Fait :
+- Guillaume a posé la requête 4 ("Je cherche un chef de projet web à Reims pour créer mon site e-commerce, qui contacter ?") à Perplexity sans son compte, le 2026-12-04, et a transmis une capture.
+- dontbe.cool n'est pas cité. La réponse recommande Netcreative, MarkB Solutions, FlashKode, La Main Web et Audexcom (11 sources). Elle s'ouvre sur une carte de fiches locales avec note et horaires (Netcreative 4,8 sur 68 avis, MarkB Solutions 4,3 sur 15, FlashKode 5 sur 29).
+- Conclusion : la citation du relevé du 2026-12-03 n'est pas confirmée sans compte. Elle peut venir du profil Perplexity de Guillaume ou de la variabilité des réponses. La ligne reste dans releves.csv telle qu'elle a été observée ; le taux de citation sans compte est donc de 0 sur 120.
+- Constat : sur les requêtes locales, Perplexity met en avant des fiches d'établissement avec avis. Les avis publiés sur la fiche Google Business Profile de dontbe.cool sont la piste la plus directe pour apparaître dans ce bloc. Non vérifié : la source exacte des fiches affichées par Perplexity.
+
+Reste à compléter par Guillaume :
+- Demander des avis clients sur la fiche Google Business Profile (les clients qui ont déjà laissé un témoignage sur LinkedIn, Malt ou Trustpilot).
+- Prochain relevé vers début janvier 2027 ; refaire la requête 4 sur Perplexity avec et sans compte.
+
+Points à vérifier : aucun.
