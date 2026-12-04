@@ -1191,3 +1191,25 @@ Reste à compléter par Guillaume :
 - Prochain relevé vers début janvier 2027 ; refaire la requête 4 sur Perplexity avec et sans compte.
 
 Points à vérifier : aucun.
+
+## 2026-12-04 : vitesse de l'accueil sur mobile (branche p7)
+
+Constat (site en ligne, Lighthouse 12 mobile, 2 mesures) : performance 95 et 89, FCP 1,9 à 2,1 s, LCP 2,4 à 3,5 s, TBT 100 ms. Pistes signalées : CSS bloquant (home-theme.css et pages.css, 0,6 à 0,8 s de gain estimé), images trop grandes (135 Ko : icônes de la section outils, photo du hero), 75 Ko de JavaScript inutilisé dans libs.min.js.
+
+Méthode de comparaison : deux builds (avant : commit 45c9809 ; après : copie de travail), servis en local avec compression gzip (http-server -g via npx, fichiers .gz générés), Lighthouse mobile 3 fois chacun sur /index.html. Sans compression, la mesure locale est faussée.
+
+Fait :
+- css/pages.css : sous 768 px, les cinq cartes de projets de l'accueil prennent leur visuel d'environ 1000 px (fichiers déjà présents dans img/portfolio) au lieu de 1536 px. Poids de la page : 676 -> 574 Kio. Score et temps inchangés (91-92, FCP 2,4-2,5 s, LCP 2,9 s) : ces images n'étaient pas sur le chemin du premier affichage. Gain réel pour les visiteurs en données mobiles.
+- Vérifié en local : visuels ~1000 px en mobile (375 px), 1536 px sur ordinateur ; fenêtre de projet, scripts, polices d'icônes, aucune erreur dans la console.
+
+Essayé puis écarté :
+- CSS intégré dans la page (include_relative de home-theme.css et pages.css) : page 33 -> 57 Ko compressés, FCP 2,4-2,5 -> 2,6 s, score 91 -> 89-90. Le poids ajouté coûte plus que la requête évitée ; l'estimation de Lighthouse ne le prend pas en compte. Commentaire laissé dans index.html.
+
+Non fait :
+- Icônes de la section outils (500 x 500 px affichées en 96 à 144 px, environ 120 Ko) : aucun outil de conversion d'images sur le poste (ImageMagick, avifenc, ffmpeg absents). Elles sont chargées en différé et ne retardent pas l'affichage.
+- CSS critique (règles du haut de page intégrées, reste chargé ensuite) : gain incertain après l'essai ci-dessus, risque d'affichage sans style.
+- JavaScript inutilisé de libs.min.js : déjà chargé après le premier affichage, effet sur le TBT seulement.
+
+Conclusion : l'accueil mobile est à 89-95 en ligne. Les gains restants sont faibles ou risqués.
+
+Points à vérifier : après le push, Lighthouse en ligne pour confirmer le poids de page (environ 100 Kio de moins).

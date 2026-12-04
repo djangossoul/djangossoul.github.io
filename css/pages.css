@@ -458,3 +458,13 @@ body:has(.calendly-overlay) .header { display: none !important; }
 /* Sources des témoignages de l'accueil (2026-12-03) */
 .testimonials-sources { margin: 0 0 2.4rem; font-size: 1.6rem; color: var(--t-medium, var(--t-bright)); }
 .testimonials-sources a { color: var(--t-bright); text-decoration: underline; text-underline-offset: .3rem; }
+
+/* Cartes de projets de l'accueil, mobile (2026-12-04) : visuel d'environ 1000 px au lieu de 1536 px
+   (les cartes font au plus 767 px de large). Environ 240 Ko -> 136 Ko. */
+@media (max-width: 767px) {
+  .portfolio-item-1 { background-image: url(../img/portfolio/ecommerce-landscape_dm8fo3_c_scale,w_1014.avif); }
+  .portfolio-item-2 { background-image: url(../img/portfolio/marketplace-landscape_bbuznf_c_scale,w_1010.avif); }
+  .portfolio-item-3 { background-image: url(../img/portfolio/reservation-landscape_fh1euo_c_scale,w_1000.avif); }
+  .portfolio-item-4 { background-image: url(../img/portfolio/abonnement-landscape_u4rnsq_c_scale,w_1168.avif); }
+  .portfolio-item-5 { background-image: url(../img/portfolio/devis-landscape_fbgv0d_c_scale,w_997.avif); }
+}

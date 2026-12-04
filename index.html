@@ -69,6 +69,8 @@ last_modified_at: 2026-12-03
     <!-- Template Styles Start -->
     <!-- Thème réduit aux règles utilisées par l'accueil (2026-12-03) : css/home-theme.css est généré depuis
          plugins-min.css et main-min.css par `_scripts/purge_internal_css.rb home` (537 Ko -> 118 Ko non compressés). -->
+    <!-- CSS intégré dans la page : essayé le 2026-12-04 puis écarté. Mesure Lighthouse locale avec compression :
+         premier affichage 2,4-2,5 s -> 2,6 s, la page passant de 33 à 57 Ko compressés (voir docs/geo/JOURNAL.md). -->
     <link rel="stylesheet" type="text/css" href="css/home-theme.css?v={{ site.time | date: '%s' }}">
     <style>.title__aside::before{content:attr(data-text)}</style>
     <link rel="stylesheet" type="text/css" href="css/pages.css?v={{ site.time | date: '%s' }}">
