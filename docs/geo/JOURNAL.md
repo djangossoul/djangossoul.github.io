@@ -1305,3 +1305,13 @@ Fait :
 Reste à compléter par Guillaume : demander des recommandations sur LinkedIn ; photo d'au moins 800 x 800 px ; lieu de travail sur Malt ; relevé des citations vers début janvier 2027.
 
 Points à vérifier : aucun.
+## 2026-12-04 : test des résultats enrichis de Google sur l'accueil (branche p7)
+
+Fait (https://search.google.com/test/rich-results, exploration du 4 décembre 2026 à 15 h 11) :
+- 14 éléments valides : Commerces et services à proximité (ProfessionalService) 1, Organisation 1, Extraits d'avis 12. Aucune erreur.
+- Horaires lus par Google : du lundi au vendredi, ouverture 09:00, fermeture 17:00.
+- 2 problèmes non critiques, voulus : champ `telephone` manquant (le téléphone n'est publié nulle part, décision du 2026-12-02) et champ `priceRange` manquant (aucun montant publié). Rien à corriger.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : aucun.
