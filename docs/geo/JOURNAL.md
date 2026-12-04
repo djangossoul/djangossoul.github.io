@@ -1296,3 +1296,12 @@ Fait (site en ligne, Lighthouse 12, accueil mobile mesuré trois fois) :
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : test des résultats enrichis de Google (https://search.google.com/test/rich-results) sur l'accueil, à faire dans un navigateur.
+## 2026-12-04 : décision sur les avis clients et nettoyage (branche p7)
+
+Fait :
+- Décision de Guillaume : pas de demande d'avis sur la fiche Google Business Profile. Les recommandations sont demandées sur LinkedIn, plus pérennes, notamment si la recherche de CDI aboutit. Ajouté aux faits de CLAUDE.md. La piste "avis sur la fiche Google" notée plus haut dans ce journal est abandonnée.
+- TODO.txt (non versionné, entièrement traité) mis à la corbeille ; sharp, installé hors du dépôt dans un dossier temporaire, supprimé.
+
+Reste à compléter par Guillaume : demander des recommandations sur LinkedIn ; photo d'au moins 800 x 800 px ; lieu de travail sur Malt ; relevé des citations vers début janvier 2027.
+
+Points à vérifier : aucun.
