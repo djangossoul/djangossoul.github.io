@@ -1162,3 +1162,18 @@ Reste à compléter par Guillaume :
 - Copilot, requête 20 : cocher la vérification dans l'onglet Copilot, puis poser la question.
 
 Points à vérifier : la citation Perplexity de la requête 4 sans être connecté à son compte.
+
+## 2026-12-04 : relevé de citations terminé (branche p7)
+
+Fait :
+- Perplexity, requêtes 11 à 20, et Copilot, requête 20 : posées le 2026-12-04 dans le Chrome de Guillaume, avec ses comptes, une nouvelle conversation par requête. Copilot n'a pas redemandé de vérification humaine.
+- Lignes datées 2026-12-03 dans releves.csv, pour qu'elles restent dans le même relevé que les 109 autres réponses (le rapport regroupe par date).
+- Aucune nouvelle citation. Relevé complet : 1 citation sur 120 réponses (6 moteurs x 20 requêtes), Perplexity, requête 4.
+- Concurrents les plus cités : Codeur.com et La Fabrique du Net (7), IMPAAKT et La Main Web (6), Zetruc (4), Malt (3).
+- Freelances nommés par leur prénom (Perplexity, requêtes 11 et 19) : reportés par le nom de leur site ou de leur structure, pas par leur nom.
+
+Reste à compléter par Guillaume :
+- Vérifier la citation Perplexity de la requête 4 sans son compte (fenêtre de navigation privée ou autre compte).
+- Prochain relevé vers début janvier 2027, mêmes requêtes.
+
+Points à vérifier : aucun.
