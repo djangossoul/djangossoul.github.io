@@ -1242,3 +1242,20 @@ Fait :
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : poids de l'accueil avec Lighthouse sur le site en ligne après le push.
+## 2026-12-04 : Lighthouse après la réduction des icônes de la section outils (branche p7)
+
+Fait (site en ligne, Lighthouse 12, accueil mobile mesuré trois fois) :
+
+| Page | Perf. | FCP | LCP | TBT | Poids |
+|---|---|---|---|---|---|
+| Accueil, mobile (3 mesures) | 91, 91, 89 | 1,9 à 2,1 s | 2,5 à 3,1 s | 160 à 240 ms | 516 Kio (avant : 582 Kio) |
+| Accueil, ordinateur | 99 | 0,5 s | 0,9 s | 10 ms | 619 Kio (avant : 685 Kio) |
+
+- Cinq icônes sur six sont servies en 320 px (6 à 9 Ko chacune transférés).
+- Incident : `img/features/target-320.avif` renvoie une 404 mise en cache par Cloudflare (`cf-cache-status: HIT`, `cache-control: max-age=31536000`). Cause : une vérification a demandé ce fichier avant la fin de la publication par GitHub Pages, et Cloudflare garde aussi les réponses 404 sous /img/ pendant un an. Sur les mesures, cette 404 (page d'erreur de 22 Ko) fait baisser les bonnes pratiques à 96 (erreur dans la console) et compte dans le poids.
+- Le score de performance varie d'une mesure à l'autre ; le TBT simulé est plus élevé que lors de la mesure précédente (90 à 100 ms), sans changement de JavaScript.
+- Règle pour la suite : ne pas demander l'adresse d'un nouveau fichier avant d'avoir vérifié que la page qui le cite est publiée.
+
+Reste à compléter par Guillaume : purger dans Cloudflare l'adresse https://dontbe.cool/img/features/target-320.avif (Caching, Configuration, Custom Purge). Optionnel : ne pas mettre en cache les réponses 404 dans la règle de cache des images.
+
+Points à vérifier : après la purge, l'icône s'affiche sur le site en ligne et les bonnes pratiques reviennent à 100.
