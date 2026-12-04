@@ -1315,3 +1315,20 @@ Fait (https://search.google.com/test/rich-results, exploration du 4 décembre 20
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : aucun.
+## 2026-12-04 : Cloudflare, les erreurs 4xx des fichiers statiques ne sont plus mises en cache (branche p7)
+
+Constat : aucune Cache Rule ni Page Rule n'existait. Les 404 sous /img/ étaient gardées par Cloudflare (`cf-cache-status: HIT`) et recevaient `cache-control: max-age=31536000`, venant du réglage de zone "Browser Cache TTL" à 1 an. Les pages HTML n'étaient pas concernées (`DYNAMIC`).
+
+Fait (Cloudflare, Caching > Cache Rules, règle créée et active) :
+- Nom : "Fichiers statiques : ne pas garder les erreurs 4xx".
+- Filtre : chemin commençant par /img/, /css/ ou /js/.
+- Cache eligibility : Eligible for cache. Edge TTL : "Use cache-control header if present, cache request with Cloudflare's default TTL for the response status if not" (comportement inchangé pour les fichiers valides). Status code TTL : plage 400 à 499, No store. Browser TTL non modifié.
+- Sources : https://developers.cloudflare.com/cache/how-to/cache-rules/settings/ (Status code TTL, no-store) et https://developers.cloudflare.com/cache/concepts/default-cache-behavior/ (404 gardées 3 min par défaut), consultées le 2026-12-04.
+
+Vérifié en ligne après activation :
+- Adresses inexistantes sous /img/ et /css/ : 404 en `BYPASS`, sans `cache-control` ; la 404 de test mise en cache avant la règle est aussi en `BYPASS`.
+- Fichiers valides (target-320.avif, pages.css, libs.min.js) : 200, `HIT` à la seconde demande, `max-age=31536000` inchangé. Accueil : `DYNAMIC`, inchangé.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : aucun.
