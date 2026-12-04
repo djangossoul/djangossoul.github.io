@@ -1213,3 +1213,18 @@ Non fait :
 Conclusion : l'accueil mobile est à 89-95 en ligne. Les gains restants sont faibles ou risqués.
 
 Points à vérifier : après le push, Lighthouse en ligne pour confirmer le poids de page (environ 100 Kio de moins).
+
+## 2026-12-04 : Lighthouse après l'allègement des visuels de projets en mobile (branche p7)
+
+Fait (site en ligne, Lighthouse 12, après vérification que la nouvelle version est servie ; accueil mobile mesuré trois fois) :
+
+| Page | Perf. | FCP | LCP | TBT | Poids |
+|---|---|---|---|---|---|
+| Accueil, mobile (3 mesures) | 95, 91, 91 (avant, même jour : 95, 89) | 1,9 à 2,0 s | 2,4 à 3,2 s (avant : 2,4 à 3,5) | 90 à 100 ms | 582 Kio (avant : 685 Kio) |
+| Accueil, ordinateur | 99 | 0,5 s | 0,9 s | 10 ms | 685 Kio |
+
+- Mobile : les cinq visuels de projets servis sont bien ceux d'environ 1000 px ; l'ordinateur garde ceux de 1536 px.
+- Accessibilité, bonnes pratiques et SEO à 100 sur les 4 mesures.
+- Le score varie d'une mesure à l'autre (LCP simulé 2,4 ou 3,2 s) ; le gain de poids est stable.
+
+Points à vérifier : aucun.
