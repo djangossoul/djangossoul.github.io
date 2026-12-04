@@ -1228,3 +1228,17 @@ Fait (site en ligne, Lighthouse 12, après vérification que la nouvelle version
 - Le score varie d'une mesure à l'autre (LCP simulé 2,4 ou 3,2 s) ; le gain de poids est stable.
 
 Points à vérifier : aucun.
+
+## 2026-12-04 : icônes de la section outils de l'accueil réduites (branche p7)
+
+Fait :
+- Six icônes de la section outils (target, calender, flash, chat-bubble, lab, folder) recréées en 320 x 320 px avec sharp 0.34.5 (AVIF, qualité 60, transparence gardée) : fichiers `img/features/*-320.avif`.
+- Poids : 120 352 octets -> 40 197 octets pour les six (environ 80 Ko de moins). Ces images sont chargées en différé : pas d'effet attendu sur le premier affichage ni sur le LCP.
+- Taille affichée : 60 à 90 px (6 à 9 rem), soit 270 px au plus sur un écran 3x ; 320 px suffit.
+- Les originaux de 500 px restent, car les fenêtres de détail des cartes les utilisent.
+- sharp installé avec npm dans un dossier temporaire hors du dépôt ; aucune dépendance ajoutée au site.
+- Vérifié dans l'aperçu local (375 px et ordinateur) : les six icônes s'affichent, aucune erreur dans la console. `bundle exec jekyll build` sans erreur.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : poids de l'accueil avec Lighthouse sur le site en ligne après le push.
