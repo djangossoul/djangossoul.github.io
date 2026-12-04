@@ -1280,3 +1280,19 @@ Fait :
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : après le push, l'audit Lighthouse "images sans dimensions" passe au vert sur l'accueil ; test des résultats enrichis de Google sur l'accueil pour les horaires.
+## 2026-12-04 : Lighthouse après l'ajout des dimensions d'images et des horaires (branche p7)
+
+Fait (site en ligne, Lighthouse 12, accueil mobile mesuré trois fois) :
+
+| Page | Perf. | FCP | LCP | TBT | CLS | Poids |
+|---|---|---|---|---|---|---|
+| Accueil, mobile (3 mesures) | 95, 92, 92 | 1,9 à 2,0 s | 2,4 à 3,1 s | 90 à 100 ms | 0 à 0,004 | 504 Kio |
+| Accueil, ordinateur | 100 | 0,5 s | 0,7 s | 10 ms | 0,006 | 607 Kio |
+
+- Audit "images sans dimensions" au vert sur les 4 mesures (il était à moitié en échec avant).
+- Accessibilité, bonnes pratiques et SEO à 100 ; aucune réponse en erreur.
+- JSON-LD en ligne : `openingHoursSpecification` présent et lisible (lundi à vendredi, 09:00 à 17:00).
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : test des résultats enrichis de Google (https://search.google.com/test/rich-results) sur l'accueil, à faire dans un navigateur.
