@@ -1344,3 +1344,19 @@ Fait :
 Reste à compléter par Guillaume : années et périmètre de la refonte de la CPTS si une réalisation ou une étude de cas doit être ajoutée.
 
 Points à vérifier : test des résultats enrichis après le push (13 extraits d'avis attendus).
+## 2026-12-09 : photos de profil et liens vers la source des témoignages (branche p7)
+
+Fait :
+- Photos de profil LinkedIn de Marion Louis et de Judith Fauconnier reprises à la demande de Guillaume (avertissement donné sur le droit à l'image et les conditions de LinkedIn) : capture de la photo agrandie dans le Chrome de Guillaume, recadrage carré, WebP 240 x 240 px (9 Ko et 5 Ko) dans `img/testimonials/`. Les avatars en initiales sont retirés.
+- Source de chaque témoignage relevée le 2026-12-09 et ajoutée sous le nom, sur les cartes du slider et dans les fenêtres de projets :
+  - LinkedIn (recommandations) : Marion Louis, Judith Fauconnier, Monique Chartrand ;
+  - Malt, recommandations : Sophie Baudin (auteure affichée comme ancienne utilisatrice), Julie Kera ;
+  - Malt, avis de mission : Romain Plagnard, Antoine Spaccesi, Oscar De Poncins, Carole Lymer, Léopold Rolin, Karolle-Anne Taillé ;
+  - Trustpilot : Dominique Brugerolle de Fraissinette (lien direct vers l'avis).
+  - Liens Malt vers les ancres `#recommendations-section` et `#appraisals-section` du profil (pas d'adresse par avis).
+- Sources et dates notées dans `_data/testimonials.yml` (`source`, `source_url`). Nom de Trade Medical lié à trade-medical.fr.
+- `bundle exec jekyll build` et `_scripts/check_jsonld.rb` sans erreur ; aperçu local : 13 photos chargées, liens présents, aucune nouvelle erreur dans la console.
+
+Reste à compléter par Guillaume : source du témoignage d'Aurore Guillot (introuvable sur LinkedIn, Malt et Trustpilot) ; prévenir Marion Louis et Judith Fauconnier de la reprise de leur photo.
+
+Points à vérifier : aucun.
