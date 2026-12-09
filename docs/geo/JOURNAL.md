@@ -1367,3 +1367,17 @@ Fait : décision de Guillaume de garder le témoignage d'Aurore Guillot sans lie
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : aucun.
+## 2026-12-09 : trois avis Malt ajoutés à l'accueil (branche p7)
+
+Fait :
+- Trois avis relevés sur le profil Malt le 2026-12-09 et absents du site, ajoutés au slider de l'accueil (texte verbatim, avatar en initiales, lien vers la section du profil Malt) et au JSON-LD via `_data/testimonials.yml` :
+  - Olivier, chef de projet WordPress et WooCommerce, avis Malt du 17 juillet 2026 (5 étoiles) ;
+  - Matthieu Moreau, directeur général de marketeurope, recommandation Malt du 12 octobre 2023 (sans note) ;
+  - Laurent, BILBEA, avis Malt du 15 mai 2022 (5 étoiles).
+- Malt n'affiche que le prénom d'Olivier et de Laurent : pas de nom de famille. Nom de l'agence d'Olivier non affiché (règle sur les agences tierces). Projets liés (Trade Medical, Écopépites) non cités sur les cartes, car Malt ne les mentionne pas.
+- Note de 5 : moyenne Malt de 5,0 sur 12 évaluations, donc chaque avis est noté 5.
+- Build, `_scripts/check_jsonld.rb` (761 vérifications) sans erreur ; aperçu local : 16 témoignages, aucune erreur dans la console.
+
+Reste à compléter par Guillaume : rien. Pistes non retenues pour l'accueil : recommandations LinkedIn de Gabriel Duschinsky (2016, financement R&D) et d'anciens responsables (Lila Abid, Nicolas Sainthérant), possibles sur /parcours/.
+
+Points à vérifier : aucun.

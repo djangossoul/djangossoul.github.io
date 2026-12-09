@@ -8,6 +8,13 @@
   url: https://www.linkedin.com/in/guillaumepelletier1/details/recommendations/
   rating: 0 # pas de note sur LinkedIn : aucun reviewRating
   text: Nous avons travaillé avec Guillaume pour la refonte de notre site internet, il a relevé le challenge haut la main, il nous a assuré un très bon suivi tout au long du parcours (et même après la livraison) et a su nous conseiller avec son regard avisé. Je recommande la collaboration, nous ferons à nouveau appel à lui si l'envie nous prenait de lancer un nouveau site !
+- name: Olivier
+  source: "Avis Malt du 17 juillet 2026 (Malt n'affiche que le prénom)"
+  source_url: https://www.malt.fr/profile/guillaumepelletier#appraisals-section
+  role: Chef de projet WordPress et WooCommerce
+  organization: ""
+  rating: 5 # note moyenne Malt de 5,0 sur 12 évaluations : chaque avis est à 5
+  text: Un grand merci à Guillaume pour son professionnalisme et son efficacité tout au long du projet. Le travail est soigné, les délais ont été parfaitement respectés et la communication a été très fluide. Je retravaillerai avec lui sans hésiter !
 - name: Judith Fauconnier
   role: Co-fondatrice de
   organization: Trade Medical
@@ -15,6 +22,20 @@
   url: https://www.linkedin.com/in/guillaumepelletier1/details/recommendations/
   rating: 0 # pas de note sur LinkedIn : aucun reviewRating
   text: J'ai eu le plaisir de travailler avec Guillaume sur l'amélioration de notre site internet. Son travail se distingue par une très bonne qualité de développement, ainsi qu'une autonomie, une communication et une organisation remarquables, qui rendent la collaboration agréable et constructive. Guillaume a su identifier des problématiques que nous n'avions pas encore repérées et être force de proposition pour trouver des solutions adaptées à nos enjeux. Je le recommande sans hésiter!
+- name: Matthieu Moreau
+  source: "Recommandation Malt du 12 octobre 2023"
+  source_url: https://www.malt.fr/profile/guillaumepelletier#recommendations-section
+  role: Directeur général de
+  organization: marketeurope
+  rating: 0 # recommandation Malt : pas de note
+  text: Collaborer avec Guillaume à été un réel plaisir, à la fois spécialiste et vulgarisateur ses capacités techniques comme relationnelles on permis la résolution de problématiques complexes et le gain d'autonomie de nos équipes
+- name: Laurent
+  source: "Avis Malt du 15 mai 2022 (Malt n'affiche que le prénom)"
+  source_url: https://www.malt.fr/profile/guillaumepelletier#appraisals-section
+  role: ""
+  organization: BILBEA
+  rating: 5 # note moyenne Malt de 5,0 sur 12 évaluations : chaque avis est à 5
+  text: Une très belle collaboration avec Guillaume, avec qui il est très agréable de travailler.
 - name: Sophie Baudin
   source: "Recommandation Malt du 15 décembre 2021 (auteure affichée comme ancienne utilisatrice)"
   source_url: https://www.malt.fr/profile/guillaumepelletier#recommendations-section
