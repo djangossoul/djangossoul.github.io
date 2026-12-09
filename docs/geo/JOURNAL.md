@@ -1360,3 +1360,10 @@ Fait :
 Reste à compléter par Guillaume : source du témoignage d'Aurore Guillot (introuvable sur LinkedIn, Malt et Trustpilot) ; prévenir Marion Louis et Judith Fauconnier de la reprise de leur photo.
 
 Points à vérifier : aucun.
+## 2026-12-09 : témoignage d'Aurore Guillot gardé sans lien de source (branche p7)
+
+Fait : décision de Guillaume de garder le témoignage d'Aurore Guillot sans lien de source. Le supprimer aurait retiré la seule preuve client de la page réservation et le bloc d'avis de la fenêtre du projet Réservation. Noté dans CLAUDE.md.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : aucun.
