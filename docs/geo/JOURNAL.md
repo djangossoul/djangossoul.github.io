@@ -1332,3 +1332,15 @@ Vérifié en ligne après activation :
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : aucun.
+## 2026-12-09 : recommandation de la CPTS Reims Métropole et captures (branche p7)
+
+Fait :
+- Recommandation LinkedIn de Marion Louis (directrice de la CPTS Reims Métropole, 9 décembre 2026), lue sur le profil LinkedIn de Guillaume et reprise mot pour mot : premier témoignage du slider de l'accueil (avatar en initiales, pas de note, lien vers le site et vers les recommandations LinkedIn) et entrée dans `_data/testimonials.yml` (JSON-LD Review).
+- Capture de https://www.cptsreimsmetropole.fr/ : le site refuse ses feuilles de style à Chrome sans interface (filtrage de l'hébergeur o2switch, une erreur 429 après le premier essai ; pas de contournement). Capture faite dans le Chrome de Guillaume, barre d'administration WordPress masquée sur la copie locale de la page, 3 captures d'écran assemblées. Aucun bandeau cookies affiché.
+- Capture de https://trade-medical.fr/ refaite (nouveau design du site) avec Chrome sans interface, cookies non essentiels refusés. L'ancien JPEG de 181 Ko est supprimé.
+- Les deux captures sont en WebP (encodage par Chrome, aucun outil téléchargé) en 240, 720 et 1440 px ; 1440 px : 95 Ko (CPTS) et 103 Ko (Trade Medical). `sizes` suit la colonne de la carte (50vw au-delà de 992 px).
+- `last_modified_at` de l'accueil au 2026-12-09. Fait ajouté à CLAUDE.md. `bundle exec jekyll build` et `_scripts/check_jsonld.rb` sans erreur ; aperçu local vérifié (13 témoignages, les deux images chargées, aucune erreur dans la console).
+
+Reste à compléter par Guillaume : années et périmètre de la refonte de la CPTS si une réalisation ou une étude de cas doit être ajoutée.
+
+Points à vérifier : test des résultats enrichis après le push (13 extraits d'avis attendus).

@@ -1,5 +1,12 @@
 # Témoignages visibles dans le slider de index.html (extraits automatiquement le 2026-12-01).
 # Le JSON-LD Review est généré depuis ce fichier ; _scripts/check_jsonld.rb vérifie que chaque texte reste identique au HTML.
+- name: Marion Louis
+  role: Directrice de la
+  organization: CPTS Reims Métropole
+  source: "Recommandation LinkedIn du 9 décembre 2026"
+  url: https://www.linkedin.com/in/guillaumepelletier1/details/recommendations/
+  rating: 0 # pas de note sur LinkedIn : aucun reviewRating
+  text: Nous avons travaillé avec Guillaume pour la refonte de notre site internet, il a relevé le challenge haut la main, il nous a assuré un très bon suivi tout au long du parcours (et même après la livraison) et a su nous conseiller avec son regard avisé. Je recommande la collaboration, nous ferons à nouveau appel à lui si l'envie nous prenait de lancer un nouveau site !
 - name: Judith Fauconnier
   role: Co-fondatrice de
   organization: Trade Medical
