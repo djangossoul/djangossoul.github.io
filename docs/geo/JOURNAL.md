@@ -1415,3 +1415,15 @@ Fait :
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : aucun.
+
+## 2026-12-11 : aucun client associé à une extension nommée (branche p7)
+
+Fait :
+- Décision de Guillaume : ne pas lier explicitement un client à une extension ou à une solution technique, pour ne pas désigner une cible en cas de faille. Règle ajoutée à CLAUDE.md.
+- Retiré du site : Dokan (Jaiio), The Events Calendar et Event Tickets Plus (Full Prana Yoga), WooCommerce Bookings et Paid Memberships Pro (échofab), Paid Memberships Pro (MyYogaConnect), YITH Request a Quote et sa version premium (Menuiserie Fenêtre), Weezevent (FAB16), Stripe (FrenchR). Endroits : 4 pages de service (cartes d'outils, réalisations liées), 4 études de cas (description, choix techniques, commentaires de sources), FAQ (8 réponses, donc aussi le JSON-LD FAQPage), fenêtres de projets de l'accueil et deux commentaires HTML.
+- Les extensions restent présentées de façon générale (cartes d'outils, stack de /parcours/). WordPress/WooCommerce restent cités, c'est la plateforme affichée pour tous les projets.
+- Contrôle sur le site généré : 0 association client / extension nommée (texte, JSON-LD, commentaires). Build et check_jsonld.rb sans erreur.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : les pages de service disent encore "Je réalise mes marketplaces avec Dokan" ou "mes sites sur abonnement avec Paid Memberships Pro" et listent des réalisations du même type : le lien n'est pas explicite, mais il se déduit. À trancher par Guillaume.

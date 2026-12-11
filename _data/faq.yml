@@ -33,13 +33,13 @@
   page: marketplace
   entite: 5
   question: "Comment créer une marketplace multi-vendeurs avec WordPress ?"
-  answer: "La méthode courante consiste à ajouter une extension multi-vendeurs à WooCommerce, comme Dokan ou WC Vendors. Les vendeurs publient leurs produits et la plateforme gère les commissions. J'ai réalisé avec Dokan la marketplace de mode de seconde main Jaiio."
+  answer: "La méthode courante consiste à ajouter une extension multi-vendeurs à WooCommerce, comme Dokan ou WC Vendors. Les vendeurs publient leurs produits et la plateforme gère les commissions."
 # Sharetribe retiré le 2026-12-02 (demande de Guillaume : ne pas présenter Sharetribe). Question recentrée sur les deux extensions de la page.
 - id: marketplace-dokan-wcvendors
   page: marketplace
   entite: 6
   question: "Dokan ou WC Vendors pour lancer ma marketplace, lequel choisir ?"
-  answer: "Les deux sont des extensions multi-vendeurs pour WooCommerce, avec une version gratuite et des fonctions payantes. J'ai réalisé la marketplace Jaiio avec Dokan. Le choix se fait au cadrage, en comparant les fonctions dont vos vendeurs ont besoin."
+  answer: "Les deux sont des extensions multi-vendeurs pour WooCommerce, avec une version gratuite et des fonctions payantes.Le choix se fait au cadrage, en comparant les fonctions dont vos vendeurs ont besoin."
 - id: marketplace-startup
   page: marketplace
   entite: 7
@@ -54,18 +54,18 @@
   page: marketplace
   entite: transversale
   question: "Comment fonctionnent les paiements sur une marketplace ?"
-  answer: "J'intègre le paiement par Stripe ou PayPal et je teste le circuit des commissions avant la mise en ligne. Pour la marketplace FrenchR, j'ai diagnostiqué et corrigé l'intégration des paiements Stripe avant sa mise en production."
+  answer: "J'intègre le paiement par Stripe ou PayPal et je teste le circuit des commissions avant la mise en ligne."
 
 - id: reservation-ateliers
   page: reservation
   entite: 9
   question: "Quel prestataire pour créer un site de réservation en ligne pour mes ateliers ?"
-  answer: "Je crée des sites de réservation sous WordPress avec The Events Calendar et Event Tickets Plus. Pour le studio Full Prana Yoga, j'ai mis en place la réservation de cours en ligne avec un agenda, un nombre de places par cours et des packs de cours. Je commence par cadrer vos besoins : type de séances, capacité, paiement et annulations."
+  answer: "Je crée des sites de réservation sous WordPress. Pour le studio Full Prana Yoga, j'ai mis en place la réservation de cours en ligne avec un agenda, un nombre de places par cours et des packs de cours. Je commence par cadrer vos besoins : type de séances, capacité, paiement et annulations."
 - id: reservation-wordpress-saas
   page: reservation
   entite: 10
   question: "WordPress ou logiciel SaaS pour gérer les réservations de mes événements ?"
-  answer: "Cela dépend de ce que vous vendez. Pour vendre des places à un événement, un service de billetterie externe peut suffire : je l'ai fait avec Weezevent pour les événements FAB16. Pour gérer des ressources comme des salles, des intervenants ou des équipements, une extension WordPress s'intègre directement à votre site."
+  answer: "Cela dépend de ce que vous vendez. Pour vendre des places à un événement, un service de billetterie externe peut suffire. Pour gérer des ressources comme des salles, des intervenants ou des équipements, une extension WordPress s'intègre directement à votre site."
 - id: reservation-montreal
   page: reservation
   entite: 11
@@ -75,7 +75,7 @@
   page: reservation
   entite: 12
   question: "Comment vendre des billets pour mes événements sur mon site WordPress ?"
-  answer: "Deux options existent : un service de billetterie externe comme Weezevent, ou l'extension Event Tickets Plus, de l'équipe de The Events Calendar, qui vend les billets avec WooCommerce. J'ai utilisé Weezevent pour la billetterie des événements FAB16. Pour Full Prana Yoga, j'ai utilisé Event Tickets Plus pour la réservation de cours, pas pour un événement."
+  answer: "Deux options existent : un service de billetterie externe comme Weezevent, ou l'extension Event Tickets Plus, de l'équipe de The Events Calendar, qui vend les billets avec WooCommerce."
 - id: reservation-billetterie
   page: reservation
   entite: transversale
@@ -86,7 +86,7 @@
   page: abonnement
   entite: 13
   question: "Comment créer un site de contenus réservés aux abonnés avec WordPress ?"
-  answer: "J'utilise Paid Memberships Pro. Cette extension réserve les contenus selon le niveau d'abonnement et gère les paiements récurrents avec Stripe ou PayPal. Je l'ai mise en place pour MyYogaConnect, une plateforme vidéo par abonnement."
+  answer: "J'utilise Paid Memberships Pro. Cette extension réserve les contenus selon le niveau d'abonnement et gère les paiements récurrents avec Stripe ou PayPal."
 - id: abonnement-pmpro-wcs
   page: abonnement
   entite: 14
@@ -132,7 +132,7 @@
   page: devis
   entite: transversale
   question: "Mon client peut-il accepter et payer le devis en ligne ?"
-  answer: "Oui. La version premium de l'extension YITH Request a Quote for WooCommerce permet d'envoyer un devis que le client accepte puis paie, et le devis devient une commande. Pour Menuiserie Fenêtre, le parcours de devis prévoit un acompte puis un solde."
+  answer: "Oui. La version premium de l'extension YITH Request a Quote for WooCommerce permet d'envoyer un devis que le client accepte puis paie, et le devis devient une commande."
 
 - id: general-support
   page: general

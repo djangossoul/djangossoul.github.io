@@ -67,7 +67,7 @@ WooCommerce Subscriptions : https://woocommerce.com/products/woocommerce-subscri
 ### Paid Memberships Pro
 
 - **Choisir si** vous réservez des vidéos, des articles ou des cours à des membres, selon leur niveau d'abonnement.
-- **Parce que** vous décidez quels contenus sont réservés et à quels niveaux, les paiements récurrents passent par Stripe ou PayPal, et le cœur de l'extension est open source et gratuit. C'est la solution de MyYogaConnect et d'échofab.
+- **Parce que** vous décidez quels contenus sont réservés et à quels niveaux, les paiements récurrents passent par Stripe ou PayPal, et le cœur de l'extension est open source et gratuit.
 - **À prévoir** : certains modules complémentaires sont payants. L'extension se télécharge sur le site de l'éditeur. Elle n'est plus disponible sur wordpress.org depuis octobre 2024, à la demande de l'éditeur.
 
 </div>
@@ -87,7 +87,7 @@ WooCommerce Subscriptions : https://woocommerce.com/products/woocommerce-subscri
 ## Réalisations liées {#realisations}
 
 {% include cas-link.html %}
-- [échofab](https://www.echofab.quebec/){:target="_blank" rel="noopener"}<span class="link-lines__more">, fab lab au Québec</span><br>site sur abonnement avec Paid Memberships Pro et réservation des équipements (2024-2025). Cette version n'est plus en ligne.
+- [échofab](https://www.echofab.quebec/){:target="_blank" rel="noopener"}<span class="link-lines__more">, fab lab au Québec</span><br>site sur abonnement avec réservation des équipements (2024-2025). Cette version n'est plus en ligne.
 {: .link-lines}
 {% comment %}Doublon MyYogaConnect retiré (2026-12-02) : l'étude de cas en tête de liste le couvre ; le site n'est plus en ligne. échofab : https://www.echofab.quebec/ vérifié (HTTP 200) le 2026-12-02.{% endcomment %}
 

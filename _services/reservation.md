@@ -70,7 +70,7 @@ WooCommerce Bookings : https://woocommerce.com/products/woocommerce-bookings/ ("
 ### The Events Calendar, avec Event Tickets Plus
 
 - **Choisir si** vos clients réservent une place à un cours ou à un atelier à date fixe, sur votre site WordPress.
-- **Parce que** le calendrier et la billetterie de base sont gratuits, et qu'Event Tickets Plus, de la même équipe, vend les billets avec WooCommerce. C'est la solution du site de Full Prana Yoga, pour la réservation de ses cours.
+- **Parce que** le calendrier et la billetterie de base sont gratuits, et qu'Event Tickets Plus, de la même équipe, vend les billets avec WooCommerce.
 - **À prévoir** : Event Tickets Plus, la version Pro et certains modules sont payants.
 
 </div>
@@ -80,7 +80,7 @@ WooCommerce Bookings : https://woocommerce.com/products/woocommerce-bookings/ ("
 ### WooCommerce Bookings
 
 - **Choisir si** vos clients réservent des ressources : salles, équipements ou intervenants, chacun avec ses disponibilités.
-- **Parce que** l'extension vend des rendez-vous, des réservations, des locations ou des cours par créneaux de temps ou de dates, et gère les disponibilités de chaque ressource. C'est la solution de la réservation des équipements d'échofab.
+- **Parce que** l'extension vend des rendez-vous, des réservations, des locations ou des cours par créneaux de temps ou de dates, et gère les disponibilités de chaque ressource.
 - **À prévoir** : une extension payante, avec abonnement annuel, qui fonctionne avec WooCommerce.
 
 </div>
@@ -90,7 +90,7 @@ WooCommerce Bookings : https://woocommerce.com/products/woocommerce-bookings/ ("
 ### Service de billetterie externe (par exemple Weezevent)
 
 - **Choisir si** vous vendez des places pour un événement et que la vente n'a pas besoin de se faire sur votre site.
-- **Parce que** la vente se fait sur le service de billetterie, sans développement sur votre site. C'est la solution des événements de FAB16 et du Summit Fab City Montréal.
+- **Parce que** la vente se fait sur le service de billetterie, sans développement sur votre site.
 - **À prévoir** : l'achat se fait hors de votre site WordPress.
 
 </div>
@@ -100,8 +100,8 @@ WooCommerce Bookings : https://woocommerce.com/products/woocommerce-bookings/ ("
 ## Réalisations liées {#realisations}
 
 {% include cas-link.html %}
-- <span class="link-lines__name">Full Prana Yoga</span><br>site d'un studio de yoga, avec blog, packs de cours et réservation des cours en ligne avec agenda (The Events Calendar et Event Tickets Plus).
-- [FAB16](https://fab16.fabevent.org/fr/){:target="_blank" rel="noopener"}<span class="link-lines__more"> et Summit Fab City Montréal</span><br>billetterie des événements avec Weezevent.
+- <span class="link-lines__name">Full Prana Yoga</span><br>site d'un studio de yoga, avec blog, packs de cours et réservation des cours en ligne avec agenda.
+- [FAB16](https://fab16.fabevent.org/fr/){:target="_blank" rel="noopener"}<span class="link-lines__more"> et Summit Fab City Montréal</span><br>billetterie en ligne des événements.
 {: .link-lines}
 {% comment %}Liens vérifiés le 2026-12-02 : https://fab16.fabevent.org/fr/ (HTTP 200, adresse donnée par Guillaume). Sans lien : fullpranayoga.com et summitfabcity-montreal.quebec n'ont plus d'enregistrement DNS ; fab16.org renvoie une erreur Cloudflare 523.{% endcomment %}
 {% comment %}Doublon échofab retiré (2026-12-02) : l'étude de cas en tête de liste le couvre.{% endcomment %}

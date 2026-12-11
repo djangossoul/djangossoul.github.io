@@ -13,7 +13,7 @@ images:
   - { src: "/img/cas/jaiio/suivi-ventes.jpg", width: 1400, height: 988, alt: "Espace vendeur de Jaiio : tableau de suivi des ventes avec statut, prix et date de chaque article", caption: "L'espace vendeur : suivi des ventes." }
   - { src: "/img/cas/jaiio/formulaire-vendre.jpg", width: 1400, height: 1461, alt: "Formulaire de mise en vente de Jaiio en cinq étapes : charte qualité, articles, estimation, méthode d'enlèvement, informations", caption: "Le processus de mise en vente côté vendeur." }
 date: 2026-12-01
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 published: true # publication demandée par Guillaume le 2026-12-01 (accord client non noté)
 ---
 <!-- Contexte : https://jaiio.fr/ et https://jaiio.fr/pages/qui-sommes-nous (lus le 2026-12-01). Le reste : réponses de Guillaume dans docs/geo/QUESTIONS-CAS.md. Années : juin 2021 à octobre 2022, confirmées par Guillaume le 2026-12-02. -->
@@ -31,7 +31,7 @@ Le site e-commerce de seconde main devait devenir une marketplace. Il était en 
 - La rédaction du cahier des charges du passage à la marketplace.
 - Une version de pré-production du site et la restructuration du processus de travail.
 - La reprise de l'existant : maintenance et correction des bugs.
-- Le choix de Dokan, extension multi-vendeurs pour WooCommerce, et la configuration de la marketplace et de l'espace "Mon compte".
+- Le choix d'une extension multi-vendeurs pour WooCommerce, et la configuration de la marketplace et de l'espace "Mon compte".
 - La conception de l'interface vendeur : processus de mise en vente, tableau de bord des ventes et des commissions, import groupé des produits.
 - Un portefeuille électronique entre le statut d'acheteur et celui de vendeur.
 

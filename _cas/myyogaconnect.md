@@ -13,7 +13,7 @@ images:
   - { src: "/img/cas/myyogaconnect/abonnements.jpg", width: 1400, height: 1461, alt: "Page des abonnements de MyYogaConnect : formules mensuelle, découverte et annuelle", caption: "La page des abonnements." }
   - { src: "/img/cas/myyogaconnect/videos.jpg", width: 1400, height: 1461, alt: "Catalogue des vidéos de yoga de MyYogaConnect, classées par catégorie", caption: "Le catalogue des vidéos réservées aux abonnés." }
 date: 2026-12-01
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 published: true # publication demandée par Guillaume le 2026-12-01 (accord client non noté)
 ---
 <!-- Le site n'est plus en ligne : aucune source publique pour le contexte. Contexte, enjeu, décisions et rôle : réponses de Guillaume dans docs/geo/QUESTIONS-CAS.md. Captures d'écran à fournir par Guillaume. -->
@@ -29,7 +29,7 @@ Reprendre une plateforme existante en croissance et décider quoi faire en premi
 ## Décisions de pilotage et choix techniques {#decisions}
 
 - La refonte de l'architecture et l'optimisation du tunnel de conversion, priorisées avant tout nouveau développement.
-- Paid Memberships Pro pour les abonnements et l'accès aux contenus.
+- Une extension d'abonnement pour les abonnements et l'accès aux contenus.
 - Des jeux de données de test pertinents et réduits, pour travailler sur un site en croissance.
 
 ## Rôle de Guillaume Pelletier {#role}

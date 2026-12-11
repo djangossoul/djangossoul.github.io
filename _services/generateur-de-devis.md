@@ -77,7 +77,7 @@ Formulaire avec champs de calcul : approche générique, aucune extension nommé
 ### Extension de devis pour WooCommerce (par exemple YITH Request a Quote for WooCommerce)
 
 - **Choisir si** vous avez une boutique WooCommerce et que certains produits se vendent sur devis.
-- **Parce que** le client demande un devis au lieu d'acheter directement. Avec la version premium, vous lui envoyez le devis, il l'accepte puis le paie, et le devis devient une commande. Menuiserie Fenêtre utilise cette version premium.
+- **Parce que** le client demande un devis au lieu d'acheter directement. Avec la version premium, vous lui envoyez le devis, il l'accepte puis le paie, et le devis devient une commande.
 - **À prévoir** : le parcours complet, de l'envoi du devis au paiement, demande la version premium payante.
 
 </div>

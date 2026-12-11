@@ -66,7 +66,7 @@ WC Vendors : https://wordpress.org/plugins/wc-vendors/ ("Key WooCommerce Multi-v
 ### Dokan
 
 - **Choisir si** vous avez déjà une boutique WooCommerce, ou si vous voulez garder la main sur l'hébergement et le code.
-- **Parce que** l'extension transforme une boutique WooCommerce en marketplace multi-vendeurs, sur l'hébergeur de votre choix. C'est ce que j'ai fait pour Jaiio.
+- **Parce que** l'extension transforme une boutique WooCommerce en marketplace multi-vendeurs, sur l'hébergeur de votre choix.
 - **À prévoir** : la version gratuite (Dokan Lite) couvre la base ; des fonctions supplémentaires demandent la version Pro payante.
 
 </div>
@@ -87,7 +87,7 @@ WC Vendors : https://wordpress.org/plugins/wc-vendors/ ("Key WooCommerce Multi-v
 
 {% include cas-link.html %}
 - [Jaiio](https://jaiio.fr/){:target="_blank" rel="noopener"}<br>passage d'un site e-commerce de mode de seconde main à une marketplace, avec cahier des charges, interface vendeur (ventes et commissions) et import groupé des produits.
-- [FrenchR](https://frenchr.com/){:target="_blank" rel="noopener"}<br>marketplace de produits fabriqués en France ; diagnostic et correction de l'intégration des paiements Stripe avant la mise en production.
+- [FrenchR](https://frenchr.com/){:target="_blank" rel="noopener"}<br>marketplace de produits fabriqués en France ; diagnostic et correction de l'intégration des paiements avant la mise en production.
 {: .link-lines}
 
 ## Questions fréquentes {#faq}

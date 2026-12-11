@@ -34,6 +34,8 @@ Faits (seule source autorisée, ne rien inventer au-delà) :
 - Google Business Profile (précisé le 2026-12-03) : la fiche existe. Zone de service : Reims, Bétheny, Tinqueux, Saint-Brice-Courcelles, Cormontreuil. Horaires : du lundi au vendredi, de 9 h à 17 h.
 - Ecologis Énergies (vérifié le 2026-12-03) : ecologisenergies.fr affiche que le nom de domaine est à vendre. Le domaine reste cité en texte seul, sans lien.
 
+- Sécurité des sites clients (décidé le 2026-12-11) : ne jamais associer explicitement un client à une extension, un service ou une solution technique nommés (Dokan, The Events Calendar, Event Tickets Plus, Paid Memberships Pro, WooCommerce Bookings, YITH Request a Quote, Weezevent, Stripe, PayPal...), ni dans le texte, ni dans le JSON-LD, ni dans un commentaire HTML publié, pour ne pas désigner une cible en cas de faille. Les extensions restent citées de façon générale (cartes d'outils, stack) ; les clients sont décrits par ce que fait leur site. La plateforme WordPress/WooCommerce reste citable. Les faits ci-dessus qui relient un client à une extension servent de référence interne et ne sont pas publiés.
+
 Règles de rédaction :
 - Toute affirmation doit être défendable mot pour mot par Guillaume. Aucun chiffre, résultat, client ou référence inventé : écrire [À COMPLÉTER PAR GUILLAUME].
 - Phrases déclaratives, une idée par phrase, pas de superlatifs ni de jargon marketing.
