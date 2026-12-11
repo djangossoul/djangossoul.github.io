@@ -154,3 +154,45 @@
   entite: transversale
   question: "Comment se déroule le devis ?"
   answer: "Après l'analyse de vos besoins, je vous envoie un devis valable 30 jours. Le projet démarre à la signature du devis et au paiement d'un acompte de 50 %. Le solde de 50 % est dû à la mise en production du site."
+
+# Évolutions et optimisation (2026-12-11) : services validés par Guillaume (CLAUDE.md, "Services de l'ancienne boutique").
+- id: evolutions-existant
+  page: evolutions
+  entite: hors-entite
+  question: "Pouvez-vous ajouter des réservations, des devis ou des abonnements à mon site WordPress existant ?"
+  answer: "Oui. J'ajoute ces fonctions à un site WordPress existant. J'analyse d'abord le site, son thème, ses extensions et son hébergement. Je développe ensuite la fonction sur un site de pré-production, puis je la livre par étapes."
+- id: evolutions-marketplace
+  page: evolutions
+  entite: hors-entite
+  question: "Mon site e-commerce peut-il devenir une marketplace ?"
+  answer: "Oui. J'ai déjà transformé un site e-commerce WooCommerce en marketplace, pour Jaiio. Je rédige d'abord le cahier des charges du passage à la marketplace. Je configure ensuite les vendeurs, leurs commissions et leur espace. La reprise des produits, des clients et des commandes existants fait partie du cadrage."
+- id: evolutions-extension
+  page: evolutions
+  entite: hors-entite
+  question: "Faut-il une extension ou un développement sur mesure pour ajouter une fonction à WordPress ?"
+  answer: "Cela dépend de votre besoin. Une extension existante est plus rapide à mettre en place, dans la limite de ce qu'elle prévoit. Un développement sur mesure répond à un besoin qu'aucune extension ne couvre. Nous faisons ce choix ensemble pendant le cadrage."
+- id: evolutions-bugs
+  page: evolutions
+  entite: hors-entite
+  question: "Que se passe-t-il si un bug apparaît après l'ajout d'une fonctionnalité ?"
+  answer: "Je corrige gratuitement les bugs pendant 1 semaine après la mise en ligne d'une nouvelle fonctionnalité. Ensuite, je peux assurer la maintenance du site à la demande."
+- id: optimisation-audit
+  page: optimisation
+  entite: hors-entite
+  question: "En quoi consiste un audit de l'expérience utilisateur ?"
+  answer: "Je vérifie les bonnes pratiques éditoriales, ergonomiques et techniques de votre site, sur le parcours de vos visiteurs. Je vous présente ensuite les points relevés et leurs priorités. Vous pouvez réaliser les corrections avec votre équipe, ou me les confier."
+- id: optimisation-site-existant
+  page: optimisation
+  entite: hors-entite
+  question: "Pouvez-vous optimiser un site que vous n'avez pas créé ?"
+  answer: "Oui. Je commence par analyser l'existant : thème, extensions et hébergement. Je réalise les corrections sur les sites WordPress et WooCommerce."
+- id: optimisation-resultats
+  page: optimisation
+  entite: hors-entite
+  question: "Pouvez-vous garantir une hausse des ventes ou une première place dans Google ?"
+  answer: "Non. Je ne promets pas de résultat chiffré. Je corrige les points relevés par l'audit, et je mets en place le suivi des conversions avec Google Analytics pour mesurer l'effet des changements."
+- id: optimisation-panier-moyen
+  page: optimisation
+  entite: hors-entite
+  question: "Comment augmenter le panier moyen d'une boutique WooCommerce ?"
+  answer: "WooCommerce propose deux types de produits liés, réglés sur chaque fiche produit. Les ventes incitatives présentent une alternative sur la fiche du produit consulté. Les ventes croisées présentent des produits complémentaires dans le panier. Je choisis ces associations avec vous, selon votre catalogue et vos clients."

@@ -1446,3 +1446,23 @@ Fait :
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : sur un écran de moins de 750 px de haut, une barre peut encore apparaître.
+
+## 2026-12-11 : deux pages de service, évolutions et optimisation (branche p7)
+
+Fait :
+- Source : relecture de l'ancienne boutique (dontbecoolv3.local/boutique/, 29 fiches), services encore proposés validés par Guillaume (CLAUDE.md). Aucun tarif ni durée repris ; formules commerciales de l'ancienne boutique non reprises.
+- `_data/offres.yml` : deux services hors des 5 types de projets, sans grille gestion / coût / délai (aucun niveau défini). Le gabarit `service.html`, le JSON-LD (Service), les liens "À lire aussi", le pied de page et llms.txt les prennent en compte.
+- `/faire-evoluer-site-wordpress/` : ajouter réservations, devis, abonnements, marketplace, blocs et types de contenus, archives filtrables, multilingue, e-mails, sur mesure. Déroulé avec pré-production, livraisons progressives, Kanban, garantie de 1 semaine. Témoignage : Matthieu Moreau. Réalisations : Jaiio, Kaa Couture, Market Europe.
+- `/optimiser-site-wordpress/` : audit UX, conversion, panier moyen, vitesse, référencement, suivi Google Analytics. Formules "audit seul" et "audit et corrections". Section panier moyen sourcée (documentation WooCommerce, produits liés). Témoignage : Carole Lymer. Réalisations : Mes Courses en Vrac, Kaa Couture, Julie Kera Photography.
+- 8 Q/R ajoutées à `_data/faq.yml` (pages evolutions et optimisation), deux sections ajoutées à /faq/.
+- Liens depuis l'accueil (cartes "User eXperience" et "Fonctionnalités e-commerce").
+- `last_modified_at` au 2026-12-11 sur toutes les pages datées (pied de page modifié). `check_jsonld.rb` : OK (21 pages, 851 vérifications).
+
+Reste à compléter par Guillaume :
+- Valider les deux témoignages choisis (Matthieu Moreau, Carole Lymer).
+- Préciser ce qui a été optimisé sur le site de Julie Kera (le texte reprend seulement son témoignage : "Mon site a été optimisé").
+
+Points à vérifier :
+- Les livrables d'audit ("points relevés, classés par priorité") et l'étape "Restitution" décrivent-ils bien votre façon de faire ?
+- La réponse FAQ sur Jaiio cite le passage d'un e-commerce à une marketplace (fait déjà publié dans l'étude de cas).
+- La carte "User eXperience" de l'accueil liste encore le support client, le chat en direct et les Q/R produit, services non retenus le 2026-12-11. À retirer ?

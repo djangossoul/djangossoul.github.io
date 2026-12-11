@@ -128,7 +128,8 @@ https://developers.google.com/search/docs/appearance/structured-data/local-busin
       {%- endif %}
     }
     {%- if page.collection == "services" -%}
-    {%- assign type = site.data.project_types | where: "key", page.project_type | first %},
+    {%- assign type = site.data.project_types | where: "key", page.project_type | first -%}
+    {%- unless type -%}{%- assign type = site.data.offres | where: "key", page.project_type | first -%}{%- endunless %},
     {
       "@type": "Service",
       "@id": "{{ page.url | absolute_url }}#service",

@@ -1,0 +1,13 @@
+# Services hors des 5 types de projets (ajoutés le 2026-12-11, validés par Guillaume : voir CLAUDE.md,
+# "Services de l'ancienne boutique"). Pas de grille gestion / coût / délai : aucun niveau n'a été défini pour ces services.
+# link_label : texte des liens "À lire aussi" (les types de projets utilisent "Chef de projet" + label).
+- key: evolutions
+  label: "Évolution d'un site existant"
+  short: "Évolutions"
+  link_label: "Faire évoluer votre site WordPress"
+  url: /faire-evoluer-site-wordpress/
+- key: optimisation
+  label: "Optimisation d'un site"
+  short: "Optimisation"
+  link_label: "Optimiser votre site"
+  url: /optimiser-site-wordpress/

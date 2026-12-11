@@ -6,13 +6,17 @@ Page de service (collection _services). Le texte avant le premier H2 devient l'i
 chaque H2 du Markdown devient une section du thème (voir _includes/sections.html).
 {%- endcomment -%}
 {%- assign type = site.data.project_types | where: "key", page.project_type | first -%}
+{%- comment -%} Services hors des 5 types (_data/offres.yml) : pas de grille gestion / coût / délai. {%- endcomment -%}
+{%- unless type -%}{%- assign type = site.data.offres | where: "key", page.project_type | first -%}{%- endunless -%}
 {%- assign parts = content | split: '<h2' -%}
 {%- assign intro = parts | first -%}
 {%- assign rest = content | remove_first: intro -%}
 {%- capture info -%}
+{%- if type.gestion %}
 <div class="about-info__item"><p class="h6-like"><span class="about-info__label">Gestion</span>{{ type.gestion }}</p></div>
 <div class="about-info__item"><p class="h6-like"><span class="about-info__label">Coût</span>{{ type.cout }}</p></div>
 <div class="about-info__item"><p class="h6-like"><span class="about-info__label">Délai</span>{{ type.delai }}</p></div>
+{%- endif %}
 <div class="about-info__item"><p class="h6-like"><span class="about-info__label">Mise à jour</span><time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%d/%m/%Y" }}</time></p></div>
 {%- endcapture -%}
 {% include page-hero.html label=type.short title=page.h1 intro=intro info=info cta=true %}

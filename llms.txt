@@ -15,6 +15,9 @@ Guillaume Pelletier est chef de projet web indépendant depuis septembre 2016. I
 {% for t in site.data.project_types %}
 - [{{ t.label }}]({{ t.url | absolute_url }}): {% assign s = site.services | where: "project_type", t.key | first %}{{ s.description }}
 {%- endfor %}
+{%- for t in site.data.offres %}
+- [{{ t.link_label }}]({{ t.url | absolute_url }}): {% assign s = site.services | where: "project_type", t.key | first %}{{ s.description }}
+{%- endfor %}
 
 ## Méthode, budget et questions
 

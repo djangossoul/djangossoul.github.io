@@ -38,6 +38,14 @@ Cette page réunit des questions d'entrepreneurs avant de lancer un projet web, 
 
 {% include faq-list.html page="devis" %}
 
+## Faire évoluer un site existant {#evolutions}
+
+{% include faq-list.html page="evolutions" %}
+
+## Optimiser un site {#optimisation}
+
+{% include faq-list.html page="optimisation" %}
+
 ## Questions générales {#general}
 
 {% include faq-list.html page="general" %}

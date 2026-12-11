@@ -5,7 +5,7 @@ description: "Comment Guillaume Pelletier pilote un projet web : cadrage, choix 
 h1: "Ma méthode de pilotage de projet web"
 breadcrumb: "Méthode"
 project_type: tous
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-11
 permalink: /methode/
 cta: true
 related:

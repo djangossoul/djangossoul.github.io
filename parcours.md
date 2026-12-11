@@ -5,7 +5,7 @@ description: "Parcours de Guillaume Pelletier, chef de projet web depuis 2016 : 
 h1: "Guillaume Pelletier, chef de projet web"
 breadcrumb: "Parcours"
 project_type: tous
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-11
 permalink: /parcours/
 hero_info:
   - { label: "Poste recherché", value: "CDI de chef de projet web ou digital" }

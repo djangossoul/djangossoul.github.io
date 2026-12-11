@@ -6,7 +6,12 @@ Pages liées, présentées comme la liste "Social media" de l'accueil (grandes l
 {%- capture links -%}
   {%- for key in page.sisters -%}
     {%- assign sister = site.data.project_types | where: "key", key | first -%}
-    <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="{{ sister.url }}"><span class="h4">Chef de projet {{ sister.label | downcase }}</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
+    {%- assign sister_label = "Chef de projet " | append: sister.label | downcase | capitalize -%}
+    {%- unless sister -%}
+      {%- assign sister = site.data.offres | where: "key", key | first -%}
+      {%- assign sister_label = sister.link_label -%}
+    {%- endunless -%}
+    <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="{{ sister.url }}"><span class="h4">{{ sister_label }}</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>
   {%- endfor -%}
   {%- for link in page.related -%}
     <li class="socials-lines__item"><a class="socials-lines__link d-flex align-items-center justify-content-between" href="{{ link.url }}"><span class="h4">{{ link.label }}</span><span class="socials-lines__icon d-flex"><i class="ph ph-arrow-up-right"></i></span></a><div class="socials-lines__divider"></div></li>

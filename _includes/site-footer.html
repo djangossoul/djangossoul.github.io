@@ -48,6 +48,9 @@ Les CGV et les mentions légales ont leurs propres pages, /cgv/ et /mentions-leg
                             <p class="contact-data__title tagline-chapter">Projets</p>
                             <p class="contact-data__text small type-basic-160lh">
                               {%- for t in site.data.project_types %}
+                              <a class="link-small-160lh" href="{{ t.url }}">{{ t.label }}</a><br>
+                              {%- endfor %}
+                              {%- for t in site.data.offres %}
                               <a class="link-small-160lh" href="{{ t.url }}">{{ t.label }}</a>{% unless forloop.last %}<br>{% endunless %}
                               {%- endfor %}
                             </p>
