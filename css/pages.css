@@ -526,3 +526,8 @@ body:has(.calendly-overlay) .header { display: none !important; }
   .portfolio-item-4 { background-image: url(../img/portfolio/abonnement-landscape_u4rnsq_c_scale,w_1168.avif); }
   .portfolio-item-5 { background-image: url(../img/portfolio/devis-landscape_fbgv0d_c_scale,w_997.avif); }
 }
+
+/* ---------- Fenêtre Calendly : plus haute pour éviter la barre de défilement (demande de Guillaume, 2026-12-11) ----------
+   widget.css de Calendly fixe .calendly-popup à 700px de haut au plus. Le calendrier et le fuseau horaire demandent un peu plus :
+   la fenêtre prend la hauteur de l'écran moins 32px, jusqu'à 960px. !important : widget.css est chargé après ce fichier (au premier clic). */
+html body .calendly-overlay .calendly-popup { height: calc(100% - 32px) !important; max-height: 960px !important; } /* "html body" : plus précis que widget.css, qui pose aussi !important */

@@ -30,7 +30,14 @@ Calendly.initPopupWidget et les deux fichiers widget.css / widget.js sont ceux q
     if (!a || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     loadCalendly().then(function () {
-      window.Calendly.initPopupWidget({ url: a.href });
+      // hide_event_type_details=1 (2026-12-11, demande de Guillaume) : sans l'en-tête de l'événement, le calendrier tient
+      // dans la fenêtre sans barre de défilement. La durée (45 minutes) reste affichée près des boutons du site.
+      // Source : https://calendly.com/help/how-to-customize-your-embed et
+      // https://assets-help-site.calendly.com/help/article/how-to-hide-details-when-you-add-an-event-type-to-your-website/
+      // (masque photo, nom, durée, lieu et description ; fonctionne en intégré et en pop-up). Le bandeau cookies
+      // de Calendly reste affiché (hide_gdpr_banner non utilisé : il retirerait le recueil du consentement).
+      var url = a.href + (a.href.indexOf("?") === -1 ? "?" : "&") + "hide_event_type_details=1";
+      window.Calendly.initPopupWidget({ url: url });
     }, function () {
       window.open(a.href, "_blank", "noopener");
     });

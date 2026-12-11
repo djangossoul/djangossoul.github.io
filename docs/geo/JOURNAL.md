@@ -1435,3 +1435,14 @@ Fait : à la demande de Guillaume, la ligne "Par courrier" de la section "Nous c
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : aucun.
+
+## 2026-12-11 : fenêtre Calendly sans barre de défilement (branche p7)
+
+Fait :
+- Option Calendly `hide_event_type_details=1` ajoutée à l'ouverture de la fenêtre (`_includes/calendly.html`) : l'en-tête de l'événement (photo, nom, durée, lieu, description) est masqué. Source : https://calendly.com/help/how-to-customize-your-embed. La durée de 45 minutes reste affichée près des boutons du site.
+- Fenêtre plus haute (`css/pages.css`) : hauteur de l'écran moins 32 px, jusqu'à 960 px, au lieu de 700 px. Vérifié à 1333 x 800 : plus de barre de défilement.
+- Le bandeau cookies de Calendly reste affiché (`hide_gdpr_banner` non utilisé : il retirerait le recueil du consentement des visiteurs européens).
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : sur un écran de moins de 750 px de haut, une barre peut encore apparaître.
