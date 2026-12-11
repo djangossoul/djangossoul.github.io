@@ -73,7 +73,7 @@ table{border-collapse:collapse;border-spacing:0}
 @media (min-width:1200px){.justify-content-xl-start{-webkit-box-pack:start!important;-moz-box-pack:start!important;-ms-flex-pack:start!important;justify-content:flex-start!important}
 .align-items-xl-stretch{-webkit-box-align:stretch!important;-moz-box-align:stretch!important;-ms-flex-align:stretch!important;align-items:stretch!important}
 }
-@font-face{font-family:"Phosphor-Fill";src:url(../fonts/Phosphor/subset/Phosphor-Fill.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Phosphor-Fill";src:url(../fonts/Phosphor/subset/Phosphor-Fill.woff?v=20261211b) format("woff");font-weight:400;font-style:normal;font-display:swap}
 .ph-fill{font-family:"Phosphor-Fill"!important;speak:never;font-style:normal;font-weight:400;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .ph-fill.ph-android-logo:before{content:"\e919"}
 .ph-fill.ph-arrow-fat-line-down:before{content:"\e949"}
@@ -122,7 +122,7 @@ table{border-collapse:collapse;border-spacing:0}
 .ph-fill.ph-pencil-simple-line:before{content:"\ec59"}
 .ph-fill.ph-shopping-bag-open:before{content:"\ecdd"}
 .ph-fill.ph-star:before{content:"\ed29"}
-@font-face{font-family:"Phosphor-Light";src:url(../fonts/Phosphor/subset/Phosphor-Light.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Phosphor-Light";src:url(../fonts/Phosphor/subset/Phosphor-Light.woff?v=20261211b) format("woff");font-weight:400;font-style:normal;font-display:swap}
 .ph-light{font-family:"Phosphor-Light"!important;speak:never;font-style:normal;font-weight:400;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .ph-light.ph-android-logo:before{content:"\e919"}
 .ph-light.ph-arrow-fat-line-down:before{content:"\e949"}
@@ -171,7 +171,7 @@ table{border-collapse:collapse;border-spacing:0}
 .ph-light.ph-pencil-line:before{content:"\ec57"}
 .ph-light.ph-pencil-simple-line:before{content:"\ec59"}
 .ph-light.ph-shopping-bag-open:before{content:"\ecdd"}
-@font-face{font-family:"Phosphor";src:url(../fonts/Phosphor/subset/Phosphor.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Phosphor";src:url(../fonts/Phosphor/subset/Phosphor.woff?v=20261211b) format("woff");font-weight:400;font-style:normal;font-display:swap}
 .ph{font-family:"Phosphor"!important;speak:never;font-style:normal;font-weight:400;font-variant:normal;text-transform:none;line-height:1;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 .ph.ph-android-logo:before{content:"\e919"}
 .ph.ph-arrow-down-right:before{content:"\e93c"}

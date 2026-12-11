@@ -5,7 +5,7 @@ description: "Études de cas de projets web pilotés par Guillaume Pelletier : e
 h1: "Réalisations"
 breadcrumb: "Réalisations"
 project_type: tous
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-11
 permalink: /realisations/
 related:
   - { label: "Ma méthode de pilotage", url: "/methode/" }

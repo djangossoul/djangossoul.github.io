@@ -6,7 +6,7 @@ breadcrumb: "Site de réservation"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: reservation
 sisters: [abonnement, ecommerce]
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 temoignage: "Aurore Guillot"
 permalink: /chef-de-projet-site-reservation/
 ---
@@ -38,6 +38,8 @@ Votre interlocuteur est Guillaume Pelletier, chef de projet web à Reims, du cad
 
 {% include project-grid.html only="reservation" %}
 
+<div class="factor-box" markdown="1">
+
 Les facteurs qui font varier le budget et le délai d'un site de réservation :
 
 - le type de ressources à réserver (places, salles, intervenants, équipements) ;
@@ -46,6 +48,8 @@ Les facteurs qui font varier le budget et le délai d'un site de réservation :
 - les règles d'annulation et de remboursement ;
 - le lien avec un abonnement ou un espace membre.
 {: .factor-list}
+
+</div>
 
 Je ne publie pas de tarif pour un site de réservation. Le budget et le délai exacts figurent dans le devis, après l'analyse de vos besoins. Voir aussi [budget et délais](/budget-et-delais/).
 
@@ -96,8 +100,8 @@ WooCommerce Bookings : https://woocommerce.com/products/woocommerce-bookings/ ("
 ## Réalisations liées {#realisations}
 
 {% include cas-link.html %}
-- Full Prana Yoga : site d'un studio de yoga, avec blog, packs de cours et réservation des cours en ligne avec agenda (The Events Calendar et Event Tickets Plus).
-- [FAB16](https://fab16.fabevent.org/fr/){:target="_blank" rel="noopener"} et Summit Fab City Montréal : billetterie des événements avec Weezevent.
+- <span class="link-lines__name">Full Prana Yoga</span><br>site d'un studio de yoga, avec blog, packs de cours et réservation des cours en ligne avec agenda (The Events Calendar et Event Tickets Plus).
+- [FAB16](https://fab16.fabevent.org/fr/){:target="_blank" rel="noopener"}<span class="link-lines__more"> et Summit Fab City Montréal</span><br>billetterie des événements avec Weezevent.
 {: .link-lines}
 {% comment %}Liens vérifiés le 2026-12-02 : https://fab16.fabevent.org/fr/ (HTTP 200, adresse donnée par Guillaume). Sans lien : fullpranayoga.com et summitfabcity-montreal.quebec n'ont plus d'enregistrement DNS ; fab16.org renvoie une erreur Cloudflare 523.{% endcomment %}
 {% comment %}Doublon échofab retiré (2026-12-02) : l'étude de cas en tête de liste le couvre.{% endcomment %}

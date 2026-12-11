@@ -41,11 +41,7 @@ Paramètre : include.html = contenu HTML de la page (sans le texte placé avant 
               {%- if sid == "pilotage" and page.collection == "services" %}
               {%- comment -%} Témoignage et bouton au milieu des pages de service (audit CONV-02, CONV-04, 2026-12-02). Témoignage choisi par Guillaume pour chaque type (page.temoignage = nom dans _data/testimonials.yml). {%- endcomment -%}
               {%- if page.temoignage %}
-              {%- assign t = site.data.testimonials | where: "name", page.temoignage | first %}
-              <figure class="service-temoignage">
-                <blockquote><p>{{ t.text }}</p></blockquote>
-                <figcaption>{{ t.name }}, {{ t.role | downcase }} {{ t.organization }}{% if page.temoignage_contexte %}<br><small>{{ page.temoignage_contexte }}</small>{% endif %}</figcaption>
-              </figure>
+              {% include testimonial-card.html name=page.temoignage context=page.temoignage_contexte %}
               {%- endif %}
               {% include cta-button.html class="service-cta" %}
               {%- endif %}

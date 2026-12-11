@@ -5,7 +5,7 @@ description: "Questions fréquentes des entrepreneurs sur la création d'un site
 h1: "Questions fréquentes"
 breadcrumb: "FAQ"
 project_type: tous
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-11
 permalink: /faq/
 cta: true
 related:

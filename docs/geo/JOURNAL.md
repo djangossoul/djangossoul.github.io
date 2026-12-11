@@ -1381,3 +1381,19 @@ Fait :
 Reste à compléter par Guillaume : rien. Pistes non retenues pour l'accueil : recommandations LinkedIn de Gabriel Duschinsky (2016, financement R&D) et d'anciens responsables (Lila Abid, Nicolas Sainthérant), possibles sur /parcours/.
 
 Points à vérifier : aucun.
+## 2026-12-11 : corrections de mise en page relevées par Guillaume (branche p7)
+
+Fait :
+- Icônes : le sous-ensemble des polices Phosphor (`_scripts/subset_phosphor.rb`, 2026-12-03) ne gardait que les points de code du style normal. Les icônes pleines et fines (étoiles des témoignages) étaient vides, et la croix de fermeture des fenêtres de projets, posée par le CSS (`content:"\eddb"`), manquait. Le script garde maintenant les points de code des trois styles et relève les icônes posées par le CSS du thème. Adresse des polices versionnée (`?v=20261211b`) : le cache navigateur d'un an ne garde pas l'ancienne police.
+- Pages de service : le témoignage reprend la carte de l'accueil (photo, nom, fonction avec lien vers l'organisation, lien vers la source, étoiles), via `_includes/testimonial-card.html`. `_data/testimonials.yml` reçoit `photo`, et `url` / `source_url` corrigés pour Marion Louis et Judith Fauconnier.
+- Pages de service : l'encadré des facteurs de budget et de délai englobe sa phrase d'introduction (`.factor-box`).
+- Cartes d'outils (WooCommerce, Shopify...) : grille `auto-fit`, toute la largeur avec 2 ou 3 cartes. Audit des 17 pages internes à 1600 px : aucune autre grille avec colonne vide.
+- Accueil, section À propos : espace sous le bouton "Discutons en visio !" réduit (marge du thème de 30rem ramenée à 10rem).
+- Réalisations liées (pages de service) : même rendu que les liens sociaux de l'accueil (ligne cliquable, nom en grand, flèche à droite, description à la ligne).
+- FAQ : ouverture et fermeture en glissé (script dans `_includes/faq-list.html`, désactivé si le visiteur demande moins d'animations).
+- Page Réalisations : flèches et noms plus soulignés (règle générale des liens plus prioritaire). Icône du lien "Parcours détaillé et CV" sortie du soulignement.
+- Build et `_scripts/check_jsonld.rb` sans erreur ; vérifié dans l'aperçu local.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : après mise en ligne, affichage des étoiles et de la croix de fermeture sur le site public.

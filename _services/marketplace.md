@@ -6,7 +6,7 @@ breadcrumb: "Marketplace"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: marketplace
 sisters: [ecommerce, abonnement]
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 temoignage: "Judith Fauconnier"
 permalink: /chef-de-projet-marketplace/
 ---
@@ -37,6 +37,8 @@ Votre interlocuteur est Guillaume Pelletier, chef de projet web à Reims, du cad
 
 {% include project-grid.html only="marketplace" %}
 
+<div class="factor-box" markdown="1">
+
 Les facteurs qui font varier le budget et le délai d'une marketplace :
 
 - le nombre de vendeurs et la façon dont ils publient leurs produits ;
@@ -45,6 +47,8 @@ Les facteurs qui font varier le budget et le délai d'une marketplace :
 - la modération des vendeurs et des contenus ;
 - une éventuelle application mobile.
 {: .factor-list}
+
+</div>
 
 Je ne publie pas de tarif pour une marketplace. Le budget et le délai exacts figurent dans le devis, après l'analyse de vos besoins. Voir aussi [budget et délais](/budget-et-delais/).
 
@@ -83,8 +87,8 @@ WC Vendors : https://wordpress.org/plugins/wc-vendors/ ("Key WooCommerce Multi-v
 ## Réalisations liées {#realisations}
 
 {% include cas-link.html %}
-- [Jaiio](https://jaiio.fr/){:target="_blank" rel="noopener"} : passage d'un site e-commerce de mode de seconde main à une marketplace, avec cahier des charges, interface vendeur (ventes et commissions) et import groupé des produits.
-- [FrenchR](https://frenchr.com/){:target="_blank" rel="noopener"} : marketplace de produits fabriqués en France ; diagnostic et correction de l'intégration des paiements Stripe avant la mise en production.
+- [Jaiio](https://jaiio.fr/){:target="_blank" rel="noopener"}<br>passage d'un site e-commerce de mode de seconde main à une marketplace, avec cahier des charges, interface vendeur (ventes et commissions) et import groupé des produits.
+- [FrenchR](https://frenchr.com/){:target="_blank" rel="noopener"}<br>marketplace de produits fabriqués en France ; diagnostic et correction de l'intégration des paiements Stripe avant la mise en production.
 {: .link-lines}
 
 ## Questions fréquentes {#faq}

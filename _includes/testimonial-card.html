@@ -1,0 +1,36 @@
+{%- comment -%}
+Carte de témoignage des pages internes, sur le modèle des cartes de l'accueil (demande de Guillaume, 2026-12-11) :
+photo ou initiales, nom, fonction avec lien vers le site de l'organisation, lien vers la source de l'avis, étoiles, texte.
+Paramètres : include.name = nom dans _data/testimonials.yml ; include.context = phrase de contexte facultative.
+{%- endcomment -%}
+{%- assign t = site.data.testimonials | where: "name", include.name | first -%}
+{%- if t -%}
+{%- assign label = t.source | split: " du " | first -%}
+{%- capture source_label -%}{{ label | slice: 0 | downcase }}{{ label | slice: 1, 200 }}{%- endcapture -%}
+<figure class="tcard">
+  <div class="tcard__author">
+    <div class="tcard__avatar">
+      {%- if t.photo %}
+      <img width="240" height="240" loading="lazy" src="/img/testimonials/{{ t.photo }}" alt="Photo de profil de {{ t.name }}">
+      {%- else %}
+      <span aria-hidden="true">{{ t.name | slice: 0 }}</span>
+      {%- endif %}
+    </div>
+    <figcaption class="tcard__info">
+      <p class="tcard__name">{{ t.name }}</p>
+      <p class="tcard__position">
+        {%- if t.role != "" %}{{ t.role }} {% endif -%}
+        {%- if t.url %}<a class="link-small-underline" href="{{ t.url }}" target="_blank" rel="noopener">{{ t.organization }}</a>{% else %}{{ t.organization }}{% endif -%}
+        {%- if t.source_url %}, <a class="link-small-underline" href="{{ t.source_url }}" target="_blank" rel="noopener">{{ source_label }}</a>{% endif -%}
+      </p>
+      {%- if t.rating and t.rating > 0 %}
+      <p class="tcard__rating" aria-label="Note : {{ t.rating }} sur 5">{% for i in (1..t.rating) %}<i class="ph-fill ph-star" aria-hidden="true"></i>{% endfor %}</p>
+      {%- endif %}
+    </figcaption>
+  </div>
+  <blockquote class="tcard__text"><p>{{ t.text }}</p></blockquote>
+  {%- if include.context %}
+  <p class="tcard__context">{{ include.context }}</p>
+  {%- endif %}
+</figure>
+{%- endif -%}

@@ -28,11 +28,24 @@ abort "Aucune page dans _site : lancer jekyll build d'abord." if pages.empty?
 sources = pages + Dir.glob(File.join(ROOT, "js/app*.js"))
 names = sources.flat_map { |f| File.read(f, encoding: "utf-8").scan(/\bph-([a-z][a-z0-9-]*)/).flatten }.uniq - %w[fill light bold thin duotone]
 css = File.read(File.join(ROOT, "css/plugins-min.css"), encoding: "utf-8")
-codepoints = names.map do |n|
-  m = css.match(/\.ph\.ph-#{Regexp.escape(n)}:before\{content:"\\([0-9a-f]+)"\}/)
-  abort "Icône inconnue dans plugins-min.css : ph-#{n}" unless m
-  m[1].to_i(16)
-end
+# Chaque style a ses propres points de code (2026-12-11) : .ph.ph-star = ed28, .ph-fill.ph-star = ed29,
+# .ph-light.ph-star = ed2b. Le premier sous-ensemble ne gardait que ceux de .ph : les icônes pleines (étoiles
+# des témoignages) et fines étaient vides. Chaque police garde les points de code de toutes les classes.
+PREFIXES = { "Phosphor" => "ph", "Phosphor-Fill" => "ph-fill", "Phosphor-Light" => "ph-light" }.freeze
+codepoints = names.flat_map do |n|
+  found = PREFIXES.values.filter_map do |pre|
+    m = css.match(/\.#{pre}\.ph-#{Regexp.escape(n)}:before\{content:"\\([0-9a-f]+)"\}/)
+    m && m[1].to_i(16)
+  end
+  abort "Icône inconnue dans plugins-min.css : ph-#{n}" if found.empty?
+  found
+end.uniq
+# Icônes posées par le CSS du thème, sans classe ph-* (2026-12-11) : par exemple la croix de fermeture
+# des fenêtres de projets (.mfp-close::before, content:"\eddb"). Elles manquaient au premier sous-ensemble.
+theme_css = %w[css/home-theme.css css/internal-theme.css].map { |f| File.read(File.join(ROOT, f), encoding: "utf-8") }.join
+css_icons = theme_css.scan(/\{[^{}]*font-family:\s*"?Phosphor[^{}]*\}/).flat_map { |rule| rule.scan(/content:\s*"\\([0-9a-f]{4,5})"/i).flatten }
+codepoints = (codepoints + css_icons.map { |h| h.to_i(16) }).uniq
+puts "Icônes posées par le CSS : #{css_icons.uniq.join(' ')}"
 
 def u16(s, o) = s.byteslice(o, 2).unpack1("n")
 def i16(s, o) = s.byteslice(o, 2).unpack1("s>")

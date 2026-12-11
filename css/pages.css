@@ -135,21 +135,41 @@
 }
 
 /* Lignes de liens (réalisations) : comme la liste "Social media" de l'accueil, avec trait de séparation. */
-.page-v2 .link-lines { border-top: 1px solid var(--stroke-elements); }
-.page-v2 .page-section__body ul.link-lines > li { padding: 2.4rem 0; border-bottom: 1px solid var(--stroke-elements); }
-.page-v2 .page-section__body ul.link-lines > li::before { display: none; }
-.page-v2 .page-section__body ul.link-lines > li > a:first-child {
-  display: inline-block;
-  font: normal 400 2.6rem var(--_font-accent);
-  margin-bottom: .6rem;
+/* Mise à jour du 2026-12-11 (demande de Guillaume) : même rendu que les liens sociaux de l'accueil (.socials-lines) :
+   ligne entière cliquable, nom en grand sans soulignement, grande flèche à droite (↗ externe, → interne), trait dessous.
+   La description passe à la ligne (<br> dans le Markdown). Les éléments sans lien (site hors ligne) n'ont pas de flèche. */
+.page-v2 .link-lines { border-top: 0; }
+.page-v2 .page-section__body ul.link-lines > li {
+  position: relative; padding: 3.6rem 6rem 3.6rem 0; border-bottom: 1px solid var(--t-muted, var(--stroke-elements));
+  font-size: 1.8rem; line-height: 1.5; color: var(--t-medium);
 }
+.page-v2 .page-section__body ul.link-lines > li::before { display: none; }
+.page-v2 .page-section__body ul.link-lines > li > a:first-child,
+.page-v2 .page-section__body ul.link-lines > li > .link-lines__name {
+  display: inline-block; margin-bottom: .8rem;
+  font: normal 400 2.8rem/1.2 var(--_font-default); color: var(--t-bright); text-decoration: none;
+}
+.page-v2 .page-section__body ul.link-lines > li > .link-lines__more { font-size: 2rem; color: var(--t-bright); }
+.page-v2 .page-section__body ul.link-lines > li > a:first-child::after { content: none !important; }
+.page-v2 .page-section__body ul.link-lines > li > a:first-child::before { content: ""; position: absolute; inset: 0; z-index: 1; }
+.page-v2 .page-section__body ul.link-lines > li:has(> a:first-child)::after {
+  content: "\e95c"; font-family: "Phosphor"; font-size: 3.2rem; line-height: 1; color: var(--t-bright);
+  position: absolute; right: 0; top: 50%; transform: translateY(-50%); transition: transform .3s ease-in-out;
+}
+.page-v2 .page-section__body ul.link-lines > li:has(> a[href^="http"]:first-child)::after { content: "\e97f"; }
+.no-touch .page-v2 .page-section__body ul.link-lines > li:has(> a:first-child):hover::after { transform: translateY(-50%) translateX(.6rem); }
+.no-touch .page-v2 .page-section__body ul.link-lines > li:has(> a:first-child):hover > a:first-child { text-decoration: underline; text-underline-offset: .2em; }
 @media only screen and (min-width: 1400px) {
-  .page-v2 .page-section__body ul.link-lines > li > a:first-child { font-size: 3rem; }
+  .page-v2 .page-section__body ul.link-lines > li > a:first-child,
+  .page-v2 .page-section__body ul.link-lines > li > .link-lines__name { font-size: 3.6rem; }
+  .page-v2 .page-section__body ul.link-lines > li:has(> a:first-child)::after { font-size: 4rem; }
 }
 
 /* Pages liées */
 .page-v2 .related-lines { margin: 0; padding: 0; list-style: none; }
 .page-v2 .related-lines .socials-lines__link { padding: 3rem .4rem; text-decoration: none; }
+/* La règle générale ".page-v2 .page-section__body a:not(.btn)" soulignait le nom, la ligne et la flèche (2026-12-11). */
+.page-v2 .page-section__body .related-lines a.socials-lines__link { text-decoration: none; }
 .page-v2 .related-lines .socials-lines__link .h4 { font-size: 2.4rem; }
 @media only screen and (min-width: 1400px) { .page-v2 .related-lines .socials-lines__link .h4 { font-size: 3rem; } }
 /* Survol : le thème inverse le fond et la couleur des balises h4 seulement ; les liens des pages internes utilisent span.h4
@@ -177,8 +197,9 @@
 
 /* ---------- Cartes (choix techniques) ---------- */
 .page-v2 .tool-cards { display: grid; gap: 2rem; grid-template-columns: 1fr; margin: 0 0 3rem; }
-@media only screen and (min-width: 992px) { .page-v2 .tool-cards { grid-template-columns: repeat(2, 1fr); } }
-@media only screen and (min-width: 1400px) { .page-v2 .tool-cards { grid-template-columns: repeat(3, 1fr); } }
+/* Colonnes réparties sur toute la largeur quel que soit le nombre de cartes (2 ou 3) : auto-fit au lieu de 3 colonnes fixes
+   qui laissaient un vide à droite avec 2 cartes (demande de Guillaume, 2026-12-11). */
+@media only screen and (min-width: 768px) { .page-v2 .tool-cards { grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr)); } }
 .page-v2 .tool-card {
   border: 1px solid var(--stroke-elements);
   border-radius: var(--_radius-l, 2.4rem);
@@ -211,6 +232,7 @@
 @media only screen and (min-width: 1400px) { .page-v2 .faq-item .faq-item__q { font-size: 2.6rem; } }
 .faq-item__icon { font-size: 2.8rem; color: var(--t-bright); transition: transform var(--_animspeed-medium) var(--_animbezier); flex-shrink: 0; }
 .faq-item[open] .faq-item__icon { transform: rotate(45deg); }
+.faq-item[open].is-closing .faq-item__icon { transform: none; } /* la croix revient au + dès le début de la fermeture animée */
 .page-v2 .faq-item__a { padding: 0 .4rem 2.6rem; margin: 0; max-width: 80rem; }
 
 /* ---------- Grille qualitative gestion / coût / délai ---------- */
@@ -280,7 +302,7 @@ main:not(.page-v2) .block__descr > h2 { font-size: 4.4rem; line-height: 1.05; }
 /* ---------- Accueil : lien "Parcours détaillé et CV" visible comme un lien ---------- */
 .parcours-link { margin: 2.4rem 0 4rem; }
 .parcours-link a.link-small-underline { font-size: 1.8rem; color: var(--t-bright); text-decoration: underline; text-underline-offset: .25em; }
-.parcours-link a i { vertical-align: middle; }
+.parcours-link a i { vertical-align: middle; display: inline-block; } /* inline-block : l'icône n'est pas soulignée avec le texte (2026-12-11) */
 
 /* ---------- Accueil : témoignages à hauteur variable (le texte long de Trade Medical dépassait de la carte) ---------- */
 .testimonials-card { height: auto; }
@@ -308,15 +330,51 @@ a[href^="http"]:not([href^="https://dontbe.cool"]):not(.btn):not(.socials-lines_
 .page-v2 .about-info--grid .h6-like { font-size: 2rem; line-height: 1.4; }
 .page-v2 .about-info--grid small { display: block; font-size: 1.4rem; line-height: 1.5; color: var(--t-medium); margin-top: .4rem; }
 
-/* ---------- Pages de service : facteurs de budget et de délai en bloc distinct, sur deux colonnes ---------- */
+/* ---------- Pages de service : facteurs de budget et de délai en bloc distinct, sur deux colonnes ----------
+   Le cadre (.factor-box) englobe la phrase d'introduction et la liste (demande de Guillaume, 2026-12-11). */
+.page-v2 .page-section__body .factor-box {
+  margin: 1rem 0 3rem; padding: 2.4rem;
+  border: 1px solid var(--stroke-elements); border-radius: var(--_radius-s, 1.6rem);
+}
+.page-v2 .page-section__body .factor-box > p:first-child { margin-top: 0; margin-bottom: 1.6rem; }
 .page-v2 .page-section__body ul.factor-list {
   display: grid; grid-template-columns: 1fr; gap: .4rem 3rem;
-  margin: 1rem 0 3rem; padding: 2rem 2.4rem;
-  border: 1px solid var(--stroke-elements); border-radius: var(--_radius-s, 1.6rem);
+  margin: 0; padding: 0;
 }
 @media only screen and (min-width: 768px) { .page-v2 .page-section__body ul.factor-list { grid-template-columns: 1fr 1fr; } }
 .page-v2 .page-section__body ul.factor-list > li { padding: .3rem 0 .3rem 2.2rem; font-size: 1.7rem; line-height: 1.5; }
 .page-v2 .page-section__body ul.factor-list > li::before { top: 1.3rem; width: .6rem; height: .6rem; }
+
+/* ---------- Accueil, section À propos : moins d'espace sous le bouton "Discutons en visio !" (demande de Guillaume, 2026-12-11).
+   Le thème réserve 14 à 30rem au-dessus du bandeau défilant ; le bouton et sa note ajoutent déjà leur hauteur. ---------- */
+#about .content__block.pre-offcanvas-grid-block { margin-bottom: 8rem; }
+@media only screen and (min-width: 1200px) { #about .content__block.pre-offcanvas-grid-block { margin-bottom: 10rem; } }
+
+/* ---------- Pages internes : carte de témoignage sur le modèle de l'accueil (_includes/testimonial-card.html, 2026-12-11) ---------- */
+.tcard {
+  margin: 4rem 0; padding: 3rem;
+  background-color: var(--base); border: 1px solid var(--stroke-elements); border-radius: var(--_radius);
+}
+.tcard__author { display: flex; align-items: center; }
+.tcard__avatar {
+  flex: 0 0 auto; width: 60px; height: 60px; margin-right: 2rem; overflow: hidden;
+  border-radius: var(--_radius); background-color: var(--base-tint, rgba(127,127,127,.12));
+  display: flex; align-items: center; justify-content: center; font-size: 2.4rem; color: var(--t-bright);
+}
+.tcard__avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tcard__info { margin: 0; }
+.tcard__name { margin: 0; font-size: 2.4rem; line-height: 1.2; color: var(--t-bright); }
+.tcard__position { margin: .6rem 0 0; font-size: 1.5rem; line-height: 1.4; color: var(--t-medium); }
+.tcard__rating { display: flex; gap: .8rem; margin: 1.2rem 0 0; font-size: 1.6rem; color: var(--t-bright); }
+.tcard__text { margin: 2.8rem 0 0; }
+.tcard__text p { margin: 0; font-size: 1.8rem; line-height: 1.6; color: var(--t-bright); }
+.tcard__context { margin: 1.6rem 0 0; font-size: 1.4rem; line-height: 1.5; color: var(--t-medium); }
+@media only screen and (min-width: 1200px) {
+  .tcard { padding: 4rem; }
+  .tcard__avatar { width: 96px; height: 96px; margin-right: 3rem; }
+  .tcard__name { font-size: 3rem; }
+  .tcard__text p { font-size: 2rem; }
+}
 
 /* ---------- Accessibilité : focus clavier visible (audit A11Y-01, 2026-12-02) ----------
    Le thème retire le contour (a{outline:0}, button:focus{outline:none!important}).

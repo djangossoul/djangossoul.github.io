@@ -6,7 +6,7 @@ breadcrumb: "Générateur de devis"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: devis
 sisters: [ecommerce, reservation]
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 temoignage: "Romain Plagnard"
 permalink: /chef-de-projet-generateur-de-devis/
 ---
@@ -36,6 +36,8 @@ Votre interlocuteur est Guillaume Pelletier, chef de projet web à Reims, du cad
 
 {% include project-grid.html only="devis" %}
 
+<div class="factor-box" markdown="1">
+
 Les facteurs qui font varier le budget et le délai d'un générateur de devis :
 
 - le nombre de variables saisies par le client ;
@@ -45,6 +47,8 @@ Les facteurs qui font varier le budget et le délai d'un générateur de devis :
 - la connexion à un CRM ;
 - l'acceptation et le paiement du devis en ligne.
 {: .factor-list}
+
+</div>
 
 Je ne publie pas de tarif pour un générateur de devis. Le budget et le délai exacts figurent dans le devis, après l'analyse de vos besoins. Voir aussi [budget et délais](/budget-et-delais/).
 
@@ -93,9 +97,9 @@ Formulaire avec champs de calcul : approche générique, aucune extension nommé
 ## Réalisations liées {#realisations}
 
 {% include cas-link.html %}
-- [Menuiserie Fenêtre](https://menuiserie-fenetre.fr/){:target="_blank" rel="noopener"} : parcours de devis en ligne construit à partir du fichier de chiffrage de l'artisan (métrage, acompte et solde), documentation utilisateur et suivi des conversions.
-- Ecologis Énergies : simulateur personnalisé d'aides publiques à la rénovation énergétique, sous la forme d'un formulaire à plusieurs étapes.
-- [Kaa Couture](/realisations/kaa-couture/) : configurateur visuel en 2D d'une robe sur mesure (2020), mis en place avec une extension.
+- [Menuiserie Fenêtre](https://menuiserie-fenetre.fr/){:target="_blank" rel="noopener"}<br>parcours de devis en ligne construit à partir du fichier de chiffrage de l'artisan (métrage, acompte et solde), documentation utilisateur et suivi des conversions.
+- <span class="link-lines__name">Ecologis Énergies</span><br>simulateur personnalisé d'aides publiques à la rénovation énergétique, sous la forme d'un formulaire à plusieurs étapes.
+- [Kaa Couture](/realisations/kaa-couture/)<br>configurateur visuel en 2D d'une robe sur mesure (2020), mis en place avec une extension.
 {: .link-lines}
 
 ## Questions fréquentes {#faq}

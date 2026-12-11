@@ -6,7 +6,7 @@ breadcrumb: "Site sur abonnement"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: abonnement
 sisters: [reservation, marketplace]
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 permalink: /chef-de-projet-site-abonnement/
 ---
 {: .page-lead}
@@ -36,6 +36,8 @@ Votre interlocuteur est Guillaume Pelletier, chef de projet web à Reims, du cad
 
 {% include project-grid.html only="abonnement" %}
 
+<div class="factor-box" markdown="1">
+
 Les facteurs qui font varier le budget et le délai d'un site sur abonnement :
 
 - le nombre de niveaux d'abonnement et leurs règles d'accès ;
@@ -44,6 +46,8 @@ Les facteurs qui font varier le budget et le délai d'un site sur abonnement :
 - la reprise des membres d'une plateforme existante ;
 - une application mobile en complément du site.
 {: .factor-list}
+
+</div>
 
 Je ne publie pas de tarif pour un site sur abonnement. Le budget et le délai exacts figurent dans le devis, après l'analyse de vos besoins. Voir aussi [budget et délais](/budget-et-delais/).
 
@@ -83,7 +87,7 @@ WooCommerce Subscriptions : https://woocommerce.com/products/woocommerce-subscri
 ## Réalisations liées {#realisations}
 
 {% include cas-link.html %}
-- [échofab](https://www.echofab.quebec/){:target="_blank" rel="noopener"}, fab lab au Québec : site sur abonnement avec Paid Memberships Pro et réservation des équipements (2024-2025). Cette version n'est plus en ligne.
+- [échofab](https://www.echofab.quebec/){:target="_blank" rel="noopener"}<span class="link-lines__more">, fab lab au Québec</span><br>site sur abonnement avec Paid Memberships Pro et réservation des équipements (2024-2025). Cette version n'est plus en ligne.
 {: .link-lines}
 {% comment %}Doublon MyYogaConnect retiré (2026-12-02) : l'étude de cas en tête de liste le couvre ; le site n'est plus en ligne. échofab : https://www.echofab.quebec/ vérifié (HTTP 200) le 2026-12-02.{% endcomment %}
 

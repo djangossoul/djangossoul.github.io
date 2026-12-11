@@ -6,7 +6,7 @@ breadcrumb: "Site e-commerce"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: ecommerce
 sisters: [marketplace, devis]
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-11
 temoignage: "Karolle-Anne Taillé"
 temoignage_contexte: "Témoignage donné juste après l'audit UX de la boutique, avant la mise en place du configurateur visuel."
 permalink: /chef-de-projet-site-ecommerce/
@@ -38,6 +38,8 @@ Votre interlocuteur est Guillaume Pelletier, chef de projet web à Reims, du cad
 
 {% include project-grid.html only="ecommerce" %}
 
+<div class="factor-box" markdown="1">
+
 Les facteurs qui font varier le budget et le délai d'un site e-commerce :
 
 - le nombre de produits et de variantes (tailles, couleurs, matières) ;
@@ -47,6 +49,8 @@ Les facteurs qui font varier le budget et le délai d'un site e-commerce :
 - la synchronisation avec un catalogue fournisseur ou un autre outil ;
 - les produits sur mesure ou configurables par le client.
 {: .factor-list}
+
+</div>
 
 Je ne publie pas de tarif pour un site e-commerce. Le budget et le délai exacts figurent dans le devis, après l'analyse de vos besoins. Voir aussi [budget et délais](/budget-et-delais/).
 
@@ -86,9 +90,9 @@ Shopify : https://www.shopify.com/pricing ("Unlimited web hosting" ; offres "Pay
 ## Réalisations liées {#realisations}
 
 {% include cas-link.html %}
-- [Menuiserie Fenêtre](https://menuiserie-fenetre.fr/){:target="_blank" rel="noopener"} : site e-commerce d'un artisan menuisier, avec un parcours de devis en ligne.
-- [Market Europe](https://marketeurope.eu/){:target="_blank" rel="noopener"} : processus de synchronisation du catalogue (attributs, prix) pour automatiser les mises à jour de la boutique.
-- [Mes Courses en Vrac](https://mescoursesenvrac.com/){:target="_blank" rel="noopener"} : audit de l'expérience d'achat et cahier des charges de la refonte, en lien avec une agence partenaire.
+- [Menuiserie Fenêtre](https://menuiserie-fenetre.fr/){:target="_blank" rel="noopener"}<br>site e-commerce d'un artisan menuisier, avec un parcours de devis en ligne.
+- [Market Europe](https://marketeurope.eu/){:target="_blank" rel="noopener"}<br>processus de synchronisation du catalogue (attributs, prix) pour automatiser les mises à jour de la boutique.
+- [Mes Courses en Vrac](https://mescoursesenvrac.com/){:target="_blank" rel="noopener"}<br>audit de l'expérience d'achat et cahier des charges de la refonte, en lien avec une agence partenaire.
 {: .link-lines}
 
 ## Questions fréquentes {#faq}

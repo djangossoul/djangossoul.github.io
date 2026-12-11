@@ -11,3 +11,47 @@ Les réponses restent dans le HTML (lisibles par les moteurs et identiques au JS
   </details>
   {%- endfor %}
 </div>
+{%- comment -%}
+Ouverture et fermeture en glissé (demande de Guillaume, 2026-12-11). Sans JavaScript, ou si le visiteur demande moins
+d'animations (prefers-reduced-motion), le <details> natif s'ouvre et se ferme sans animation. Le script ne s'installe
+qu'une fois par page, même si l'include est appelé plusieurs fois.
+{%- endcomment %}
+<script>
+(function () {
+  if (window.faqSlide) return;
+  window.faqSlide = true;
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !Element.prototype.animate) return;
+  document.addEventListener("click", function (e) {
+    var summary = e.target.closest && e.target.closest(".faq-item > summary");
+    if (!summary) return;
+    var d = summary.parentElement;
+    if (d.dataset.anim) { e.preventDefault(); return; }
+    e.preventDefault();
+    var closed = summary.offsetHeight + "px";
+    var start = d.offsetHeight + "px";
+    d.style.overflow = "hidden";
+    d.dataset.anim = "1";
+    var end;
+    if (d.open) {
+      end = closed;
+      d.classList.add("is-closing");
+    } else {
+      d.open = true;
+      end = d.offsetHeight + "px";
+    }
+    var a = d.animate({ height: [start, end] }, { duration: 350, easing: "ease-in-out" });
+    var done = false;
+    var finish = function () {
+      if (done) return;
+      done = true;
+      a.cancel();
+      if (end === closed) { d.open = false; d.classList.remove("is-closing"); }
+      d.style.overflow = "";
+      delete d.dataset.anim;
+    };
+    a.onfinish = finish;
+    setTimeout(finish, 450); // secours : onglet en arrière-plan, animation suspendue
+  });
+})();
+</script>
