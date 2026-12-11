@@ -1459,7 +1459,7 @@ Fait :
 - `last_modified_at` au 2026-12-11 sur toutes les pages datées (pied de page modifié). `check_jsonld.rb` : OK (21 pages, 851 vérifications).
 
 Reste à compléter par Guillaume :
-- Valider les deux témoignages choisis (Matthieu Moreau, Carole Lymer).
+- Témoignages choisis (Matthieu Moreau, Carole Lymer) : validés par Guillaume le 2026-12-11.
 - Préciser ce qui a été optimisé sur le site de Julie Kera (le texte reprend seulement son témoignage : "Mon site a été optimisé").
 
 Points à vérifier :
