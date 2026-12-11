@@ -1404,3 +1404,14 @@ Fait : à la demande de Guillaume, "une éventuelle application mobile" est reti
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : aucun.
+
+## 2026-12-11 : lien vers les CGV et arrivée sur les ancres de l'accueil (branche p7)
+
+Fait :
+- Page budget et délais : le lien "section contact" (/#contact) est remplacé par un lien direct vers la page des CGV (/cgv/), qui existe depuis le 2026-12-02.
+- Accueil : en arrivant d'une autre page sur /#contact (menu Contact des pages internes), le navigateur s'arrêtait environ 2 400 px au-dessus de la section, car l'accueil grandit après le saut à l'ancre. Un script recale la page sur la section pendant 4 s au plus, et s'arrête dès que le visiteur fait défiler. Vérifié : section en haut de l'écran.
+- Liens "À lire aussi" et lignes de réalisations : plus aucun soulignement (règle avec !important). Audit des 18 pages : aucun lien avec icône souligné.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : aucun.

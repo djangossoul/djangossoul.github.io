@@ -169,7 +169,7 @@
 .page-v2 .related-lines { margin: 0; padding: 0; list-style: none; }
 .page-v2 .related-lines .socials-lines__link { padding: 3rem .4rem; text-decoration: none; }
 /* La règle générale ".page-v2 .page-section__body a:not(.btn)" soulignait le nom, la ligne et la flèche (2026-12-11). */
-.page-v2 .page-section__body .related-lines a.socials-lines__link { text-decoration: none; }
+.related-lines a.socials-lines__link, .related-lines a.socials-lines__link * { text-decoration: none !important; } /* aussi "À lire aussi" (#pages-liees), hors de la section (2026-12-11) */
 .page-v2 .related-lines .socials-lines__link .h4 { font-size: 2.4rem; }
 @media only screen and (min-width: 1400px) { .page-v2 .related-lines .socials-lines__link .h4 { font-size: 3rem; } }
 /* Survol : le thème inverse le fond et la couleur des balises h4 seulement ; les liens des pages internes utilisent span.h4

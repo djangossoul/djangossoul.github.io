@@ -81,4 +81,4 @@ Guillaume Pelletier, chef de projet web à Reims, classe chaque type de projet s
 5. **Mise en production** : le site est mis en production après votre validation et le règlement du solde de 50 %.
 6. **Après la mise en ligne** : je corrige gratuitement les bugs. Pour un site complet, en lancement ou en refonte, la correction dure 1 mois. Pour une nouvelle fonctionnalité, elle dure 1 semaine.
 
-Les conditions complètes figurent dans les conditions générales de vente, accessibles depuis la [section contact](/#contact).
+Les conditions complètes figurent dans les [conditions générales de vente](/cgv/).
