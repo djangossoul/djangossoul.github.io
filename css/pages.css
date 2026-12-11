@@ -424,6 +424,8 @@ select:focus-visible,
 /* Accueil à moins de 768 px : l'introduction passe au-dessus de la photo, sur un fond de la couleur de la page (audit A11Y-05). */
 @media only screen and (max-width: 767.98px) {
   .headline__datamobile p { position: relative; z-index: 2; background: var(--base); border-radius: 1.2rem; padding: 1rem 1.2rem; margin-left: -1.2rem; margin-right: -1.2rem; }
+  /* Ligne "Rendez-vous de 45 minutes" : fond limité à la largeur du texte, pour ne pas couper la photo d'une bande pleine largeur (2026-12-11). */
+  .headline__datamobile p.cta-note { width: fit-content; max-width: calc(100% + 2.4rem); }
 }
 
 /* À partir de 1200 px, le thème masque l'introduction (display: none) : elle reste lisible par les lecteurs d'écran (audit A11Y-12). */
