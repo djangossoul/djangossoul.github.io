@@ -44,8 +44,7 @@ Les facteurs qui font varier le budget et le délai d'une marketplace :
 - le nombre de vendeurs et la façon dont ils publient leurs produits ;
 - les règles de commission ;
 - les paiements partagés entre la plateforme et les vendeurs ;
-- la modération des vendeurs et des contenus ;
-- une éventuelle application mobile.
+- la modération des vendeurs et des contenus.
 {: .factor-list}
 
 </div>

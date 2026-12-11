@@ -49,7 +49,7 @@
   page: marketplace
   entite: 8
   question: "Quel budget prévoir pour créer une marketplace ?"
-  answer: "Je ne publie pas de tarif. Dans ma grille, le coût d'une marketplace est élevé et son délai long. Ils dépendent du nombre de vendeurs, des règles de commission, des paiements partagés entre vendeurs, de la modération et d'une éventuelle application mobile."
+  answer: "Je ne publie pas de tarif. Dans ma grille, le coût d'une marketplace est élevé et son délai long. Ils dépendent du nombre de vendeurs, des règles de commission, des paiements partagés entre vendeurs et de la modération."
 - id: marketplace-paiements
   page: marketplace
   entite: transversale

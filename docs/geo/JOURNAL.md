@@ -1397,3 +1397,10 @@ Fait :
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : après mise en ligne, affichage des étoiles et de la croix de fermeture sur le site public.
+## 2026-12-11 : application mobile retirée des facteurs de la marketplace (branche p7)
+
+Fait : à la demande de Guillaume, "une éventuelle application mobile" est retirée des facteurs de budget et de délai d'une marketplace (page budget et délais, page marketplace, fenêtre du projet sur l'accueil, réponse de la FAQ et son JSON-LD). Le point reste sur la page abonnement.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : aucun.

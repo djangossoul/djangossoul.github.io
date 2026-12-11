@@ -5,7 +5,7 @@ description: "Ce qui fait varier le budget et le délai d'un site e-commerce, d'
 h1: "Budget et délais de votre projet web"
 breadcrumb: "Budget et délais"
 project_type: tous
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-11
 permalink: /budget-et-delais/
 cta: true
 related:
@@ -39,8 +39,7 @@ Guillaume Pelletier, chef de projet web à Reims, classe chaque type de projet s
 - le nombre de vendeurs ;
 - les règles de commission ;
 - les paiements partagés entre la plateforme et les vendeurs ;
-- la modération ;
-- une éventuelle application mobile.
+- la modération.
 
 [Voir la page marketplace](/chef-de-projet-marketplace/#budget-delai)
 
