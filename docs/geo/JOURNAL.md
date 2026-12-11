@@ -1427,3 +1427,11 @@ Fait :
 Reste à compléter par Guillaume : rien.
 
 Points à vérifier : les pages de service disent encore "Je réalise mes marketplaces avec Dokan" ou "mes sites sur abonnement avec Paid Memberships Pro" et listent des réalisations du même type : le lien n'est pas explicite, mais il se déduit. Tranché par Guillaume le 2026-12-11 : phrases gardées.
+
+## 2026-12-11 : mentions légales, ligne "Par courrier" retirée (branche p7)
+
+Fait : à la demande de Guillaume, la ligne "Par courrier" de la section "Nous contacter" est retirée. Le contact reste l'e-mail. L'adresse reste dans la section Éditeur (obligatoire pour un entrepreneur individuel, LCEN art. 6) et dans le JSON-LD.
+
+Reste à compléter par Guillaume : rien.
+
+Points à vérifier : aucun.
