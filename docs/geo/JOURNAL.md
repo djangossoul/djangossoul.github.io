@@ -1426,4 +1426,4 @@ Fait :
 
 Reste à compléter par Guillaume : rien.
 
-Points à vérifier : les pages de service disent encore "Je réalise mes marketplaces avec Dokan" ou "mes sites sur abonnement avec Paid Memberships Pro" et listent des réalisations du même type : le lien n'est pas explicite, mais il se déduit. À trancher par Guillaume.
+Points à vérifier : les pages de service disent encore "Je réalise mes marketplaces avec Dokan" ou "mes sites sur abonnement avec Paid Memberships Pro" et listent des réalisations du même type : le lien n'est pas explicite, mais il se déduit. Tranché par Guillaume le 2026-12-11 : phrases gardées.
