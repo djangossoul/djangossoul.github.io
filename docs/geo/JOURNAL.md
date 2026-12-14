@@ -1478,6 +1478,6 @@ Points à vérifier : aucun.
 
 Fait : Guillaume a précisé que ses audits UX sont écrits dans un tableur aux onglets fixes (identité du site, éditorial, ergonomie, e-commerce, technique, extensions, pages, sécurité, SEO), puis restitués en visio. Page /optimiser-site-wordpress/ (étapes Audit et Restitution, carte Audit seul) et Q/R optimisation-audit mises à jour ; mention "classés par priorité" et rencontre en personne retirées de cette page. Fait ajouté à CLAUDE.md. `last_modified_at` au 2026-12-14 sur la page et sur /faq/.
 
-Reste à compléter par Guillaume : préciser ce qui a été optimisé sur le site de Julie Kera.
+Reste à compléter par Guillaume : rien. Julie Kera : Guillaume ne se souvient plus du détail (2026-12-14) ; la mention reste générale ("optimisation du site d'une photographe"), appuyée par sa recommandation Malt ("Mon site a été optimisé").
 
 Points à vérifier : aucun.
