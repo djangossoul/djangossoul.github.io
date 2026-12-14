@@ -180,7 +180,7 @@
   page: optimisation
   entite: hors-entite
   question: "En quoi consiste un audit de l'expérience utilisateur ?"
-  answer: "Je vérifie les bonnes pratiques éditoriales, ergonomiques et techniques de votre site, sur le parcours de vos visiteurs. Je vous présente ensuite les points relevés et leurs priorités. Vous pouvez réaliser les corrections avec votre équipe, ou me les confier."
+  answer: "Je vérifie votre site point par point et je consigne mes observations dans un rapport écrit. Le rapport couvre l'identité et la cible du site, les contenus, l'ergonomie, le parcours d'achat pour un site e-commerce, la technique et les extensions, les pages, la sécurité et le référencement naturel. Je vous le présente ensuite en visio. Vous pouvez réaliser les corrections avec votre équipe, ou me les confier."
 - id: optimisation-site-existant
   page: optimisation
   entite: hors-entite

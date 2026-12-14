@@ -6,7 +6,7 @@ breadcrumb: "Optimisation d'un site"
 breadcrumb_parent: { label: "Projets", url: "/#portfolio" }
 project_type: optimisation
 sisters: [evolutions, ecommerce]
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 temoignage: "Carole Lymer"
 permalink: /optimiser-site-wordpress/
 ---
@@ -28,8 +28,8 @@ Je suis Guillaume Pelletier, chef de projet web près de Reims (dontbe.cool). Vo
 
 Votre interlocuteur est Guillaume Pelletier, chef de projet web à Reims, de l'audit aux corrections. Chaque optimisation suit le même déroulé :
 
-1. **Audit** : je vérifie les bonnes pratiques éditoriales, ergonomiques et techniques du site, sur le parcours de vos visiteurs.
-2. **Restitution** : je vous présente les points relevés et leurs priorités, en visio, ou en personne dans l'agglomération de Reims.
+1. **Audit** : je vérifie le site point par point et je consigne mes observations dans un rapport écrit. Le rapport suit toujours les mêmes volets : identité et cible du site, contenus, ergonomie, parcours d'achat pour un site e-commerce, technique et extensions, pages, sécurité, référencement naturel.
+2. **Restitution** : je vous présente le rapport en visio.
 3. **Plan d'action** : nous choisissons ensemble les corrections à faire en premier.
 4. **Corrections** : je réalise les corrections sur un site de pré-production, ou je rédige le cahier des charges pour l'équipe qui les réalisera.
 5. **Mise en ligne** : je mets les corrections en production et je vérifie les parcours clés.
@@ -62,7 +62,7 @@ Les deux formules commencent par le même audit. La différence porte sur qui r�
 ### Audit seul
 
 - **Choisir si** vous avez une équipe ou une agence pour réaliser les corrections, ou si vous les faites vous-même.
-- **Parce que** vous recevez les points relevés, classés par priorité, et vous gardez la main sur leur réalisation.
+- **Parce que** vous recevez un rapport écrit, présenté en visio, et vous gardez la main sur la réalisation des corrections.
 - **À prévoir** : le temps de votre équipe pour réaliser les corrections.
 
 </div>

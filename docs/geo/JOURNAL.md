@@ -1463,7 +1463,7 @@ Reste à compléter par Guillaume :
 - Préciser ce qui a été optimisé sur le site de Julie Kera (le texte reprend seulement son témoignage : "Mon site a été optimisé").
 
 Points à vérifier :
-- Les livrables d'audit ("points relevés, classés par priorité") et l'étape "Restitution" décrivent-ils bien votre façon de faire ?
+- Livrables d'audit : précisés par Guillaume le 2026-12-14 (voir entrée du 2026-12-14).
 - La réponse FAQ sur Jaiio cite le passage d'un e-commerce à une marketplace (fait déjà publié dans l'étude de cas).
 - La carte "User eXperience" de l'accueil liste encore le support client, le chat en direct et les Q/R produit, services non retenus le 2026-12-11. Tranché par Guillaume le 2026-12-11 : gardés sur la carte.
 ## 2026-12-11 : accueil, bande blanche sur la photo sous 768 px (branche p7)
@@ -1471,5 +1471,13 @@ Points à vérifier :
 Fait : sous 768 px, la ligne "Rendez-vous de 45 minutes en visio" recevait le fond opaque prévu pour l'introduction (audit A11Y-05), sur toute la largeur, et coupait la photo d'une bande. Fond limité à la largeur du texte (`css/pages.css`). Vérifié à 650 px et 375 px.
 
 Reste à compléter par Guillaume : rien.
+
+Points à vérifier : aucun.
+
+## 2026-12-14 : description de l'audit UX (branche p7)
+
+Fait : Guillaume a précisé que ses audits UX sont écrits dans un tableur aux onglets fixes (identité du site, éditorial, ergonomie, e-commerce, technique, extensions, pages, sécurité, SEO), puis restitués en visio. Page /optimiser-site-wordpress/ (étapes Audit et Restitution, carte Audit seul) et Q/R optimisation-audit mises à jour ; mention "classés par priorité" et rencontre en personne retirées de cette page. Fait ajouté à CLAUDE.md. `last_modified_at` au 2026-12-14 sur la page et sur /faq/.
+
+Reste à compléter par Guillaume : préciser ce qui a été optimisé sur le site de Julie Kera.
 
 Points à vérifier : aucun.
